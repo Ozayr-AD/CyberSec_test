@@ -4,28 +4,23 @@
 <svg width="300" height="52" viewBox="0 0 320 54" fill="none" xmlns="http://www.w3.org/2000/svg">
   <style>
     .small{
-      font-family:  Georgia, serif;
+      font-family:  "Times New Roman", Times, serif;
       font-weight: lighter;
-      font-size: 14px;
+      font-size: 16px;
+      font-stretch: expanded;
       color: #f0f0f0;
       fill: #f0f0f0;
     }
     .large{
       font-family: "Times New Roman", Times, serif;
-      font-size: 38px;
+      font-size: 44px;
       color: #f0f0f0;
       fill: #f0f0f0
     }
-    .big{
-      font-family: "Times New Roman", Times, serif;
-      font-size: 64px;
-      color: #f0f0f0;
-      fill: #f0f0f0;
-    }
   </style>
 <g mask="url(#mask0_2637_6764)">
-  <text x="61" y="12" class="small">CYBESECURITY LAB</text>
-  <text x="60" y="43" class="large">ELTE IK</text>
+  <text x="60" y="12" class="small">CYBESECURITY LAB</text>
+  <text x="60" y="47" class="large">ELTE IK</text>
 
   
 <path d="M45.7705 26.0965C45.7705 25.4766 45.74 24.8466 45.6791 24.2267C45.6791 24.1657 45.6181 24.1149 45.5572 24.1251L45.3845 24.1454C45.3235 24.1454 45.2728 24.2064 45.2829 24.2673C45.3439 24.8771 45.3642 25.4868 45.3642 26.0965C45.3642 36.8177 36.6489 45.5368 25.9325 45.5368C15.2161 45.5368 6.51099 36.8177 6.51099 26.0965C6.51099 21.0561 8.4308 16.2697 11.925 12.6316C15.3787 9.0342 20.0106 6.92046 24.9777 6.67657C25.0386 6.67657 25.0894 6.62576 25.0894 6.55462V6.38186C25.0793 6.32089 25.0285 6.27008 24.9675 6.27008C19.8988 6.51397 15.1755 8.67852 11.6508 12.3471C8.08543 16.0563 6.125 20.9341 6.125 26.0864C6.125 37.0311 15.0231 45.923 25.9528 45.923C36.8825 45.923 45.7806 37.0209 45.7806 26.0864" fill="#f0f0f0"/>

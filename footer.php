@@ -9,8 +9,7 @@ require_once __DIR__ . '/includes/news-data.php';
       <p><b>Eötvös Loránd University</b><br>
       Department of Computer Algebra<br>
       Cybersecurity Lab<br><br>
-      H-1117 Budapest, Pázmány Péter sétány 1/C<br>
-      rutz@inf.elte.hu &middot; +36 1 381 2137</p>
+      H-1117 Budapest, Pázmány Péter sétány 1/C</p>
     </div>
     <div>
       <h5>University</h5>
