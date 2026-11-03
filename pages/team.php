@@ -9,7 +9,7 @@ include_once __DIR__ . '/../includes/page-intro.php';
 <main class="page-content">
   <div class="container">
     <section class="content-section">
-      <h2 class="content-heading">Members</h2>
+      <h2 class="content-heading"></h2>
       <div class="content-grid">
 
         <article class="content-card person-card"><img class="person-photo" src="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/images/optimized/team/alshawki.jpg" alt="Mohammed Alshawki" width="256" height="256" loading="lazy" decoding="async"><div><h2><a href="https://malshawki.github.io/" target="_blank" rel="noopener noreferrer">Dr. Mohammed Alshawki</a></h2><p>Associate Professor · Lab Manager</p><p>Research in applied cryptography, AI-driven security, and 6G network resilience.</p></div></article>
@@ -31,7 +31,7 @@ include_once __DIR__ . '/../includes/page-intro.php';
       </div>
     </section>
     <section class="content-section">
-      <h2 class="content-heading">Developer</h2>
+      <h2 class="content-heading">Web Programmer</h2>
       <div class="content-grid">
         <article class="content-card person-card"><img class="person-photo" src="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/images/optimized/team/saeed.jpg" alt="Saeed Fathallah Khanloo Brise" width="256" height="256" loading="lazy" decoding="async"><div><h2><a href="https://www.linkedin.com/in/saeedkhanloo" target="_blank" rel="noopener noreferrer">Saeed Fathallah Khanloo Brise</a></h2><p>Frontend Developer &amp; Web Portal Developer</p><p>Built and maintains the lab portal and its project, publication, tool, and team resources.</p></div></article>
         <article class="content-card person-card"><img class="person-photo" src="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/images/optimized/team/uzair.jpg" alt="Muhammad Uzair" width="256" height="256" loading="lazy" decoding="async"><div><h2><a href="https://www.linkedin.com/in/md-uzair-global" target="_blank" rel="noopener noreferrer" >Muhammad Uzair</a></h2><p>Frontend Developer &amp; Web Portal Developer</p><p>Built and maintains the lab portal and its project, publication, tool, and team resources.</p></div></article>
