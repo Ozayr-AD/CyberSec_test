@@ -7,27 +7,17 @@ require_once __DIR__ . '/includes/news-data.php';
     <div class="foot-id">
       <?php $logoIdPrefix = 'footer-logo'; include __DIR__ . '/assets/logo.php'; unset($logoIdPrefix); ?>
       <p><b>Eötvös Loránd University</b><br>
-      Faculty of Informatics<br>
+      Department of Computer Algebra<br>
       Cybersecurity Lab<br><br>
       H-1117 Budapest, Pázmány Péter sétány 1/C<br>
-      zak@inf.elte.hu &middot; +36 1 411 6500</p>
+      lorem@inf.elte.hu &middot; +36 1 411 6500</p>
     </div>
     <div>
       <h5>University</h5>
       <ul>
-        <li><a href="https://www.elte.hu/en">ELTE.hu</a></li>
-        <li><a href="https://www.elte.hu/en/prospective-students">Prospective students</a></li>
-        <li><a href="https://www.elte.hu/en/current-students">Current students</a></li>
-        <li><a href="https://www.elte.hu/en/research">Research &amp; Innovation</a></li>
-      </ul>
-    </div>
-    <div>
-      <h5>Faculty</h5>
-      <ul>
+        <li><a href="https://www.elte.hu/en">ELTE</a></li>
         <li><a href="https://www.inf.elte.hu/en">Faculty of Informatics</a></li>
-        <li><a href="https://www.inf.elte.hu/en/admission">Admission</a></li>
-        <li><a href="https://www.inf.elte.hu/en/contact">Contact</a></li>
-        <li><a href="https://www.elte.hu/en/accessibility">Accessibility</a></li>
+        <li><a href="https://compalg.inf.elte.hu/en">Department of Computer Algebra</a></li>
       </ul>
     </div>
     <div>
@@ -38,7 +28,6 @@ require_once __DIR__ . '/includes/news-data.php';
         <li><a href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>publications.php">Publications</a></li>
         <li><a href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>team.php">Team</a></li>
         <li><a href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>contact.php">Contact</a></li>
-        <li><a href="https://github.com/elte-cybersec">GitHub</a></li>
       </ul>
     </div>
   </div>
