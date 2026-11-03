@@ -1,0 +1,121 @@
+<?php
+/**
+ * Shared header and page navigation for the ELTE Cybersecurity Lab.
+ */
+$pageTitle = $pageTitle ?? 'ELTE Cybersecurity Lab';
+$scriptPath = str_replace('\\', '/', $_SERVER['SCRIPT_NAME'] ?? $_SERVER['PHP_SELF'] ?? '/');
+$scriptPath = str_replace('//', '/', $scriptPath);
+$scriptDirectory = rtrim(dirname($scriptPath), '/');
+// Page implementations live one level below the public routes. If one is
+// requested directly, keep its assets and navigation rooted at the project.
+if (basename($scriptDirectory) === 'pages') {
+  $scriptDirectory = dirname($scriptDirectory);
+}
+$defaultBase = ($scriptDirectory === '' || $scriptDirectory === '.') ? '/' : rtrim($scriptDirectory, '/') . '/';
+$base = $base ?? $defaultBase;
+$base = str_replace('\\', '/', (string) $base);
+while (str_contains($base, '//')) {
+  $base = str_replace('//', '/', $base);
+}
+if ($base === '') {
+  $base = '/';
+} elseif ($base[0] !== '/') {
+  $base = '/' . $base;
+}
+$base = ($base === '/') ? '/' : rtrim($base, '/') . '/';
+$activePage = $activePage ?? '';
+?><!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title><?= htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8') ?> — Eötvös Loránd University</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/css/base.css">
+<link rel="stylesheet" href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/css/header.css">
+<link rel="stylesheet" href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/css/site-nav.css">
+<link rel="stylesheet" href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/css/hero.css">
+<link rel="stylesheet" href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/css/index.css">
+<link rel="stylesheet" href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/css/pages.css">
+<link rel="stylesheet" href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/css/footer.css">
+<link rel="stylesheet" href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/css/news-widget.css">
+<link rel="stylesheet" href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/css/responsive.css">
+<link rel="stylesheet" href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/css/print.css" media="print">
+<?php if (
+    file_exists(__DIR__ . '/pages/under_production.php') &&
+    file_exists(__DIR__ . '/assets/css/under_production.css')
+): ?>
+    <link rel="stylesheet" href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/css/under_production.css">
+<?php endif; ?>
+
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="brand-row">
+      <a class="brand" href="https://www.elte.hu/" aria-label="Eötvös Loránd University homepage">
+        <?php $logoIdPrefix = 'header-logo'; include __DIR__ . '/assets/logo.php'; unset($logoIdPrefix); ?>
+      </a>
+    </div>
+  </div>
+  <nav class="lab-nav" aria-label="Cybersecurity Lab pages">
+    <div class="container lab-nav-inner">
+      <?php
+      $researchPages = [
+        'research' => ['Research', 'research.php'],
+        'operations' => ['Operations', 'operations.php'],
+        'codebases' => ['Codebases', 'codebases.php'],
+        'publications' => ['Publications', 'publications.php'],
+      ];
+      $explorePages = [
+        'projects' => ['Projects', 'projects.php'],
+        'tools' => ['Mini Apps', 'tools.php'],
+        'gallery' => ['Gallery', 'gallery.php'],
+      ];
+      $primaryPages = [
+        'home' => ['Home', 'index.php'],
+      ];
+      $labPages = [
+        'team' => ['Our Team', 'team.php'],
+        'partners' => ['Our Partners', 'partners.php'],
+      ];
+      $currentResearch = array_key_exists($activePage, $researchPages);
+      $currentExplore = array_key_exists($activePage, $explorePages);
+      foreach ($primaryPages as $key => [$label, $path]):
+        $current = $activePage === $key;
+      ?>
+        <a href="<?= htmlspecialchars($base . $path, ENT_QUOTES, 'UTF-8') ?>"<?= $current ? ' aria-current="page"' : '' ?>><?= htmlspecialchars($label, ENT_QUOTES, 'UTF-8') ?></a>
+      <?php endforeach; ?>
+      <details class="nav-dropdown<?= $currentResearch ? ' is-current' : '' ?>"<?= $currentResearch ? ' open' : '' ?>>
+        <summary>Research</summary>
+        <div class="nav-dropdown-menu">
+          <?php foreach ($researchPages as $key => [$label, $path]): ?>
+            <a href="<?= htmlspecialchars($base . $path, ENT_QUOTES, 'UTF-8') ?>"<?= $activePage === $key ? ' aria-current="page"' : '' ?>><?= htmlspecialchars($label, ENT_QUOTES, 'UTF-8') ?></a>
+          <?php endforeach; ?>
+        </div>
+      </details>
+      <details class="nav-dropdown<?= $currentExplore ? ' is-current' : '' ?>"<?= $currentExplore ? ' open' : '' ?>>
+        <summary>Explore</summary>
+        <div class="nav-dropdown-menu">
+          <?php foreach ($explorePages as $key => [$label, $path]): ?>
+            <a href="<?= htmlspecialchars($base . $path, ENT_QUOTES, 'UTF-8') ?>"<?= $activePage === $key ? ' aria-current="page"' : '' ?>><?= htmlspecialchars($label, ENT_QUOTES, 'UTF-8') ?></a>
+          <?php endforeach; ?>
+        </div>
+      </details>
+      <?php foreach ($labPages as $key => [$label, $path]):
+        $current = $activePage === $key;
+      ?>
+        <a href="<?= htmlspecialchars($base . $path, ENT_QUOTES, 'UTF-8') ?>"<?= $current ? ' aria-current="page"' : '' ?>><?= htmlspecialchars($label, ENT_QUOTES, 'UTF-8') ?></a>
+      <?php endforeach; ?>
+    </div>
+  </nav>
+</header>
+
+<?php
+if (file_exists(__DIR__ . '/pages/under_production.php')) {
+    include_once __DIR__ . '/pages/under_production.php';
+}
+?>

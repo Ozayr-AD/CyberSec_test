@@ -1,0 +1,64 @@
+﻿/* ---------- footer ---------- */
+.site-footer {
+  background: var(--elte);
+  color: #fff;
+  padding: 56px 0 26px;
+}
+.foot-grid {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr 1fr 1fr;
+  gap: 32px;
+  padding-bottom: 40px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.25);
+}
+.foot-id {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 18px;
+}
+.foot-id > svg {
+  width: 180px;
+  max-width: 100%;
+  height: auto;
+}
+.foot-id b {
+  font-weight: 600;
+}
+.foot-id p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.85);
+}
+.site-footer h5 {
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+  color: #b8e6e5;
+  opacity: 1;
+}
+.site-footer ul {
+  list-style: none;
+}
+.site-footer li {
+  margin-bottom: 10px;
+}
+.site-footer a {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.78);
+}
+.site-footer a:hover {
+  color: #fff;
+  text-decoration: underline;
+}
+.foot-base {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding-top: 24px;
+  font-size: 12.5px;
+  color: rgba(255, 255, 255, 0.65);
+}

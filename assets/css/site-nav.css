@@ -1,0 +1,104 @@
+.lab-nav {
+  position: relative;
+  z-index: 90;
+  background: var(--elte);
+  color: #fff;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+}
+.lab-nav-inner {
+  min-height: 48px;
+  width: 80%;
+  display: flex;
+  align-items: stretch;
+  justify-content: space-between;
+  gap: 16px;
+}
+.lab-nav a,
+.lab-nav summary {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  flex: 0 0 auto;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: color 0.16s ease;
+}
+.lab-nav a::after,
+.lab-nav summary::before {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 2px;
+  background: #70d1d2;
+  content: "";
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.16s ease;
+}
+.lab-nav a:hover,
+.lab-nav a[aria-current="page"],
+.lab-nav summary:hover,
+.nav-dropdown.is-current > summary { color: #fff; }
+.lab-nav a:hover::after,
+.lab-nav a[aria-current="page"]::after,
+.lab-nav summary:hover::before,
+.nav-dropdown.is-current > summary::before { transform: scaleX(1); }
+.nav-dropdown {
+  position: relative;
+  display: flex;
+  flex: 0 0 auto;
+}
+.nav-dropdown summary {
+  cursor: pointer;
+  list-style: none;
+}
+.nav-dropdown summary::-webkit-details-marker { display: none; }
+.nav-dropdown summary::after {
+  width: 7px;
+  height: 7px;
+  margin-left: 8px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  content: "";
+  transform: translateY(-2px) rotate(45deg);
+  transition: transform 0.16s ease;
+}
+.nav-dropdown[open] summary::after { transform: translateY(2px) rotate(225deg); }
+.nav-dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  z-index: 1;
+  min-width: 190px;
+  padding: 6px;
+  border: 1px solid var(--line);
+  border-radius: 0 0 8px 8px;
+  background: #fff;
+  box-shadow: 0 10px 24px rgba(0, 29, 61, 0.18);
+}
+.lab-nav .nav-dropdown-menu a {
+  display: flex;
+  padding: 9px 12px;
+  border-radius: 4px;
+  color: var(--ink);
+}
+.lab-nav .nav-dropdown-menu a::after { display: none; }
+.lab-nav .nav-dropdown-menu a:hover,
+.lab-nav .nav-dropdown-menu a[aria-current="page"] {
+  background: #edf5f7;
+  color: var(--elte);
+}
+@media (max-width: 760px) {
+  .lab-nav-inner {
+    width: 100%;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 0 22px;
+    min-height: 44px;
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+}

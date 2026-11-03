@@ -1,0 +1,27 @@
+/* ---------- ELTE masthead ---------- */
+.site-header {
+  background: var(--elte);
+  border-top: 5px solid #c6aa83;
+  color: #fff;
+  position: relative;
+  z-index: 100;
+}
+.site-header .container { max-width: 1468px; }
+.header-inner { display: block; }
+.brand-row {
+  height: 112px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #10aeb4;
+}
+.brand {
+  display: inline-flex;
+  align-items: center;
+  line-height: 0;
+}
+.brand svg {
+  display: block;
+  width: 330px;
+  max-width: 100%;
+  height: auto;
+}
