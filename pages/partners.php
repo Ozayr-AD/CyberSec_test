@@ -1,5 +1,5 @@
 <?php
-$pageTitle = 'Our Partners';
+$pageTitle = 'Collaborations';
 $activePage = 'partners';
 $pageHeading = 'Our Partners';
 $pageIntro = 'We work with leading research and technology organizations to advance cybersecurity research and innovation.';
