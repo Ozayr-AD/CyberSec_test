@@ -26,7 +26,7 @@ include_once __DIR__ . '/../includes/page-intro.php';
 
         <article class="content-card person-card"><img class="person-photo" src="https://sta.elte.hu/feltoltes/portre_67ae047cc482f.jpg" alt="Dr. Ottó Hanyecz" loading="lazy" decoding="async"><div><h2>Dr. Ottó Hanyecz</h2><p>Junior Research Fellow</p></div></article>
 
-        <article class="content-card person-card"><img class="person-photo" src="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/images/optimized/team/aya.png" alt="Aya Khedda" width="256" height="256" loading="lazy" decoding="async"><div><h2><a href="https://www.linkedin.com/in/ayakhedda" target="_blank" rel="noopener noreferrer">Dr. Aya Khedda</a></h2><p>Doctoral Researcher</p><p>Research in Computer Algebra.</p></div></article>
+        <article class="content-card person-card"><img class="person-photo" src="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/images/optimized/team/aya.png" alt="Aya Khedda" width="256" height="256" loading="lazy" decoding="async"><div><h2><a href="https://www.linkedin.com/in/ayakhedda" target="_blank" rel="noopener noreferrer">Aya Khedda</a></h2><p>Doctoral Researcher</p><p>Research in Computer Algebra.</p></div></article>
 
       </div>
     </section>
@@ -38,7 +38,7 @@ include_once __DIR__ . '/../includes/page-intro.php';
       </div>
     </section>
     <section class="content-section">
-      <h2 class="content-heading">Students and alumni</h2>
+      <h2 class="content-heading">Students Alumni</h2>
       <div class="alumni-table-wrap">
         <table class="alumni-table">
           <caption class="visually-hidden">Students and alumni of the ELTE Cybersecurity Lab</caption>
