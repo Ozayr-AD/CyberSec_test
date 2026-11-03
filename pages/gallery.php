@@ -8,10 +8,6 @@ $photos = [
   ['gallery/drone-shot.jpg', 'Aerial view of the campus', null],
   ['gallery/Snow-northbuilding.jpg', 'North building in winter', null],
   ['gallery/snow-walkway.jpg', 'Snow-covered campus walkway', null],
-  ['optimized/gallery/team-640.jpg', 'The lab team', [
-    ['optimized/gallery/team-640.jpg', '640w'],
-    ['optimized/gallery/team-1280.jpg', '1280w'],
-  ]],
   ['gallery/uni.jpg', 'University building', null],
   ['optimized/gallery/hallway2.jpg', 'University hallway', null],
   ['gallery/Hallway.jpg', 'Campus corridor', null],
