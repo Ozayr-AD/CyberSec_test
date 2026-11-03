@@ -90,19 +90,6 @@ include_once __DIR__ . '/../header.php';
     </div>
   </section>
 
-  <section class="section rule" id="people">
-    <div class="container">
-      <span class="kicker">People</span>
-      <h2>Researchers &amp; supervisors</h2>
-      <div class="people">
-        <article class="person"><h3>Dr. Mohammed Alshawki</h3><p>Associate Professor · Lab Manager</p></article>
-        <article class="person"><h3>Dr. Péter Ligeti</h3><p>Associate Professor · Head of Department</p></article>
-        <article class="person"><h3>Students and collaborators</h3><p>BSc, MSc, and PhD researchers contribute to lab projects and publications.</p></article>
-      </div>
-      <p class="content-copy content-copy-spaced"><a class="text-link" href="team.php">Meet the full team</a></p>
-    </div>
-  </section>
-
   <section class="apply" id="apply">
     <div class="container">
       <span class="kicker">Join us</span>

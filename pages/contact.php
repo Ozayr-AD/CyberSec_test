@@ -14,9 +14,8 @@ include_once __DIR__ . '/../includes/page-intro.php';
       <p>ELTE Eötvös Loránd University<br>Faculty of Informatics<br>Department of Computer Algebra</p>
       <p>H-1117 Budapest, Pázmány Péter sétány 1/C, Hungary</p>
       <div class="contact-actions">
-        <a class="btn btn-primary" href="mailto:zak@inf.elte.hu">zak@inf.elte.hu</a>
+        <a class="btn btn-primary" href="mailto:rutz@inf.elte.hu">rutz@inf.elte.hu</a>
         <a class="btn btn-outline" href="https://github.com/elte-cybersec" target="_blank" rel="noopener noreferrer">Lab on GitHub</a>
-        <a class="btn btn-outline" href="https://www.inf.elte.hu/en" target="_blank" rel="noopener noreferrer">Faculty of Informatics</a>
       </div>
     </article>
   </div>

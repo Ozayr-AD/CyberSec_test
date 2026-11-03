@@ -24,7 +24,7 @@ include_once __DIR__ . '/../includes/page-intro.php';
 
         <article class="content-card person-card"><img class="person-photo" src="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/images/optimized/team/reza.jpg" alt="Reza Fahlavi" width="192" height="256" loading="lazy" decoding="async"><div><h2><a href="https://www.linkedin.com/in/rezafehlvi" target="_blank" rel="noopener noreferrer">Reza Fahlavi</a></h2><p>Doctoral Researcher</p><p>Research in cryptography.</p></div></article>
 
-        <article class="content-card person-card"><img class="person-photo" src="https://sta.elte.hu/feltoltes/portre_67ae047cc482f.jpg" alt="Ottó Hanyecz" loading="lazy" decoding="async"><div><h2>Dr. Ottó Hanyecz</h2><p>Junior Research Fellow</p></div></article>
+        <article class="content-card person-card"><img class="person-photo" src="https://sta.elte.hu/feltoltes/portre_67ae047cc482f.jpg" alt="Ottó Hanyecz" loading="lazy" decoding="async"><div><h2>Ottó Hanyecz</h2><p>Junior Research Fellow</p></div></article>
 
         <article class="content-card person-card"><img class="person-photo" src="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/images/optimized/team/aya.png" alt="Aya Khedda" width="256" height="256" loading="lazy" decoding="async"><div><h2><a href="https://www.linkedin.com/in/ayakhedda" target="_blank" rel="noopener noreferrer">Aya Khedda</a></h2><p>Doctoral Researcher</p><p>Research in Computer Algebra.</p></div></article>
 
@@ -39,36 +39,25 @@ include_once __DIR__ . '/../includes/page-intro.php';
     </section>
     <section class="content-section">
       <h2 class="content-heading">Students Alumni</h2>
-      <div class="alumni-table-wrap">
-        <table class="alumni-table">
-          <caption class="visually-hidden">Students and alumni of the ELTE Cybersecurity Lab</caption>
-          <thead>
-            <tr>
-              <th scope="col">No.</th>
-              <th scope="col">Name</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td>1</td><td>Husnain Ali</td></tr>
-            <tr><td>2</td><td>Nigar Hajiyeva</td></tr>
-            <tr><td>3</td><td>Tamás Horváth</td></tr>
-            <tr><td>4</td><td>Alex Kovács</td></tr>
-            <tr><td>5</td><td>Seyed Pedram Mousaviazar</td></tr>
-            <tr><td>6</td><td>Tamás Nagy</td></tr>
-            <tr><td>7</td><td>Anas Obaid</td></tr>
-            <tr><td>8</td><td>Panna Ottó</td></tr>
-            <tr><td>9</td><td>Kanan Orujov</td></tr>
-            <tr><td>10</td><td>Obada Al Naddaf</td></tr>
-            <tr><td>11</td><td>Arun Chittuparambil Polson</td></tr>
-            <tr><td>12</td><td>Nour Hmeedan</td></tr>
-            <tr><td>13</td><td>Nargiz Aghayeva</td></tr>
-            <tr><td>14</td><td>Yehao Zhou</td></tr>
-            <tr><td>15</td><td>Yasin Abdullah</td></tr>
-            <tr><td>16</td><td>Amina Isazade</td></tr>
-            <tr><td>17</td><td>Sanon Isooba</td></tr>
-          </tbody>
-        </table>
-      </div>
+      <ul class="alumni-grid">
+        <li class="alumni-card">Husnain Ali</li>
+        <li class="alumni-card">Nigar Hajiyeva</li>
+        <li class="alumni-card">Tamás Horváth</li>
+        <li class="alumni-card">Alex Kovács</li>
+        <li class="alumni-card">Seyed Pedram Mousaviazar</li>
+        <li class="alumni-card">Tamás Nagy</li>
+        <li class="alumni-card">Anas Obaid</li>
+        <li class="alumni-card">Panna Ottó</li>
+        <li class="alumni-card">Kanan Orujov</li>
+        <li class="alumni-card">Obada Al Naddaf</li>
+        <li class="alumni-card">Arun Chittuparambil Polson</li>
+        <li class="alumni-card">Nour Hmeedan</li>
+        <li class="alumni-card">Nargiz Aghayeva</li>
+        <li class="alumni-card">Yehao Zhou</li>
+        <li class="alumni-card">Yasin Abdullah</li>
+        <li class="alumni-card">Amina Isazade</li>
+        <li class="alumni-card">Sanon Isooba</li>
+      </ul>
     </section>
   </div>
 </main>
