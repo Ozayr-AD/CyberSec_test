@@ -10,7 +10,7 @@ require_once __DIR__ . '/includes/news-data.php';
       Department of Computer Algebra<br>
       Cybersecurity Lab<br><br>
       H-1117 Budapest, Pázmány Péter sétány 1/C<br>
-      lorem@inf.elte.hu &middot; +36 1 411 6500</p>
+      rutz@inf.elte.hu &middot; +36 1 381 2137</p>
     </div>
     <div>
       <h5>University</h5>
