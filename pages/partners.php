@@ -1,19 +1,19 @@
 <?php
-$pageTitle = 'Our Partners';
+$pageTitle = 'Our Collaborations';
 $activePage = 'partners';
-$pageHeading = 'Our Partners';
-$pageIntro = 'We work with leading research and technology organizations to advance cybersecurity research and innovation.';
+$pageHeading = 'Our Collaborations';
+$pageIntro = 'We collaborate with leading research and technology inistitutions to advance cybersecurity research and innovation.';
 include_once __DIR__ . '/../header.php';
 include_once __DIR__ . '/../includes/page-intro.php';
 ?>
 <main class="page-content partners-page">
   <div class="container">
-    <section class="partners-showcase" aria-label="Our research partners">
+    <section class="partners-showcase" aria-label="Our research collaborators">
       <article class="partner-feature">
         <div class="partner-copy-panel">
-          <span class="partner-eyebrow">Industry partner · Connectivity</span>
+          <span class="partner-eyebrow">Industry Collaborator</span>
           <h2>Nokia</h2>
-          <p class="partner-focus">Communications standardization</p>
+          <p class="partner-focus">Communications security standardization</p>
           <p>Nokia contributes to the standards that shape modern communications. This standards context is relevant to our research on authentication, network services, and security in beyond-5G systems.</p>
           <a class="partner-button" href="https://www.nokia.com/standardization/" target="_blank" rel="noopener noreferrer">
             Explore Nokia Standardization <span aria-hidden="true">↗</span>
@@ -27,7 +27,7 @@ include_once __DIR__ . '/../includes/page-intro.php';
       </article>
       <article class="partner-feature partner-feature-reverse">
         <div class="partner-copy-panel">
-          <span class="partner-eyebrow">Research partner · Science</span>
+          <span class="partner-eyebrow">Research Collaborator</span>
           <h2>CNRS</h2>
           <p class="partner-focus">Scientific research and innovation</p>
           <p>France’s National Centre for Scientific Research (CNRS) works across disciplines. Its research-led approach aligns with our aim to connect foundational security questions with practical systems research.</p>

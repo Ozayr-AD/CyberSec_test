@@ -50,8 +50,7 @@ include_once __DIR__ . '/../header.php';
           <text class="diagram-attack-label" x="207" y="281">attack path</text>
           <text class="diagram-caption" x="250" y="213">Observe · test · harden</text>
         </svg>
-        <figcaption id="hero-diagram-caption">Conceptual illustration of the lab’s research approach—not experimental results.</figcaption>
-      </figure>
+        <figcaption id="hero-diagram-caption">     </figure>
     </div>
   </section>
 

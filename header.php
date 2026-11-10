@@ -87,7 +87,7 @@ $activePage = $activePage ?? '';
       ];
       $labPages = [
         'team' => ['Our Team', 'team.php'],
-        'partners' => ['Our Partners', 'partners.php'],
+        'partners' => ['Collaborations', 'partners.php'],
       ];
       $currentResearch = array_key_exists($activePage, $researchPages);
       $currentExplore = array_key_exists($activePage, $explorePages);
