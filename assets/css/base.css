@@ -1,18 +1,23 @@
 :root {
-  --elte: #012850;
-  --elte-dark: #001d3d;
-  --accent: #10aeb4;
-  --accent-dark: #06666c;
-  --ink: #182b3e;
-  --gray: #5c6b7a;
-  --faint: #788797;
-  --line: #dce5ed;
-  --paper: #f3f6f9;
+  --brand: #009FA3;
+  --brand-dark: #00686c;
+  --brand-deep: #00575b;
+  --brand-soft: #e6f5f5;
+  --footer-bg: #001d3d;
+  --elte: var(--brand-dark);
+  --elte-dark: var(--brand-deep);
+  --accent: var(--brand);
+  --accent-dark: var(--brand-dark);
+  --ink: #18363a;
+  --gray: #53676a;
+  --faint: #6d8082;
+  --line: #d6e6e6;
+  --paper: #f4f8f8;
   --bg: #fff;
   --font: "Open Sans", system-ui, -apple-system, sans-serif;
   --maxw: 1140px;
   --radius: 14px;
-  --shadow-card: 0 12px 28px rgba(1, 40, 80, 0.08);
+  --shadow-card: 0 12px 28px rgba(0, 87, 91, 0.12);
 }
 * {
   margin: 0;
@@ -31,8 +36,8 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 ::selection {
-  background: var(--accent);
-  color: var(--elte-dark);
+  background: var(--brand-deep);
+  color: #fff;
 }
 a {
   color: inherit;
@@ -68,14 +73,14 @@ summary:focus-visible {
   transform: translateY(-2px);
 }
 .btn-primary {
-  background: var(--accent);
-  color: var(--elte-dark);
-  border-color: var(--accent);
+  background: var(--brand-dark);
+  color: #fff;
+  border-color: var(--brand-dark);
 }
 .btn-primary:hover {
-  background: var(--accent-dark);
+  background: var(--brand-deep);
   color: #fff;
-  border-color: var(--accent-dark);
+  border-color: var(--brand-deep);
 }
 .btn-outline {
   background: transparent;
@@ -127,9 +132,10 @@ h2 {
   z-index: 1000;
   padding: 10px 16px;
   border-radius: 6px;
-  background: #fff;
+  background: var(--bg);
   color: var(--elte);
   font-weight: 700;
   transform: translateY(-160%);
+  visibility: hidden;
 }
-.skip-link:focus { transform: translateY(0); }
+.skip-link:focus { transform: translateY(0); visibility: visible; }

@@ -19,7 +19,7 @@
     }
   </style>
 <g mask="url(#mask0_2637_6764)">
-  <text x="60" y="12" class="small">CYBESECURITY LAB</text>
+  <text x="60" y="12" class="small">CYBERSECURITY LAB</text>
   <text x="60" y="47" class="large">ELTE IK</text>
 
   

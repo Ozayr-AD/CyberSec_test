@@ -15,10 +15,10 @@
   max-height: min(660px, calc(100vh - 190px));
   flex-direction: column;
   overflow: hidden;
-  border: 1px solid rgba(1, 40, 80, 0.15);
+  border: 1px solid rgba(0, 87, 91, 0.15);
   border-radius: 18px;
   background: #fff;
-  box-shadow: 0 18px 50px rgba(0, 29, 61, 0.25);
+  box-shadow: 0 18px 50px rgba(0, 87, 91, 0.25);
   transform-origin: bottom right;
   animation: news-widget-enter 0.18s ease-out;
 }
@@ -84,21 +84,21 @@
   padding: 16px;
   border: 1px solid var(--line);
   border-radius: 12px;
-  background: #f7fafc;
+  background: var(--paper);
   color: var(--ink);
   transition: background-color 0.16s ease, border-color 0.16s ease, transform 0.16s ease;
 }
 .news-widget-item:hover {
   transform: translateY(-2px);
   border-color: #b6dadd;
-  background: #eef7f8;
+  background: var(--brand-soft);
 }
 .news-widget-item:first-child {
   grid-row: span 2;
   min-height: 288px;
   padding: 20px;
-  border-color: rgba(16, 174, 180, 0.34);
-  background: linear-gradient(145deg, #e1f1f2, #f8fbfc 76%);
+  border-color: rgba(0, 159, 163, 0.34);
+  background: linear-gradient(145deg, var(--brand-soft), #f8fbfc 76%);
 }
 .news-widget-item-meta {
   display: flex;
@@ -167,12 +167,9 @@
   border-radius: 50%;
   background: var(--elte);
   color: #fff;
-  box-shadow: 0 6px 20px rgba(0, 29, 61, 0.3);
+  box-shadow: 0 6px 20px rgba(0, 87, 91, 0.3);
   cursor: pointer;
   transition: transform 0.18s ease, background-color 0.18s ease;
-}
-.news-widget:not(.has-opened) .news-widget-toggle {
-  animation: news-widget-shake 1.8s ease-in-out infinite;
 }
 .news-widget-toggle:hover {
   transform: translateY(-2px);
@@ -180,7 +177,7 @@
 }
 .news-widget-toggle:focus-visible,
 .news-widget-close:focus-visible {
-  outline: 3px solid #70d1d2;
+  outline: 3px solid #73cfce;
   outline-offset: 3px;
 }
 .news-widget-icon {
@@ -198,15 +195,6 @@
 @keyframes news-widget-enter {
   from { opacity: 0; transform: translateY(8px) scale(0.98); }
   to { opacity: 1; transform: translateY(0) scale(1); }
-}
-@keyframes news-widget-shake {
-  0%, 74%, 100% { transform: rotate(0); }
-  78% { transform: rotate(-9deg); }
-  82% { transform: rotate(9deg); }
-  86% { transform: rotate(-7deg); }
-  90% { transform: rotate(7deg); }
-  94% { transform: rotate(-3deg); }
-  98% { transform: rotate(2deg); }
 }
 @media (max-width: 480px) {
   .news-widget {
@@ -252,8 +240,26 @@
 @media (prefers-reduced-motion: reduce) {
   .news-widget-panel { animation: none; }
   .news-widget-toggle { transition: none; }
-  .news-widget:not(.has-opened) .news-widget-toggle { animation: none; }
 }
 @media print {
   .news-widget { display: none !important; }
+}
+
+/* Make the persistent news entry point readable without an attention-grabbing shake. */
+.news-widget-toggle {
+  width: auto;
+  height: 52px;
+  min-height: 52px;
+  flex-basis: auto;
+  gap: 10px;
+  padding: 0 18px;
+  border-radius: 999px;
+}
+.news-widget-toggle-label {
+  display: inline;
+  font-size: 13px;
+  font-weight: 700;
+}
+@media (max-width: 480px) {
+  .news-widget-toggle { flex-basis: auto; }
 }

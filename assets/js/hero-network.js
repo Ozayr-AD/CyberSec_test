@@ -4,7 +4,7 @@
   const context = canvas?.getContext('2d');
   if (!hero || !canvas || !context) return;
 
-  const colors = ['#1d9e75', '#378add', '#7f77dd', '#ba7517', '#a32d2d'];
+  const colors = ['#009FA3', '#59c4c3', '#00686c', '#73cfce', '#00575b', '#a32d2d'];
   const nodes = [];
   const edges = [];
   const packets = [];
@@ -19,7 +19,7 @@
     if (!edges.length || packets.length >= 20) return;
     const edge = edges[Math.floor(Math.random() * edges.length)];
     packets.push({ edge, t: Math.random(), direction: Math.random() < 0.5 ? 1 : -1,
-      speed: 0.0018 + Math.random() * 0.0022, color: edge.encrypted ? '#7f77dd' : '#1d9e75' });
+      speed: 0.0018 + Math.random() * 0.0022, color: edge.encrypted ? '#73cfce' : '#009FA3' });
   }
 
   function resize() {
@@ -66,7 +66,7 @@
   function draw(time) {
     context.clearRect(0, 0, width, height);
 
-    context.strokeStyle = 'rgba(29, 158, 117, .055)';
+    context.strokeStyle = 'rgba(0, 159, 163, .08)';
     context.lineWidth = 0.6;
     for (let x = 0; x < width; x += 60) {
       context.beginPath(); context.moveTo(x, 0); context.lineTo(x, height); context.stroke();
@@ -102,7 +102,7 @@
       context.beginPath();
       context.moveTo(a.x, a.y);
       context.lineTo(b.x, b.y);
-      context.strokeStyle = nearMouse ? 'rgba(163, 45, 45, .36)' : edge.encrypted ? 'rgba(127, 119, 221, .24)' : 'rgba(29, 158, 117, .12)';
+      context.strokeStyle = nearMouse ? 'rgba(163, 45, 45, .36)' : edge.encrypted ? 'rgba(115, 207, 206, .28)' : 'rgba(0, 159, 163, .16)';
       context.lineWidth = edge.encrypted ? 1 : 0.6;
       context.setLineDash(edge.encrypted ? [4, 6] : []);
       context.stroke();

@@ -13,18 +13,18 @@
   html,
   body {
     background: #fff !important;
-    color: #182b3e !important;
+    color: #18363a !important;
   }
 
   body { font-size: 10pt; }
   .skip-link { display: none !important; }
 
   .site-header,
-  .lab-nav,
-  .site-footer {
-    background-color: #012850 !important;
+  .lab-nav {
+    background-color: #00686c !important;
     color: #fff !important;
   }
+  .site-footer { background-color: #001d3d !important; color: #fff !important; }
 
   .site-header { position: static; }
   .lab-nav-inner {
@@ -36,16 +36,18 @@
 
   .hero,
   .research-overview {
-    background: #0a0e1a !important;
-    color: #e8eaf0 !important;
+    background: #e6f5f5 !important;
+    color: #18363a !important;
   }
 
   .hero-network-canvas { display: none !important; }
   .hero { padding: 40px 0; }
   .hero .tagline,
-  .research-card p { color: #d4dbe5 !important; }
-  .research-card { background: #121e2b !important; }
-  .research-title { color: #f2f4f8 !important; }
+  .research-card p { color: #405b5e !important; }
+  .hero h1,
+  .hero .eyebrow { color: #00575b !important; }
+  .research-card { background: #fff !important; }
+  .research-title { color: #00575b !important; }
 
   .content-card,
   .card,

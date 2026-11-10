@@ -1,6 +1,6 @@
 ﻿/* ---------- footer ---------- */
 .site-footer {
-  background: var(--elte);
+  background: var(--footer-bg);
   color: #fff;
   padding: 56px 0 26px;
 }

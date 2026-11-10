@@ -1,18 +1,18 @@
 /* ---------- ELTE masthead ---------- */
 .site-header {
   background: var(--elte);
-  border-top: 5px solid #c6aa83;
+  border-top: 5px solid var(--brand);
   color: #fff;
   position: relative;
   z-index: 100;
 }
-.site-header .container { max-width: 1468px; }
+.site-header .container { max-width: var(--maxw); }
 .header-inner { display: block; }
 .brand-row {
-  height: 112px;
+  height: 84px;
   display: flex;
   align-items: center;
-  border-bottom: 1px solid #10aeb4;
+  border-bottom: 1px solid var(--brand);
 }
 .brand {
   display: inline-flex;
@@ -21,7 +21,7 @@
 }
 .brand svg {
   display: block;
-  width: 330px;
+  width: 300px;
   max-width: 100%;
   height: auto;
 }

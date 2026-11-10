@@ -25,7 +25,7 @@ require_once __DIR__ . '/includes/news-data.php';
         <li><a href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>research.php">Research</a></li>
         <li><a href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>projects.php">Projects</a></li>
         <li><a href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>publications.php">Publications</a></li>
-        <li><a href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>team.php">Team</a></li>
+        <li><a href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>team.php">Our Team</a></li>
         <li><a href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>contact.php">Contact</a></li>
       </ul>
     </div>

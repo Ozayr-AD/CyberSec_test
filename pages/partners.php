@@ -1,7 +1,7 @@
 <?php
-$pageTitle = 'Collaborations';
+$pageTitle = 'Our Partners';
 $activePage = 'partners';
-$pageHeading = 'Collaborations';
+$pageHeading = 'Our Partners';
 $pageIntro = 'We work with leading research and technology organizations to advance cybersecurity research and innovation.';
 include_once __DIR__ . '/../header.php';
 include_once __DIR__ . '/../includes/page-intro.php';

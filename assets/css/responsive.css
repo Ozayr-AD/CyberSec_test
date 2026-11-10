@@ -1,13 +1,14 @@
 /* ---------- responsive ---------- */
 @media (max-width: 900px) {
+  .news-spotlight-grid { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto; }
+  .updates-card-news { grid-column: auto; grid-row: auto; }
+  .news-spotlight-inner { grid-template-columns: 1fr; }
+  .news-spotlight-heading { grid-column: auto; }
+  .news-spotlight-featured { min-height: 0; }
+  .research-direction-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .research-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    grid-template-rows: repeat(4, minmax(150px, auto));
-    grid-template-areas:
-      "ai network"
-      "ai network"
-      "cloud blockchain"
-      "crypto crypto";
+    grid-template-rows: auto;
   }
   .cards,
   .people,
@@ -23,9 +24,9 @@
     padding-left: 20px;
     padding-right: 20px;
   }
-  .brand-row { height: 88px; }
+  .brand-row { height: 72px; }
   .brand svg {
-    width: 255px;
+    width: 240px;
     height: auto;
   }
   .foot-grid {
@@ -36,7 +37,12 @@
     justify-content: center;
     text-align: center;
   }
-  .hero { padding: 72px 0; }
+  .hero { padding: 48px 0; }
+  .news-spotlight-heading { align-items: flex-start; }
+  .news-spotlight-all { padding: 8px 11px; white-space: nowrap; }
+  .news-spotlight-grid { grid-template-columns: minmax(0, 1fr); }
+  .updates-card-news { grid-column: auto; }
+  .research-directions-heading { display: block; }
   .cards,
   .people,
   .tiles {
@@ -46,11 +52,6 @@
   .research-grid {
     grid-template-columns: minmax(0, 1fr);
     grid-template-rows: auto;
-    grid-template-areas:
-      "ai"
-      "cloud"
-      "blockchain"
-      "crypto"
-      "network";
   }
+  .research-direction-list { grid-template-columns: 1fr; }
 }

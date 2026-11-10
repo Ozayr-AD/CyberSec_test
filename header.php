@@ -36,7 +36,7 @@ $activePage = $activePage ?? '';
 <link rel="icon" type="image/png" href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/icon-favicons/favicon-16x16.png" sizes="16x16">
 <link rel="apple-touch-icon" href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/icon-favicons/apple-touch-icon.png">
 <link rel="manifest" href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/icon-favicons/site.webmanifest">
-<meta name="theme-color" content="#001d3d">
+<meta name="theme-color" content="#009FA3">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -96,7 +96,8 @@ $activePage = $activePage ?? '';
       ?>
         <a href="<?= htmlspecialchars($base . $path, ENT_QUOTES, 'UTF-8') ?>"<?= $current ? ' aria-current="page"' : '' ?>><?= htmlspecialchars($label, ENT_QUOTES, 'UTF-8') ?></a>
       <?php endforeach; ?>
-      <details class="nav-dropdown<?= $currentResearch ? ' is-current' : '' ?>"<?= $currentResearch ? ' open' : '' ?>>
+      <a href="<?= htmlspecialchars($base . 'news.php', ENT_QUOTES, 'UTF-8') ?>"<?= $activePage === 'news' ? ' aria-current="page"' : '' ?>>News</a>
+      <details class="nav-dropdown<?= $currentResearch ? ' is-current' : '' ?>">
         <summary>Research</summary>
         <div class="nav-dropdown-menu">
           <?php foreach ($researchPages as $key => [$label, $path]): ?>
@@ -104,7 +105,7 @@ $activePage = $activePage ?? '';
           <?php endforeach; ?>
         </div>
       </details>
-      <details class="nav-dropdown<?= $currentExplore ? ' is-current' : '' ?>"<?= $currentExplore ? ' open' : '' ?>>
+      <details class="nav-dropdown<?= $currentExplore ? ' is-current' : '' ?>">
         <summary>Explore</summary>
         <div class="nav-dropdown-menu">
           <?php foreach ($explorePages as $key => [$label, $path]): ?>

@@ -4,44 +4,31 @@
   justify-content: center;
   gap: 12px;
   width: 100%;
-  padding: 12px 24px;
-  background: var(--elte-dark);
-  border-bottom: 3px solid var(--accent);
-  color: #fff;
+  padding: 7px 24px;
+  background: var(--brand-soft);
+  border-bottom: 1px solid #cce5e5;
+  color: var(--ink);
 }
 
 .under-production-banner .box {
   display: inline-flex;
-  flex: 0 0 32px;
+  flex: 0 0 28px;
   align-items: center;
   justify-content: center;
-  width: 32px;
-  height: 32px;
-  border: 1px solid rgba(255, 255, 255, 0.45);
+  width: 28px;
+  height: 28px;
+  border: 1px solid rgba(0, 87, 91, 0.2);
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.08);
+  background: #fff;
 }
 
 .under-production-banner .svg {
-  width: 17px;
+  width: 15px;
   fill: none;
   stroke: var(--accent);
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: 2;
-  animation: changecolor 1s ease infinite;
-}
-
-@keyframes changecolor {
-  0% {
-    stroke: red;
-  }
-  50% {
-    stroke: green;
-  }
-  100% {
-    stroke: orange;
-  }
 }
 
 .under-production-banner .circle-overlay {
@@ -59,14 +46,14 @@
 
 .under-production-banner .under-production-text {
   margin: 0;
-  color: #fff;
+  color: var(--brand-deep);
   font-size: 14px;
   font-weight: 700;
 }
 
 .under-production-banner .under-production-message {
   margin: 0;
-  color: #e2f5f5;
+  color: var(--gray);
   font-size: 13px;
   line-height: 1.5;
 }

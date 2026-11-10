@@ -1,7 +1,7 @@
 /* Shared layout and components for the static content pages. */
 .page-intro {
   padding: clamp(44px, 6vw, 72px) 0 38px;
-  background: linear-gradient(180deg, #f3f6f9 0%, #fff 100%);
+  background: linear-gradient(180deg, var(--paper) 0%, #fff 100%);
   border-bottom: 1px solid var(--line);
 }
 .page-kicker {
@@ -58,7 +58,7 @@
   border: 1px solid var(--line);
   border-radius: var(--radius);
   background: #fff;
-  box-shadow: 0 5px 18px rgba(1, 40, 80, 0.035);
+  box-shadow: 0 5px 18px rgba(0, 87, 91, 0.06);
 }
 .content-card h2,
 .content-card h3 {
@@ -82,7 +82,7 @@
   padding: 14px 16px;
   border-left: 3px solid var(--accent);
   border-radius: 0 10px 10px 0;
-  background: #f3f8f9;
+  background: var(--brand-soft);
 }
 .content-card .project-outcomes p {
   font-size: 13px;
@@ -102,7 +102,7 @@
 .partners-page {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(155deg, #53b9d1 0%, #0879aa 34%, var(--elte) 74%, var(--elte-dark) 100%);
+  background: linear-gradient(155deg, #59c4c3 0%, var(--brand) 38%, var(--brand-dark) 100%);
   color: #fff;
 }
 .partners-page::before,
@@ -175,15 +175,15 @@
   padding: 11px 16px;
   border: 1px solid rgba(255, 255, 255, 0.35);
   border-radius: 6px;
-  background: var(--accent);
-  color: var(--elte-dark);
+  background: var(--brand-dark);
+  color: #fff;
   font-size: 13px;
   font-weight: 700;
   transition: background-color 0.18s ease, transform 0.18s ease;
 }
 .partner-button:hover {
   transform: translateY(-2px);
-  background: var(--accent-dark);
+  background: var(--brand-deep);
   color: #fff;
 }
 .partner-visual {
@@ -215,10 +215,10 @@
   height: 230px;
 }
 .partner-visual-nokia {
-  background: linear-gradient(145deg, #b9e8f1 0%, #348ebd 44%, #07518a 100%);
+  background: linear-gradient(145deg, #dff4f3 0%, #73cfce 55%, #009fa3 100%);
 }
 .partner-visual-cnrs {
-  background: linear-gradient(145deg, #8ddbd6 0%, #138e9c 45%, #034969 100%);
+  background: linear-gradient(145deg, #e1f5f2 0%, #80d3c7 55%, #00686c 100%);
 }
 .partner-visual-caption {
   position: absolute;
@@ -232,7 +232,7 @@
   width: min(76%, 360px);
   max-height: 210px;
   height: auto;
-  filter: drop-shadow(0 8px 18px rgba(0, 29, 61, 0.15));
+  filter: drop-shadow(0 8px 18px rgba(0, 87, 91, 0.15));
 }
 .partner-visual-cnrs > svg {
   width: min(42%, 190px);
@@ -258,7 +258,7 @@
   padding: 24px 28px;
   border: 1px solid rgba(255, 255, 255, 0.2);
   border-radius: var(--radius);
-  background: rgba(0, 29, 61, 0.34);
+  background: rgba(0, 87, 91, 0.34);
 }
 .partners-contact p {
   color: #fff;
@@ -300,9 +300,9 @@
 }
 .pill-list li {
   padding: 5px 10px;
-  border: 1px solid #d6e6ea;
+  border: 1px solid #cce5e5;
   border-radius: 999px;
-  background: #f4fafb;
+  background: #eff8f8;
   color: #315867;
   font-size: 12px;
 }
@@ -315,7 +315,7 @@
 .stat-chip {
   padding: 16px 18px;
   border-radius: 12px;
-  background: #f3f6f9;
+  background: var(--paper);
   color: var(--gray);
   font-size: 13px;
 }
@@ -327,7 +327,7 @@
 }
 .role-card { border-top: 3px solid var(--accent); }
 .role-card h3 { margin-bottom: 6px; }
-.principle-card { background: #f8fafc; }
+.principle-card { background: #f6f9f9; }
 .publication-list { display: grid; gap: 12px; margin-top: 24px; }
 .publication-item { padding: 22px 24px; }
 .publication-item h2 { font-size: 17px; margin: 7px 0; }
@@ -368,9 +368,9 @@
   height: 64px;
   align-items: center;
   justify-content: center;
-  border: 2px solid #d2e8e9;
+  border: 2px solid #cce5e5;
   border-radius: 50%;
-  background: #e8f3f4;
+  background: #e8f5f5;
   color: var(--elte);
   font-size: 16px;
   font-weight: 700;
@@ -395,7 +395,7 @@
   border: 1px solid var(--line);
   border-radius: 12px;
   background: #fff;
-  box-shadow: 0 5px 18px rgba(1, 40, 80, 0.035);
+  box-shadow: 0 5px 18px rgba(0, 87, 91, 0.06);
   color: var(--elte);
   font-size: 14px;
   font-weight: 600;
@@ -413,8 +413,8 @@
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: var(--radius);
-  background: #f3f6f9;
-  box-shadow: 0 5px 18px rgba(1, 40, 80, 0.06);
+  background: var(--paper);
+  box-shadow: 0 5px 18px rgba(0, 87, 91, 0.08);
 }
 .gallery-photo img {
   display: block;
@@ -427,6 +427,55 @@
 .gallery-photo figcaption { padding: 12px 14px; color: var(--gray); font-size: 13px; }
 .tool-card { display: flex; flex-direction: column; align-items: flex-start; }
 .tool-card .text-link { margin-top: 18px; }
+
+/* Keep partner features within the shared page color and component system. */
+.partners-page {
+  background: var(--bg);
+  color: var(--ink);
+}
+.partners-page::before,
+.partners-page::after { display: none; }
+.partner-copy-panel {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--paper);
+  box-shadow: 0 5px 18px rgba(0, 87, 91, 0.06);
+  backdrop-filter: none;
+}
+.partner-eyebrow,
+.partner-visual-caption { color: var(--accent-dark); }
+.partner-copy-panel h2 {
+  color: var(--elte);
+  font-size: clamp(32px, 4vw, 44px);
+  line-height: 1.15;
+}
+.partner-focus { color: var(--accent-dark); }
+.partner-copy-panel > p:not(.partner-focus) { color: var(--gray); }
+.partner-button {
+  border-color: var(--accent);
+  border-radius: 999px;
+  font-size: 14px;
+}
+.partner-visual {
+  border-color: var(--line);
+  border-radius: var(--radius);
+}
+.partner-visual::before,
+.partner-visual::after { border-color: rgba(0, 87, 91, 0.12); }
+.partner-visual-nokia {
+  background: linear-gradient(145deg, var(--paper) 0%, var(--brand-soft) 100%);
+}
+.partner-visual-cnrs {
+  background: linear-gradient(145deg, var(--paper) 0%, #e9f5f4 100%);
+}
+.partner-visual-orbit { border-color: rgba(0, 159, 163, 0.12); }
+.partners-contact {
+  border-color: var(--line);
+  background: var(--paper);
+}
+.partners-contact p { color: var(--elte); }
+.partners-contact a { color: var(--accent-dark); }
+
 @media (min-width: 761px) and (max-width: 1000px) {
   .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
@@ -440,7 +489,7 @@
   .partner-feature { grid-template-columns: 1fr; gap: 16px; }
   .partner-feature-reverse .partner-copy-panel,
   .partner-feature-reverse .partner-visual { order: initial; }
-  .partner-copy-panel { border-radius: 28px 64px 28px 28px; }
+  .partner-copy-panel { border-radius: var(--radius); }
   .partner-visual { min-height: 230px; }
   .partners-contact { align-items: flex-start; flex-direction: column; padding: 22px; }
   .news-archive-item { grid-template-columns: 1fr; gap: 10px; }

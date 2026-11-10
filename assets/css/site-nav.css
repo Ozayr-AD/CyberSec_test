@@ -7,7 +7,7 @@
 }
 .lab-nav-inner {
   min-height: 48px;
-  width: 80%;
+  width: 100%;
   display: flex;
   align-items: stretch;
   justify-content: space-between;
@@ -32,7 +32,7 @@
   bottom: 0;
   left: 0;
   height: 2px;
-  background: #70d1d2;
+  background: #73cfce;
   content: "";
   transform: scaleX(0);
   transform-origin: left;
@@ -77,7 +77,7 @@
   border: 1px solid var(--line);
   border-radius: 0 0 8px 8px;
   background: #fff;
-  box-shadow: 0 10px 24px rgba(0, 29, 61, 0.18);
+  box-shadow: 0 10px 24px rgba(0, 87, 91, 0.18);
 }
 .lab-nav .nav-dropdown-menu a {
   display: flex;
@@ -88,7 +88,7 @@
 .lab-nav .nav-dropdown-menu a::after { display: none; }
 .lab-nav .nav-dropdown-menu a:hover,
 .lab-nav .nav-dropdown-menu a[aria-current="page"] {
-  background: #edf5f7;
+  background: var(--brand-soft);
   color: var(--elte);
 }
 @media (max-width: 760px) {
