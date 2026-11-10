@@ -21,11 +21,11 @@ include_once __DIR__ . '/../includes/page-intro.php';
 
         <article class="content-card person-card"><img class="person-photo" src="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/images/optimized/team/istvan.jpg" alt="István András Seres" width="256" height="256" loading="lazy" decoding="async"><div><h2><a href="https://www.linkedin.com/in/seresistvanandras" target="_blank" rel="noopener noreferrer">Dr. István András Seres</a></h2><p>Associate Professor</p><p>Research in cryptography, privacy-preserving systems, and blockchain security.</p></div></article>
 
-        <article class="content-card person-card"><img class="person-photo" src="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/images/optimized/team/reza.jpg" alt="Reza Fahlavi" width="192" height="256" loading="lazy" decoding="async"><div><h2><a href="https://www.linkedin.com/in/rezafehlvi" target="_blank" rel="noopener noreferrer">Reza Fahlavi</a></h2><p>Doctoral Researcher</p><p>Research in cryptography.</p></div></article>
+        <article class="content-card person-card"><img class="person-photo" src="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/images/optimized/team/reza.jpg" alt="Reza Fahlavi" width="192" height="256" loading="lazy" decoding="async"><div><h2><a href="https://www.linkedin.com/in/rezafehlvi" target="_blank" rel="noopener noreferrer">Reza Fahlavi</a></h2><p>Doctoral Researcher</p><p>Research in Distributed Systems Security.</p></div></article>
 
         <article class="content-card person-card"><img class="person-photo" src="https://sta.elte.hu/feltoltes/portre_67ae047cc482f.jpg" alt="Ottó Hanyecz" loading="lazy" decoding="async"><div><h2>Ottó Hanyecz</h2><p>Junior Research Fellow</p></div></article>
 
-        <article class="content-card person-card"><img class="person-photo" src="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/images/optimized/team/aya.png" alt="Aya Khedda" width="256" height="256" loading="lazy" decoding="async"><div><h2><a href="https://www.linkedin.com/in/ayakhedda" target="_blank" rel="noopener noreferrer">Aya Khedda</a></h2><p>Doctoral Researcher</p><p>Research in Computer Algebra.</p></div></article>
+        <article class="content-card person-card"><img class="person-photo" src="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/images/optimized/team/aya.png" alt="Aya Khedda" width="256" height="256" loading="lazy" decoding="async"><div><h2><a href="https://www.linkedin.com/in/ayakhedda" target="_blank" rel="noopener noreferrer">Aya Khedda</a></h2><p>Doctoral Researcher</p><p>Research in Federated Learning Security and Privacy.</p></div></article>
 
       </div>
     </section>
