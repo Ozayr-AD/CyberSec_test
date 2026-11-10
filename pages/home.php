@@ -65,7 +65,7 @@ include_once __DIR__ . '/../header.php';
           <span class="updates-card-label">News</span>
           <h3>Latest news</h3>
           <ol class="news-timeline">
-            <?php foreach ($newsItems as $item): ?>
+            <?php foreach (array_slice($newsItems, 0, 3) as $item): ?>
               <li>
                 <time datetime="<?= htmlspecialchars($item['date_value'], ENT_QUOTES, 'UTF-8') ?>"><?= htmlspecialchars($item['date'], ENT_QUOTES, 'UTF-8') ?></time>
                 <a href="news.php#news-<?= htmlspecialchars($item['id'], ENT_QUOTES, 'UTF-8') ?>"><?= htmlspecialchars($item['home_title'] ?? $item['title'], ENT_QUOTES, 'UTF-8') ?></a>
