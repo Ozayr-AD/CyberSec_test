@@ -15,7 +15,7 @@ include_once __DIR__ . '/../includes/page-intro.php';
           <h2>Nokia</h2>
           <p class="partner-focus">Communications security standardization</p>
           <p>Nokia contributes to the standards that shape modern communications. This standards context is relevant to our research on authentication, network services, and security in beyond-5G systems.</p>
-          <a class="partner-button" href="https://www.nokia.com/standardization/" target="_blank" rel="noopener noreferrer">
+          <a class="btn btn-primary" href="https://www.nokia.com/standardization/" target="_blank" rel="noopener noreferrer">
             Explore Nokia Standardization <span aria-hidden="true">↗</span>
           </a>
         </div>
@@ -31,7 +31,7 @@ include_once __DIR__ . '/../includes/page-intro.php';
           <h2>CNRS</h2>
           <p class="partner-focus">Scientific research and innovation</p>
           <p>France’s National Centre for Scientific Research (CNRS) works across disciplines. Its research-led approach aligns with our aim to connect foundational security questions with practical systems research.</p>
-          <a class="partner-button" href="https://www.cnrs.fr/en" target="_blank" rel="noopener noreferrer">
+          <a class="btn btn-primary" href="https://www.cnrs.fr/en" target="_blank" rel="noopener noreferrer">
             Discover CNRS <span aria-hidden="true">↗</span>
           </a>
         </div>
