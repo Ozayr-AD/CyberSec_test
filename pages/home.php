@@ -201,11 +201,11 @@ include_once __DIR__ . '/../header.php';
     <div class="container">
       <span class="kicker">Programs</span>
       <h2>Study and research with us</h2>
-      <p class="lede">From undergraduate projects to doctoral research, the lab welcomes curious students and industry partners.</p>
+      <p class="lede">From undergraduate projects to doctoral research, the lab welcomes curious students and industry collaborators.</p>
       <div class="cards">
         <article class="card"><small>Students</small><h3>BSc &amp; MSc projects</h3><p>Thesis topics in cryptography, anomaly detection, and applied system security, supervised by lab researchers.</p><a href="https://www.inf.elte.hu/en">Faculty programs →</a></article>
         <article class="card"><small>Research</small><h3>PhD &amp; research fellowships</h3><p>Research directions include post-quantum cryptography, zero-knowledge protocols, and federated-learning privacy.</p><a href="contact.php">Ask about opportunities →</a></article>
-        <article class="card"><small>Industry</small><h3>Partnership &amp; training</h3><p>Joint research, security workshops, and interactive learning tools for organizations.</p><a href="contact.php">Partner with us →</a></article>
+        <article class="card"><small>Industry</small><h3>Collaborations &amp; training</h3><p>Joint research, security workshops, and interactive learning tools for organizations.</p><a href="contact.php">Collaborate with us →</a></article>
       </div>
     </div>
   </section>
@@ -214,7 +214,7 @@ include_once __DIR__ . '/../header.php';
     <div class="container">
       <span class="kicker">Join us</span>
       <h2>Curious about cybersecurity?</h2>
-      <p>Students, researchers, and industry partners are welcome to get in touch.</p>
+      <p>Students, researchers, and industry collaborators are welcome to get in touch.</p>
       <div class="apply-actions">
         <a class="btn btn-primary" href="contact.php">Contact us</a>
       </div>
