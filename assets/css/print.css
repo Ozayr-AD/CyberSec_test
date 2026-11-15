@@ -49,6 +49,26 @@
   .research-card { background: #fff !important; }
   .research-title { color: #00575b !important; }
 
+  .student-alumni {
+    margin: 20px 0 !important;
+    padding: 0 !important;
+    border: 0 !important;
+    background: #fff !important;
+  }
+  .student-slider-controls { display: none !important; }
+  .student-alumni.is-slider-ready .student-alumni-track {
+    display: grid !important;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    overflow: visible !important;
+  }
+  .student-alumni.is-slider-ready .student-slide { flex: initial !important; }
+  .student-alumni-card {
+    min-height: 28mm;
+    box-shadow: none !important;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
   .content-card,
   .card,
   .tile,

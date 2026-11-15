@@ -1223,3 +1223,214 @@
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+/* Student alumni carousel */
+.student-alumni {
+  --student-slide-gap: 16px;
+  margin-top: clamp(56px, 7vw, 88px);
+  padding: clamp(24px, 4vw, 40px);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  background: linear-gradient(135deg, #f4fafa 0%, #fff 70%);
+}
+
+.student-alumni-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.student-alumni-copy { max-width: 620px; }
+
+.student-alumni-eyebrow {
+  margin-bottom: 5px;
+  color: var(--accent-dark);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.student-alumni .content-heading { margin-bottom: 4px; }
+
+.student-alumni-description,
+.student-alumni-empty {
+  color: var(--gray);
+  font-size: 14px;
+}
+
+.student-slider-controls {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  gap: 8px;
+}
+
+.student-slider-controls[hidden] { display: none; }
+
+.student-slider-status {
+  margin-right: 8px;
+  color: var(--faint);
+  font-size: 12px;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.student-slider-button {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border: 1px solid #b9d8d8;
+  border-radius: 50%;
+  background: #fff;
+  color: var(--accent-dark);
+  cursor: pointer;
+  transition: background-color 160ms ease, border-color 160ms ease, color 160ms ease;
+}
+
+.student-slider-button svg {
+  width: 19px;
+  height: 19px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+.student-slider-button:hover:not(:disabled) {
+  border-color: var(--accent-dark);
+  background: var(--accent-dark);
+  color: #fff;
+}
+
+.student-slider-button:disabled {
+  cursor: default;
+  opacity: 0.42;
+}
+
+.student-slider-button:focus-visible,
+.student-alumni-track:focus-visible {
+  outline: 3px solid var(--accent-dark);
+  outline-offset: 4px;
+}
+
+.student-alumni-track {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--student-slide-gap);
+  margin-top: 24px;
+}
+
+.student-alumni.is-slider-ready .student-alumni-track {
+  display: flex;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+
+.student-alumni.is-slider-ready .student-alumni-track::-webkit-scrollbar { display: none; }
+
+.student-slide {
+  min-width: 0;
+}
+
+.student-alumni.is-slider-ready .student-slide {
+  flex: 0 0 calc((100% - 3 * var(--student-slide-gap)) / 4);
+  scroll-snap-align: start;
+}
+
+.student-alumni-card {
+  position: relative;
+  display: flex;
+  min-height: 148px;
+  height: 100%;
+  align-items: flex-start;
+  flex-direction: column;
+  justify-content: flex-end;
+  gap: 14px;
+  overflow: hidden;
+  padding: 20px;
+  border-color: #d5e7e7;
+  border-radius: 15px;
+  background: linear-gradient(155deg, #fff 0%, #f4fafa 100%);
+  box-shadow: 0 5px 18px rgba(0, 87, 91, 0.045);
+  text-align: left;
+  transition: transform 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.student-alumni-card::after {
+  position: absolute;
+  top: -36px;
+  right: -34px;
+  width: 110px;
+  height: 110px;
+  border: 1px solid rgba(0, 159, 163, 0.1);
+  border-radius: 50%;
+  box-shadow: 0 0 0 14px rgba(0, 159, 163, 0.025), 0 0 0 29px rgba(0, 159, 163, 0.02);
+  content: "";
+  pointer-events: none;
+}
+
+.student-alumni-card:hover {
+  transform: translateY(-3px);
+  border-color: #9bcaca;
+  box-shadow: 0 10px 24px rgba(0, 87, 91, 0.1);
+}
+
+.student-alumni-monogram {
+  display: grid;
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+  place-items: center;
+  border: 1px solid #c6e3e2;
+  border-radius: 50%;
+  background: #e8f5f5;
+  color: var(--accent-dark);
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.student-alumni-name {
+  max-width: 100%;
+  color: var(--elte-dark);
+  font-size: 15px;
+  font-weight: 650;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.student-alumni-index {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  color: #829a9b;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 900px) {
+  .student-alumni-track { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .student-alumni.is-slider-ready .student-slide { flex-basis: calc((100% - var(--student-slide-gap)) / 2); }
+}
+
+@media (max-width: 600px) {
+  .student-alumni { padding: 22px 18px; }
+  .student-alumni-heading { align-items: flex-start; flex-direction: column; gap: 18px; }
+  .student-slider-controls { align-self: stretch; justify-content: flex-end; }
+  .student-alumni-track { grid-template-columns: minmax(0, 1fr); }
+  .student-alumni.is-slider-ready .student-slide { flex-basis: min(84%, 340px); }
+  .student-alumni-card { min-height: 138px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .student-slider-button,
+  .student-alumni-card { transition: none; }
+}

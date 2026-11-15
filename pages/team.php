@@ -3,6 +3,12 @@ $pageTitle = 'Our Team';
 $activePage = 'team';
 $pageHeading = 'Our Team';
 $pageIntro = 'Meet the researchers, developers, and student alumni behind the ELTE Cybersecurity Lab.';
+$studentsFile = __DIR__ . '/../data/students.json';
+$studentsJson = is_file($studentsFile) ? file_get_contents($studentsFile) : false;
+$studentsData = is_string($studentsJson) ? json_decode($studentsJson, true) : null;
+$students = is_array($studentsData)
+  ? array_slice(array_values(array_filter($studentsData, 'is_string')), 0, 25)
+  : [];
 include_once __DIR__ . '/../header.php';
 include_once __DIR__ . '/../includes/page-intro.php';
 ?>
@@ -36,28 +42,51 @@ include_once __DIR__ . '/../includes/page-intro.php';
         <article class="content-card person-card"><img class="person-photo" src="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/images/optimized/team/uzair.jpg" alt="Muhammad Uzair" width="256" height="256" loading="lazy" decoding="async"><div><h2><a href="https://www.linkedin.com/in/md-uzair-global" target="_blank" rel="noopener noreferrer" >Muhammad Uzair</a></h2><p>Frontend Developer &amp; Web Portal Developer</p><p>Built and maintains the lab portal and its project, publication, tool, and team resources.</p></div></article>
       </div>
     </section>
-    <section class="content-section">
-      <h2 class="content-heading">Students Alumni</h2>
-      <ul class="alumni-grid">
-        <li class="alumni-card">Husnain Ali</li>
-        <li class="alumni-card">Nigar Hajiyeva</li>
-        <li class="alumni-card">Tamás Horváth</li>
-        <li class="alumni-card">Alex Kovács</li>
-        <li class="alumni-card">Seyed Pedram Mousaviazar</li>
-        <li class="alumni-card">Tamás Nagy</li>
-        <li class="alumni-card">Anas Obaid</li>
-        <li class="alumni-card">Panna Ottó</li>
-        <li class="alumni-card">Kanan Orujov</li>
-        <li class="alumni-card">Obada Al Naddaf</li>
-        <li class="alumni-card">Arun Chittuparambil Polson</li>
-        <li class="alumni-card">Nour Hmeedan</li>
-        <li class="alumni-card">Nargiz Aghayeva</li>
-        <li class="alumni-card">Yehao Zhou</li>
-        <li class="alumni-card">Yasin Abdullah</li>
-        <li class="alumni-card">Amina Isazade</li>
-        <li class="alumni-card">Sanon Isooba</li>
-      </ul>
+    <section class="content-section student-alumni" data-student-slider aria-labelledby="student-alumni-title">
+      <div class="student-alumni-heading">
+        <div class="student-alumni-copy">
+          <p class="student-alumni-eyebrow">Our student community</p>
+          <h2 class="content-heading" id="student-alumni-title">Students and alumni</h2>
+          <p class="student-alumni-description">Meet the students and alumni who have been part of the lab.</p>
+        </div>
+        <?php if (count($students) > 0): ?>
+          <div class="student-slider-controls" data-slider-controls hidden>
+            <span class="student-slider-status" data-slider-status aria-live="polite"></span>
+            <button class="student-slider-button" type="button" data-slider-previous aria-label="Show previous students" disabled>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14.5 5-7 7 7 7" /></svg>
+            </button>
+            <button class="student-slider-button" type="button" data-slider-next aria-label="Show next students">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9.5 5 7 7-7 7" /></svg>
+            </button>
+          </div>
+        <?php endif; ?>
+      </div>
+      <?php if (count($students) > 0): ?>
+        <ul class="alumni-grid student-alumni-track" data-slider-track tabindex="0" aria-label="Student alumni">
+          <?php foreach ($students as $index => $student): ?>
+            <?php
+              $nameParts = preg_split('/\s+/u', trim($student), -1, PREG_SPLIT_NO_EMPTY) ?: [];
+              $initials = '';
+              foreach (array_slice($nameParts, 0, 2) as $namePart) {
+                if (preg_match('/^./u', $namePart, $initialMatch)) {
+                  $initials .= strtoupper($initialMatch[0]);
+                }
+              }
+            ?>
+            <li class="student-slide">
+              <article class="alumni-card student-alumni-card">
+                <span class="student-alumni-monogram" aria-hidden="true"><?= htmlspecialchars($initials, ENT_QUOTES, 'UTF-8') ?></span>
+                <span class="student-alumni-name"><?= htmlspecialchars(trim($student), ENT_QUOTES, 'UTF-8') ?></span>
+                <span class="student-alumni-index" aria-hidden="true"><?= sprintf('%02d', $index + 1) ?></span>
+              </article>
+            </li>
+          <?php endforeach; ?>
+        </ul>
+      <?php else: ?>
+        <p class="student-alumni-empty">Student profiles will be added soon.</p>
+      <?php endif; ?>
     </section>
   </div>
 </main>
+<script src="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/js/student-slider.js" defer></script>
 <?php include __DIR__ . '/../footer.php'; ?>
