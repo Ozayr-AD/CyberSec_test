@@ -9,6 +9,50 @@ include_once __DIR__ . '/../includes/page-intro.php';
 ?>
 <main class="page-content">
   <div class="container">
+    <?php if (($_GET['news_update'] ?? '') === 'added'): ?>
+      <p class="news-add-result" role="status">The update was added to the news feed.</p>
+    <?php endif; ?>
+    <section class="news-add-panel  updatenewsjson" aria-labelledby="news-add-heading" hidden>
+      <div class="news-add-panel-heading">
+        <div>
+          <p class="news-add-eyebrow">CONTRIBUTE AN UPDATE</p>
+          <h2 id="news-add-heading">Have news to share?</h2>
+        </div>
+        <button class="btn btn-primary" id="news-add-toggle" type="button" aria-expanded="false" aria-controls="news-add-form">Add an update</button>
+      </div>
+      <form class="news-add-form" id="news-add-form" action="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>news-add.php" method="post" hidden>
+        <div class="news-add-fields">
+          <div class="news-add-field news-add-field--wide">
+            <label for="news-add-title">Update title</label>
+            <input id="news-add-title" name="title" type="text" maxlength="300" required>
+          </div>
+          <div class="news-add-field news-add-field--wide">
+            <label for="news-add-home-title">Short homepage title <span>Optional</span></label>
+            <input id="news-add-home-title" name="home_title" type="text" maxlength="160">
+          </div>
+          <div class="news-add-field">
+            <label for="news-add-category">Category</label>
+            <select id="news-add-category" name="category" required>
+              <option value="" selected disabled>Choose a category</option>
+              <option>Publication</option>
+              <option>Community</option>
+              <option>Conference</option>
+              <option>Tools</option>
+              <option>Event</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="news-add-field">
+            <label for="news-add-date">Update month</label>
+            <input id="news-add-date" name="date_value" type="month" value="<?= date('Y-m') ?>" required>
+          </div>
+        </div>
+        <div class="news-add-actions">
+          <button class="btn btn-primary" type="submit">Add update</button>
+          <button class="news-add-cancel" id="news-add-cancel" type="button">Cancel</button>
+        </div>
+      </form>
+    </section>
     <div class="news-archive" aria-label="News archive">
       <?php foreach ($newsItems as $item): ?>
         <article class="news-archive-item" id="news-<?= htmlspecialchars($item['id'], ENT_QUOTES, 'UTF-8') ?>">
@@ -25,4 +69,27 @@ include_once __DIR__ . '/../includes/page-intro.php';
     </div>
   </div>
 </main>
+<script>
+  (() => {
+    const panel = document.querySelector('.updatenewsjson');
+    const toggle = document.querySelector('#news-add-toggle');
+    const form = document.querySelector('#news-add-form');
+
+    const setFormOpen = (isOpen) => {
+      form.hidden = !isOpen;
+      toggle.setAttribute('aria-expanded', String(isOpen));
+      if (isOpen) form.querySelector('[name="title"]').focus();
+    };
+
+    document.addEventListener('keydown', (event) => {
+      if (event.ctrlKey && (event.key === '+' || event.code === 'NumpadAdd')) {
+        event.preventDefault();
+        panel.hidden = !panel.hidden;
+      }
+    });
+
+    toggle.addEventListener('click', () => setFormOpen(form.hidden));
+    document.querySelector('#news-add-cancel').addEventListener('click', () => setFormOpen(false));
+  })();
+</script>
 <?php include __DIR__ . '/../footer.php'; ?>

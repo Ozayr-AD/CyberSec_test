@@ -216,8 +216,7 @@ include_once __DIR__ . '/../header.php';
       <h2>Curious about cybersecurity?</h2>
       <p>Students, researchers, and industry partners are welcome to get in touch.</p>
       <div class="apply-actions">
-        <a class="btn btn-primary" href="mailto:zak@inf.elte.hu">Email the lab</a>
-        <a class="btn btn-outline" href="contact.php">Contact us</a>
+        <a class="btn btn-primary" href="contact.php">Contact us</a>
       </div>
     </div>
   </section>
