@@ -63,7 +63,22 @@ include_once __DIR__ . '/../includes/page-intro.php';
               <time datetime="<?= htmlspecialchars($item['date_value'], ENT_QUOTES, 'UTF-8') ?>"><?= htmlspecialchars($item['date'], ENT_QUOTES, 'UTF-8') ?></time>
             </span>
           </div>
-          <h2><?= htmlspecialchars($item['title'], ENT_QUOTES, 'UTF-8') ?></h2>
+          <div class="news-archive-content">
+            <h2><?= htmlspecialchars($item['title'], ENT_QUOTES, 'UTF-8') ?></h2>
+            <?php if (!empty($item['image'])): ?>
+              <figure class="news-archive-figure">
+                <img
+                  src="<?= htmlspecialchars($base . 'assets/images/' . ltrim($item['image'], '/'), ENT_QUOTES, 'UTF-8') ?>"
+                  alt="<?= htmlspecialchars($item['image_alt'] ?? '', ENT_QUOTES, 'UTF-8') ?>"
+                  loading="lazy"
+                  decoding="async"
+                >
+                <?php if (!empty($item['image_caption'])): ?>
+                  <figcaption><?= htmlspecialchars($item['image_caption'], ENT_QUOTES, 'UTF-8') ?></figcaption>
+                <?php endif; ?>
+              </figure>
+            <?php endif; ?>
+          </div>
         </article>
       <?php endforeach; ?>
     </div>
