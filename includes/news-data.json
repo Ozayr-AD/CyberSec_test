@@ -1,5 +1,16 @@
 [
     {
+        "id": "new-lab-cohort",
+        "date": "Nov 2026",
+        "category": "People",
+        "title": "A new cohort begins work at the ELTE Cybersecurity Lab",
+        "home_title": "A new cohort begins work at the lab",
+        "date_value": "2026-11",
+        "image": "gallery/team.jpg",
+        "image_alt": "ELTE Cybersecurity Lab members meeting around a table.",
+        "image_caption": "Members of the lab meeting together in the department."
+    },
+    {
         "id": "journal-paper-published",
         "date": "Oct 2026",
         "category": "Publication",

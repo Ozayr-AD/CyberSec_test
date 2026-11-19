@@ -12,6 +12,7 @@ $photos = [
   ['optimized/gallery/hallway2.jpg', 'University hallway', 'Inside the university', 'standard', 'gallery/hallway2.jpg'],
   ['gallery/Hallway.jpg', 'Campus corridor', 'Inside the university', 'tall', 'gallery/Hallway.jpg'],
   ['gallery/class-hallway.jpg', 'Classroom hallway', 'Inside the university', 'standard', 'gallery/class-hallway.jpg'],
+  ['gallery/team.jpg', 'ELTE Cybersecurity Lab members meeting around a table', 'People', 'wide', 'gallery/team.jpg'],
 ];
 include_once __DIR__ . '/../header.php';
 include_once __DIR__ . '/../includes/page-intro.php';
