@@ -29,7 +29,7 @@ $activePage = $activePage ?? '';
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title><?= htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8') ?> — Eötvös Loránd University</title>
+<title><?= htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8') ?> — ELTE Cybersecurity Lab</title>
 <link rel="icon" href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/icon-favicons/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/icon-favicons/favicon.svg">
 <link rel="icon" type="image/png" href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/icon-favicons/favicon-32x32.png" sizes="32x32">
@@ -63,7 +63,7 @@ $activePage = $activePage ?? '';
 <header class="site-header">
   <div class="container header-inner">
     <div class="brand-row">
-      <a class="brand" href="https://www.elte.hu/" aria-label="Eötvös Loránd University homepage">
+      <a class="brand" href="https://www.cyberseclab.elte.hu/" aria-label="Cybersecurity Lab homepage">
         <?php $logoIdPrefix = 'header-logo'; include __DIR__ . '/assets/logo.php'; unset($logoIdPrefix); ?>
       </a>
     </div>
