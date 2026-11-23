@@ -67,7 +67,7 @@ $activePage = $activePage ?? '';
 <header class="site-header">
   <div class="container header-inner">
     <div class="brand-row">
-      <a class="brand" href="https://cyberseclab.elte.hu/" aria-label="Cybersecurity Lab homepage">
+      <a class="brand" href="https://www.cyberseclab.elte.hu/" aria-label="Cybersecurity Lab homepage">
         <?php $logoIdPrefix = 'header-logo'; include __DIR__ . '/assets/logo.php'; unset($logoIdPrefix); ?>
       </a>
     </div>
