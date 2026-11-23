@@ -610,24 +610,6 @@
 }
 .news-add-panel button[hidden] { display: none; }
 
-.news-add-admin-actions {
-  display: flex;
-  align-items: center;
-  gap: 14px;
-}
-
-.news-add-logout {
-  padding: 10px 4px;
-  border: 0;
-  background: transparent;
-  color: var(--brand-dark);
-  cursor: pointer;
-  font: inherit;
-  font-weight: 600;
-}
-
-.news-add-logout:hover { text-decoration: underline; }
-
 .news-add-eyebrow {
   margin: 0 0 6px;
   color: var(--accent-dark);

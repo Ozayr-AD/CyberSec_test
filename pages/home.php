@@ -3,6 +3,7 @@ $pageTitle = 'Cybersecurity Lab';
 $activePage = 'home';
 require_once __DIR__ . '/../includes/news-data.php';
 include_once __DIR__ . '/../header.php';
+
 ?>
 <main id="main-content">
   <section class="hero">
@@ -73,7 +74,6 @@ include_once __DIR__ . '/../header.php';
           </ol>
           <a class="updates-card-link" href="news.php">View all news <span aria-hidden="true">&#8594;</span></a>
         </article>
-        <?php if (false): ?>
         <article class="updates-card">
           <span class="updates-card-label">Latest research</span>
           <h3>B5G Network Security</h3>
@@ -86,15 +86,6 @@ include_once __DIR__ . '/../header.php';
           <p>IEEE NetSoft</p>
           <a class="updates-card-link" href="publications.php">Browse publications <span aria-hidden="true">&#8594;</span></a>
         </article>
-        <?php endif; ?>
-        <?php if (false): ?>
-          <article class="updates-card">
-            <span class="updates-card-label"><?= htmlspecialchars($highlight['type'], ENT_QUOTES, 'UTF-8') ?> <span aria-hidden="true">·</span> <?= htmlspecialchars($highlight['date'], ENT_QUOTES, 'UTF-8') ?></span>
-            <h3><?= htmlspecialchars($highlight['title'], ENT_QUOTES, 'UTF-8') ?></h3>
-            <p><?= htmlspecialchars($highlight['description'], ENT_QUOTES, 'UTF-8') ?></p>
-            <a class="updates-card-link" href="<?= htmlspecialchars($highlight['href'], ENT_QUOTES, 'UTF-8') ?>">View update <span aria-hidden="true">&#8594;</span></a>
-          </article>
-        <?php endif; ?>
       </div>
     </div>
   </section>
@@ -203,29 +194,6 @@ include_once __DIR__ . '/../header.php';
         </div>
         <p class="research-more-link"><a class="text-link" href="research.php">Explore all research areas <span aria-hidden="true">→</span></a></p>
       </section>
-    </div>
-  </section>
-
-  <section class="elte-video-section" aria-labelledby="elte-video-title">
-    <div class="container elte-video-layout">
-      <div class="elte-video-copy">
-        <span class="kicker">Study at ELTE</span>
-        <h2 id="elte-video-title">Build your future in Budapest</h2>
-        <p>Discover student life at Eötvös Loránd University, in a city full of culture, energy, and new opportunities.</p>
-        <a class="btn btn-primary" href="https://www.elte.hu/en" target="_blank" rel="noopener noreferrer">
-          Explore ELTE <span aria-hidden="true">&#8599;</span>
-        </a>
-      </div>
-      <div class="elte-video-frame">
-        <iframe
-          src="https://www.youtube-nocookie.com/embed/qOlEE2SvmhU"
-          title="Study at ELTE in the Vibrant City of Budapest"
-          loading="lazy"
-          referrerpolicy="strict-origin-when-cross-origin"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          allowfullscreen
-        ></iframe>
-      </div>
     </div>
   </section>
 
