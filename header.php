@@ -74,11 +74,7 @@ $activePage = $activePage ?? '';
 <header class="site-header">
   <div class="container header-inner">
     <div class="brand-row">
-<<<<<<< HEAD
-      <a class="brand" href="https://www.cyberseclab.elte.hu/" aria-label="Cybersecurity Lab homepage">
-=======
-      <a class="brand" href="https://www.elte.hu/" aria-label="Eötvös Loránd University homepage">
->>>>>>> parent of 71b0100 (Merge branch 'main' into intern/updates)
+      <a class="brand" href="https://cyberseclab.elte.hu/" aria-label="Cybersecurity Lab homepage">
         <?php $logoIdPrefix = 'header-logo'; include __DIR__ . '/assets/logo.php'; unset($logoIdPrefix); ?>
       </a>
     </div>
