@@ -32,7 +32,8 @@
         "category": "Conference",
         "title": "Research results on Edge-Assisted Trust Establishment and Pre-Authentication for 6G Networks presented at IEEE NetSoft 2026 in Berlin",
         "home_title": "Research presented at IEEE NetSoft 2026",
-        "date_value": "2026-06"
+        "date_value": "2026-06",
+        "related_project": "b5g-network-security"
     },
     {
         "id": "security-gauntlet-v2",
