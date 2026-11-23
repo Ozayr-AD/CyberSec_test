@@ -2,6 +2,37 @@
 $pageTitle = 'Cybersecurity Lab';
 $activePage = 'home';
 require_once __DIR__ . '/../includes/news-data.php';
+
+$latestPublication = null;
+$latestResearch = null;
+$latestProjectActivity = null;
+foreach ($newsItems as $item) {
+  $category = strtolower((string) ($item['category'] ?? ''));
+  if ($latestPublication === null && $category === 'publication') $latestPublication = $item;
+  if ($latestResearch === null && in_array($category, ['research', 'conference'], true)) $latestResearch = $item;
+  if ($latestProjectActivity === null && ($category === 'project' || !empty($item['related_project']))) $latestProjectActivity = $item;
+}
+
+$latestHighlights = [];
+if ($latestPublication !== null) {
+  $latestHighlights[] = ['type' => 'Publication', 'date' => $latestPublication['date'], 'date_value' => $latestPublication['date_value'], 'title' => $latestPublication['home_title'] ?? $latestPublication['title'], 'href' => 'news.php#news-' . $latestPublication['id'], 'link' => 'Read update'];
+}
+if ($latestResearch !== null) {
+  $latestHighlights[] = ['type' => 'Research', 'date' => $latestResearch['date'], 'date_value' => $latestResearch['date_value'], 'title' => $latestResearch['home_title'] ?? $latestResearch['title'], 'href' => 'news.php#news-' . $latestResearch['id'], 'link' => 'Read update'];
+}
+if ($latestProjectActivity !== null) {
+  $isProjectUpdate = strtolower((string) ($latestProjectActivity['category'] ?? '')) === 'project';
+  $latestHighlights[] = [
+    'type' => 'Project',
+    'date' => $latestProjectActivity['date'],
+    'date_value' => $latestProjectActivity['date_value'],
+    'title' => $isProjectUpdate ? ($latestProjectActivity['home_title'] ?? $latestProjectActivity['title']) : 'B5G Network Security',
+    'href' => 'projects.php',
+    'link' => 'Explore project',
+  ];
+}
+usort($latestHighlights, static fn(array $a, array $b): int => strcmp((string) $b['date_value'], (string) $a['date_value']));
+
 include_once __DIR__ . '/../header.php';
 ?>
 <main id="main-content">
@@ -73,28 +104,13 @@ include_once __DIR__ . '/../header.php';
           </ol>
           <a class="updates-card-link" href="news.php">View all news <span aria-hidden="true">&#8594;</span></a>
         </article>
-        <?php if (false): ?>
-        <article class="updates-card">
-          <span class="updates-card-label">Latest research</span>
-          <h3>B5G Network Security</h3>
-          <p>Research on authentication, core-network protection, and detecting malicious devices in beyond-5G environments.</p>
-          <a class="updates-card-link" href="projects.php">Explore the project <span aria-hidden="true">&#8594;</span></a>
-        </article>
-        <article class="updates-card">
-          <span class="updates-card-label">Latest publication · 2026</span>
-          <h3>Edge-Assisted Trust Establishment and Pre-Authentication for 6G Networks</h3>
-          <p>IEEE NetSoft</p>
-          <a class="updates-card-link" href="publications.php">Browse publications <span aria-hidden="true">&#8594;</span></a>
-        </article>
-        <?php endif; ?>
-        <?php if (false): ?>
-          <article class="updates-card">
+        <?php foreach ($latestHighlights as $highlight): ?>
+          <article class="updates-card updates-card-highlight">
             <span class="updates-card-label"><?= htmlspecialchars($highlight['type'], ENT_QUOTES, 'UTF-8') ?> <span aria-hidden="true">·</span> <?= htmlspecialchars($highlight['date'], ENT_QUOTES, 'UTF-8') ?></span>
             <h3><?= htmlspecialchars($highlight['title'], ENT_QUOTES, 'UTF-8') ?></h3>
-            <p><?= htmlspecialchars($highlight['description'], ENT_QUOTES, 'UTF-8') ?></p>
-            <a class="updates-card-link" href="<?= htmlspecialchars($highlight['href'], ENT_QUOTES, 'UTF-8') ?>">View update <span aria-hidden="true">&#8594;</span></a>
+            <a class="updates-card-link" href="<?= htmlspecialchars($highlight['href'], ENT_QUOTES, 'UTF-8') ?>"><?= htmlspecialchars($highlight['link'], ENT_QUOTES, 'UTF-8') ?> <span aria-hidden="true">&#8594;</span></a>
           </article>
-        <?php endif; ?>
+        <?php endforeach; ?>
       </div>
     </div>
   </section>
