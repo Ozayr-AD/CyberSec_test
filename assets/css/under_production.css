@@ -58,11 +58,11 @@
   line-height: 1.5;
 }
 
-@media (max-width: 600px) {
+@media (max-width: 760px) {
   .under-production-banner {
-    align-items: flex-start;
+    align-items: center;
     justify-content: flex-start;
-    padding: 12px 20px;
+    padding: 8px 20px;
   }
 
   .under-production-content {
@@ -70,6 +70,6 @@
   }
 
   .under-production-banner .under-production-message {
-    margin-top: 2px;
+    display: none;
   }
 }
