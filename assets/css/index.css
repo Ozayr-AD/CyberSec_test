@@ -178,8 +178,8 @@
 
 .news-spotlight-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  grid-template-rows: repeat(3, minmax(120px, auto));
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto;
   align-items: stretch;
   gap: 18px;
 }
@@ -197,7 +197,8 @@
 }
 
 .updates-card-news {
-  grid-row: span 3;
+  grid-column: auto;
+  grid-row: auto;
   background: #073f47;
   border-color: #073f47;
   color: #f7ffff;
@@ -233,19 +234,6 @@
   color: var(--gray);
   font-size: 14px;
   line-height: 1.65;
-}
-
-.updates-card-highlight {
-  padding: 18px 22px;
-}
-
-.updates-card-highlight .updates-card-label {
-  margin-bottom: 8px;
-}
-
-.updates-card-highlight h3 {
-  margin-bottom: 4px;
-  font-size: clamp(17px, 1.6vw, 20px);
 }
 
 .news-timeline {
