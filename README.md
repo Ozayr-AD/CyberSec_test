@@ -284,3 +284,27 @@ Looking for applied cybersecurity research partnerships? Contact us through the 
 <sub><sup>Portal developed by <a href="https://github.com/ELUCKTRON">Saeed Fathallah Khanloo</a></sup></sub>
 
 </div>
+
+## Local URL routing
+
+Apache uses the root `.htaccess` rules. PHP's built-in server ignores
+`.htaccess`; start it from the project directory with
+`php -S 127.0.0.1:8000 router.php` to use `/en/home`, `/en/news`, and the
+extension-free English routes locally. Legacy root `.php` page URLs redirect
+to their `/en/...` equivalents.
+
+## Admin news security setup
+
+News editing requires an authenticated administrator. Admin credentials are
+stored in `data/admin-users.json` as password hashes; plaintext passwords must
+never be stored. That file is ignored by Git and blocked from direct web access.
+Use `data/admin-users.example.json` as the empty template, then add records with
+unique integer `id` values, usernames, and hashes created with PHP's
+`password_hash()` function. Keep the populated file out of commits and copy it
+to the server through a private deployment channel. The local admin record is
+provisioned only in this workspace.
+
+Session cookies are HTTP-only and SameSite=Lax, session IDs rotate at sign-in,
+and login, news submission, and logout use CSRF tokens. Use HTTPS in production
+so the admin cookie is marked Secure. `/hu` routes return 404 until Hungarian
+pages are available; English home and news use `/en/home` and `/en/news`.

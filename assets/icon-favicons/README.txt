@@ -1,10 +1,6 @@
-Copy these files to the root of your site, then add the following to the <head> of your pages:
-
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="icon" href="/favicon-32x32.png" type="image/png" sizes="32x32">
-<link rel="icon" href="/favicon-16x16.png" type="image/png" sizes="16x16">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="manifest" href="/site.webmanifest">
+These files are served from this directory. The shared head in `header.php`
+builds their URLs from the application base path, so they work from the root,
+localized routes, and deployments in a subdirectory. The PHP development router
+and Apache also map `/favicon.ico` to this directory for browser fallback requests.
 
 Set "name" and "short_name" in site.webmanifest to the name of your site.

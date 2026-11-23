@@ -3,24 +3,36 @@ $pageTitle = 'News';
 $activePage = 'news';
 $pageHeading = 'News';
 $pageIntro = 'Updates, publications, and events from the ELTE Cybersecurity Lab.';
+require_once __DIR__ . '/../auth/AdminAuth.php';
+AdminAuth::startSession();
+$isAdmin = AdminAuth::check();
+$adminCsrfToken = $isAdmin ? AdminAuth::csrfToken() : '';
 require_once __DIR__ . '/../includes/news-data.php';
 include_once __DIR__ . '/../header.php';
 include_once __DIR__ . '/../includes/page-intro.php';
 ?>
 <main class="page-content">
   <div class="container">
-    <?php if (($_GET['news_update'] ?? '') === 'added'): ?>
+    <?php if ($isAdmin && ($_GET['news_update'] ?? '') === 'added'): ?>
       <p class="news-add-result" role="status">The update was added to the news feed.</p>
     <?php endif; ?>
-    <section class="news-add-panel  updatenewsjson" aria-labelledby="news-add-heading" hidden>
+    <?php if ($isAdmin): ?>
+    <section class="news-add-panel" aria-labelledby="news-add-heading">
       <div class="news-add-panel-heading">
         <div>
-          <p class="news-add-eyebrow">CONTRIBUTE AN UPDATE</p>
-          <h2 id="news-add-heading">Have news to share?</h2>
+          <p class="news-add-eyebrow">SIGNED IN AS <?= htmlspecialchars((string)($_SESSION['admin_username'] ?? 'Admin'), ENT_QUOTES, 'UTF-8') ?></p>
+          <h2 id="news-add-heading">Manage lab news</h2>
         </div>
-        <button class="btn btn-primary" id="news-add-toggle" type="button" aria-expanded="false" aria-controls="news-add-form">Add an update</button>
+        <div class="news-add-admin-actions">
+          <button class="btn btn-primary" id="news-add-toggle" type="button" aria-expanded="false" aria-controls="news-add-form">Add an update</button>
+          <form action="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>admin/logout.php" method="post">
+            <input type="hidden" name="csrf_token" value="<?= htmlspecialchars($adminCsrfToken, ENT_QUOTES, 'UTF-8') ?>">
+            <button class="news-add-logout" type="submit">Sign out</button>
+          </form>
+        </div>
       </div>
       <form class="news-add-form" id="news-add-form" action="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>news-add.php" method="post" hidden>
+        <input type="hidden" name="csrf_token" value="<?= htmlspecialchars($adminCsrfToken, ENT_QUOTES, 'UTF-8') ?>">
         <div class="news-add-fields">
           <div class="news-add-field news-add-field--wide">
             <label for="news-add-title">Update title</label>
@@ -53,6 +65,7 @@ include_once __DIR__ . '/../includes/page-intro.php';
         </div>
       </form>
     </section>
+    <?php endif; ?>
     <div class="news-archive" aria-label="News archive">
       <?php foreach ($newsItems as $item): ?>
         <article class="news-archive-item" id="news-<?= htmlspecialchars($item['id'], ENT_QUOTES, 'UTF-8') ?>">
@@ -84,9 +97,9 @@ include_once __DIR__ . '/../includes/page-intro.php';
     </div>
   </div>
 </main>
+<?php if ($isAdmin): ?>
 <script>
   (() => {
-    const panel = document.querySelector('.updatenewsjson');
     const toggle = document.querySelector('#news-add-toggle');
     const form = document.querySelector('#news-add-form');
 
@@ -96,15 +109,9 @@ include_once __DIR__ . '/../includes/page-intro.php';
       if (isOpen) form.querySelector('[name="title"]').focus();
     };
 
-    document.addEventListener('keydown', (event) => {
-      if (event.ctrlKey && (event.key === '+' || event.code === 'NumpadAdd')) {
-        event.preventDefault();
-        panel.hidden = !panel.hidden;
-      }
-    });
-
     toggle.addEventListener('click', () => setFormOpen(form.hidden));
     document.querySelector('#news-add-cancel').addEventListener('click', () => setFormOpen(false));
   })();
 </script>
+<?php endif; ?>
 <?php include __DIR__ . '/../footer.php'; ?>
