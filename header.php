@@ -47,6 +47,13 @@ $activePage = $activePage ?? '';
 <link rel="icon" type="image/png" href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/icon-favicons/favicon-16x16.png?v=<?= rawurlencode($iconVersion) ?>" sizes="16x16">
 <link rel="apple-touch-icon" href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/icon-favicons/apple-touch-icon.png?v=<?= rawurlencode($iconVersion) ?>">
 <link rel="manifest" href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/icon-favicons/site.webmanifest?v=<?= rawurlencode($iconVersion) ?>">
+<title><?= htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8') ?> — ELTE Cybersecurity Lab</title>
+<link rel="icon" href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/icon-favicons/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/icon-favicons/favicon.svg">
+<link rel="icon" type="image/png" href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/icon-favicons/favicon-32x32.png" sizes="32x32">
+<link rel="icon" type="image/png" href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/icon-favicons/favicon-16x16.png" sizes="16x16">
+<link rel="apple-touch-icon" href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/icon-favicons/apple-touch-icon.png">
+<link rel="manifest" href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/icon-favicons/site.webmanifest">
 <meta name="theme-color" content="#009FA3">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -74,7 +81,7 @@ $activePage = $activePage ?? '';
 <header class="site-header">
   <div class="container header-inner">
     <div class="brand-row">
-      <a class="brand" href="https://www.elte.hu/" aria-label="Eötvös Loránd University homepage">
+      <a class="brand" href="https://cyberseclab.elte.hu/" aria-label="Cybersecurity Lab homepage">
         <?php $logoIdPrefix = 'header-logo'; include __DIR__ . '/assets/logo.php'; unset($logoIdPrefix); ?>
       </a>
     </div>
