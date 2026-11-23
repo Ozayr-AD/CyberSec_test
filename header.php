@@ -29,7 +29,11 @@ $activePage = $activePage ?? '';
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<<<<<<< HEAD
 <title><?= htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8') ?> — ELTE Cybersecurity Lab</title>
+=======
+<title><?= htmlspecialchars($pageTitle, ENT_QUOTES, 'UTF-8') ?> — Eötvös Loránd University</title>
+>>>>>>> parent of b3191f8 (Add this one to the main page: `<iframe width="464" height="825" src="https://www.youtube.com/embed/qOlEE2SvmhU" title="Study at ELTE in the Vibrant City of Budapest" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`[DONE])
 <link rel="icon" href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/icon-favicons/favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/icon-favicons/favicon.svg">
 <link rel="icon" type="image/png" href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/icon-favicons/favicon-32x32.png" sizes="32x32">
