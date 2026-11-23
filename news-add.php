@@ -1,17 +1,8 @@
 <?php
-require_once __DIR__ . '/auth/AdminAuth.php';
-header('Cache-Control: no-store');
-
 if (($_SERVER['REQUEST_METHOD'] ?? '') !== 'POST') {
   http_response_code(405);
   header('Allow: POST');
   exit('Method not allowed.');
-}
-
-AdminAuth::requireLogin();
-if (!AdminAuth::validCsrfToken($_POST['csrf_token'] ?? null)) {
-  http_response_code(403);
-  exit('Request rejected. Refresh the page and try again.');
 }
 
 $origin = $_SERVER['HTTP_ORIGIN'] ?? '';
@@ -113,5 +104,5 @@ try {
 
 flock($lockHandle, LOCK_UN);
 fclose($lockHandle);
-header('Location: ' . AdminAuth::baseUrl() . 'news.php?news_update=added', true, 303);
+header('Location: news.php?news_update=added', true, 303);
 exit;

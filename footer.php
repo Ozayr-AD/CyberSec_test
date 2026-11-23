@@ -71,7 +71,6 @@ require_once __DIR__ . '/includes/news-data.php';
 <?php if (($activePage ?? '') === 'home'): ?>
   <script src="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/js/hero-network.js" defer></script>
 <?php endif; ?>
-<script src="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/js/site-nav.js" defer></script>
 <script src="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/js/news-widget.js" defer></script>
 </body>
 </html>
