@@ -142,12 +142,10 @@ include_once __DIR__ . '/../includes/header.php';
           <p class="research-directions-lede"><?= t('Specific questions connect these themes to protocols, systems, and people.', 'Konkrét kérdések kötik össze ezeket a témákat protokollokkal, rendszerekkel és emberekkel.') ?></p>
         </div>
         <div class="research-direction-list">
-          <article class="research-direction"><h4><?= t('Post-Quantum Cryptography', 'Posztkvantum-kriptográfia') ?></h4><p><?= t('Quantum-resistant schemes and their real-world implementation trade-offs.', 'Kvantumbiztos sémák és gyakorlati megvalósításuk kompromisszumai.') ?></p></article>
-          <article class="research-direction"><h4><?= t('Zero-Knowledge and Secret Sharing', 'Nulla ismeretű bizonyítások és titokmegosztás') ?></h4><p><?= t('Proving facts and distributing trust without exposing sensitive information.', 'Állítások bizonyítása és a bizalom elosztása érzékeny információk felfedése nélkül.') ?></p></article>
-          <article class="research-direction"><h4><?= t('AI-Supported Security', 'MI-támogatott biztonság') ?></h4><p><?= t('Robust machine learning for threat detection and security evaluation.', 'Robusztus gépi tanulás fenyegetésészleléshez és biztonsági értékeléshez.') ?></p></article>
-          <article class="research-direction"><h4><?= t('Federated Learning Privacy', 'Adatvédelem a föderált tanulásban') ?></h4><p><?= t('Collaborative model training that protects data and model updates.', 'Közös modelltanítás, amely védi az adatokat és a modellfrissítéseket.') ?></p></article>
-          <article class="research-direction"><h4><?= t('Cyber Intelligence and Resilience', 'Kiberfelderítés és ellenálló képesség') ?></h4><p><?= t('Infrastructure hardening and analysis of security threats.', 'Infrastruktúra-megerősítés és biztonsági fenyegetések elemzése.') ?></p></article>
-          <article class="research-direction"><h4><?= t('Fraud-Prevention Security', 'Csalásmegelőzés') ?></h4><p><?= t('Applied defenses for financial systems and end users.', 'Alkalmazott védelem pénzügyi rendszerek és végfelhasználók számára.') ?></p></article>
+          <?php foreach ($researchAreas as $area): ?>
+            <?php $direction = is_array($area['direction'] ?? null) ? $area['direction'] : []; ?>
+            <article class="research-direction"><h4><?= e(tr($direction['title'] ?? '')) ?></h4><p><?= e(tr($direction['summary'] ?? '')) ?></p></article>
+          <?php endforeach; ?>
         </div>
         <p class="research-more-link"><a class="text-link" href="<?= e(page_url('research.php')) ?>"><?= t('Explore all research areas', 'Összes kutatási terület') ?> <span aria-hidden="true">→</span></a></p>
       </section>

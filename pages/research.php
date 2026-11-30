@@ -19,6 +19,10 @@ include_once __DIR__ . '/../includes/page-intro.php';
           <span class="card-label"><?= sprintf('%02d', $index + 1) ?> · <?= e(tr($area['label'])) ?></span>
           <h2><?= e(tr($area['title'])) ?></h2>
           <p><?= e(tr($area['description'])) ?></p>
+          <?php $direction = is_array($area['direction'] ?? null) ? $area['direction'] : null; ?>
+          <?php if ($direction !== null): ?>
+            <p><strong><?= e(tr($direction['title'])) ?></strong><br><?= e(tr($direction['summary'])) ?></p>
+          <?php endif; ?>
         </article>
       <?php endforeach; ?>
     </div>

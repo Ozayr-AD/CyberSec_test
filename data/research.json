@@ -11,6 +11,10 @@
     "description": {
       "en": "We study security and privacy in modern machine-learning systems, including adversarial ML, federated learning, and distributed AI pipelines. Our work examines poisoning, inference, evasion, and privacy attacks, alongside robust training, secure aggregation, anomaly detection, model supply-chain protection, and trustworthy deployment.",
       "hu": "A modern gépi tanulási rendszerek biztonságát és adatvédelmét kutatjuk, beleértve az ellenséges gépi tanulást, a föderált tanulást és az elosztott MI-folyamatokat. Vizsgáljuk a mérgezéses, következtetési, kijátszásos és adatvédelmi támadásokat, valamint a robusztus tanítást, a biztonságos aggregációt, az anomáliadetektálást, a modellek ellátási láncának védelmét és a megbízható telepítést."
+    },
+    "direction": {
+      "title": { "en": "Privacy-Preserving and Robust Machine Learning", "hu": "Adatvédelmet biztosító és robusztus gépi tanulás" },
+      "summary": { "en": "Secure model training and evaluation against poisoning, inference, and evasion attacks.", "hu": "Modelltanítás és értékelés védelme mérgezéses, következtetési és kijátszásos támadások ellen." }
     }
   },
   {
@@ -25,6 +29,10 @@
     "description": {
       "en": "Research focuses on authentication, access control, identity federation, and adaptive security for cloud environments. We explore decentralized identity and verifiable credentials, zero-trust architectures, cloud-native security controls, and operational resilience.",
       "hu": "Kutatásunk a felhőkörnyezetek hitelesítésére, hozzáférés-szabályozására, identitásösszekapcsolására és alkalmazkodó védelmére összpontosít. Foglalkozunk a decentralizált identitással és az ellenőrizhető hitelesítő adatokkal, a zero-trust architektúrákkal, a felhőalapú biztonsági mechanizmusokkal és az üzemeltetési ellenálló képességgel."
+    },
+    "direction": {
+      "title": { "en": "Cloud, Identity, and Zero-Trust Security", "hu": "Felhő-, identitás- és zero-trust biztonság" },
+      "summary": { "en": "Adaptive authentication and access control for cloud-native and decentralized environments.", "hu": "Alkalmazkodó hitelesítés és hozzáférés-szabályozás felhőalapú és decentralizált környezetekhez." }
     }
   },
   {
@@ -39,6 +47,10 @@
     "description": {
       "en": "We investigate security, privacy, and transparency in blockchain systems and cryptocurrency ecosystems. Topics include ledger analysis, transaction-graph structure, wallet privacy, decentralized applications, and the interaction between protocol guarantees, implementation choices, and user behavior.",
       "hu": "A blokkláncrendszerek és kriptovaluta-ökoszisztémák biztonságát, adatvédelmét és átláthatóságát vizsgáljuk. Témáink közé tartozik a főkönyvelemzés, a tranzakciós gráfok szerkezete, a tárcák adatvédelme, a decentralizált alkalmazások, valamint a protokollgaranciák, a megvalósítási döntések és a felhasználói viselkedés kölcsönhatása."
+    },
+    "direction": {
+      "title": { "en": "Decentralized Systems and Financial Security", "hu": "Decentralizált rendszerek és pénzügyi biztonság" },
+      "summary": { "en": "Security and privacy analysis of blockchains, digital assets, and decentralized applications.", "hu": "Blokkláncok, digitális eszközök és decentralizált alkalmazások biztonsági és adatvédelmi elemzése." }
     }
   },
   {
@@ -53,6 +65,10 @@
     "description": {
       "en": "The lab works at the intersection of rigorous security models and deployable mechanisms. Interests include secure multiparty computation, attribute-based encryption, privacy-enhancing protocols, and post-quantum cryptography, with attention to implementation trade-offs in constrained environments.",
       "hu": "A labor a szigorú biztonsági modellek és a gyakorlatban telepíthető mechanizmusok határterületén dolgozik. Érdeklődési körünkbe tartozik a biztonságos többrésztvevős számítás, az attribútumalapú titkosítás, az adatvédelmet erősítő protokollok és a posztkvantum-kriptográfia, különös tekintettel az erőforrás-korlátos környezetek megvalósítási kompromisszumaira."
+    },
+    "direction": {
+      "title": { "en": "Post-Quantum and Privacy-Enhancing Cryptography", "hu": "Posztkvantum- és adatvédelmet erősítő kriptográfia" },
+      "summary": { "en": "Secure, deployable cryptographic protocols for current and future computing environments.", "hu": "Biztonságos, bevezethető kriptográfiai protokollok a jelenlegi és jövőbeli számítási környezetekhez." }
     }
   },
   {
@@ -67,6 +83,10 @@
     "description": {
       "en": "We use formal models, probabilistic reasoning, and number-theoretic methods to analyze cryptographic constructions, protocols, and attack surfaces. This work supports secure system design and helps evaluate the behavior and limitations of practical mechanisms.",
       "hu": "Formális modelleket, valószínűségi érvelést és számelméleti módszereket alkalmazunk kriptográfiai konstrukciók, protokollok és támadási felületek elemzésére. Ez a munka a biztonságos rendszertervezést támogatja, és segít felmérni a gyakorlati mechanizmusok viselkedését és korlátait."
+    },
+    "direction": {
+      "title": { "en": "Formal Security Analysis and Modelling", "hu": "Formális biztonsági elemzés és modellezés" },
+      "summary": { "en": "Rigorous mathematical models for the analysis and verification of security mechanisms.", "hu": "Szigorú matematikai modellek biztonsági mechanizmusok elemzéséhez és ellenőrzéséhez." }
     }
   },
   {
@@ -81,6 +101,10 @@
     "description": {
       "en": "We study authentication, privacy, slice isolation, and resilience in 5G and next-generation mobile systems. Current topics include impersonation and signaling attacks, rogue infrastructure, privacy-preserving authentication, and security in virtualized, software-driven network cores.",
       "hu": "Az 5G és az új generációs mobilrendszerek hitelesítését, adatvédelmét, hálózatszelet-izolációját és ellenálló képességét kutatjuk. Aktuális témáink közé tartoznak a megszemélyesítési és jelzésalapú támadások, a hamis infrastruktúra, az adatvédelmet biztosító hitelesítés, valamint a virtualizált, szoftvervezérelt hálózati magok biztonsága."
+    },
+    "direction": {
+      "title": { "en": "Resilient 5G and Beyond-5G Systems", "hu": "Ellenálló 5G és 5G utáni rendszerek" },
+      "summary": { "en": "Authentication, network protection, and threat analysis for next-generation mobile infrastructure.", "hu": "Hitelesítés, hálózatvédelem és fenyegetéselemzés új generációs mobilhálózati infrastruktúrákhoz." }
     }
   }
 ]
