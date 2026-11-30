@@ -13,7 +13,9 @@
   const setOpen = (open, returnFocus = false) => {
     panel.hidden = !open;
     toggle.setAttribute('aria-expanded', String(open));
-    toggle.setAttribute('aria-label', open ? 'Close latest news' : 'Open latest news');
+    toggle.setAttribute('aria-label', open
+      ? (toggle.dataset.labelClose || 'Close latest news')
+      : (toggle.dataset.labelOpen || 'Open latest news'));
     if (open) {
       widget.classList.add('has-opened');
       close.focus();

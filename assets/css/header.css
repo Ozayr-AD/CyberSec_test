@@ -1,4 +1,6 @@
-/* ---------- ELTE masthead ---------- */
+/* ---------- ELTE masthead ----------
+   The logo is assets/images/logos/elte-ik-cybersecurity-lab.svg; its colours
+   and lettering are defined inside the SVG file. */
 .site-header {
   background: var(--elte);
   border-top: 5px solid var(--brand);
@@ -19,7 +21,7 @@
   align-items: center;
   line-height: 0;
 }
-.brand svg {
+.brand img {
   display: block;
   width: 300px;
   max-width: 100%;

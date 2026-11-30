@@ -1,0 +1,65 @@
+[
+  {
+    "id": "outside",
+    "file": "outside.jpg",
+    "layout": "wide",
+    "caption": { "en": "ELTE campus exterior", "hu": "Az ELTE kampusza kívülről" },
+    "category": { "en": "Campus", "hu": "Kampusz" }
+  },
+  {
+    "id": "drone-shot",
+    "file": "drone-shot.jpg",
+    "layout": "standard",
+    "caption": { "en": "Aerial view of the campus", "hu": "A kampusz madártávlatból" },
+    "category": { "en": "Campus", "hu": "Kampusz" }
+  },
+  {
+    "id": "snow-north-building",
+    "file": "snow-north-building.jpg",
+    "layout": "tall",
+    "caption": { "en": "North building in winter", "hu": "Az Északi épület télen" },
+    "category": { "en": "Seasons", "hu": "Évszakok" }
+  },
+  {
+    "id": "snow-walkway",
+    "file": "snow-walkway.jpg",
+    "layout": "tall",
+    "caption": { "en": "Snow-covered campus walkway", "hu": "Havas sétány a kampuszon" },
+    "category": { "en": "Seasons", "hu": "Évszakok" }
+  },
+  {
+    "id": "university-building",
+    "file": "university-building.jpg",
+    "layout": "wide",
+    "caption": { "en": "University building", "hu": "Egyetemi épület" },
+    "category": { "en": "Campus", "hu": "Kampusz" }
+  },
+  {
+    "id": "hallway-2",
+    "file": "hallway-2.jpg",
+    "layout": "tall",
+    "caption": { "en": "University hallway", "hu": "Egyetemi folyosó" },
+    "category": { "en": "Inside the university", "hu": "Az egyetemen belül" }
+  },
+  {
+    "id": "hallway",
+    "file": "hallway.jpg",
+    "layout": "standard",
+    "caption": { "en": "Campus corridor", "hu": "Folyosó a kampuszon" },
+    "category": { "en": "Inside the university", "hu": "Az egyetemen belül" }
+  },
+  {
+    "id": "classroom-hallway",
+    "file": "classroom-hallway.jpg",
+    "layout": "standard",
+    "caption": { "en": "Classroom hallway", "hu": "Tantermi folyosó" },
+    "category": { "en": "Inside the university", "hu": "Az egyetemen belül" }
+  },
+  {
+    "id": "team",
+    "file": "team.jpg",
+    "layout": "wide",
+    "caption": { "en": "ELTE Cybersecurity Lab members meeting around a table", "hu": "Az ELTE Kiberbiztonsági Laboratórium tagjai egy asztal körül" },
+    "category": { "en": "People", "hu": "Emberek" }
+  }
+]
