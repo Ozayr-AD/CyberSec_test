@@ -1,0 +1,339 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://cyberseclab.elte.hu/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/"/>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/news.php</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/news.php"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/news.php"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/news.php</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/news.php"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/news.php"/>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/research.php</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/research.php"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/research.php"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/research.php</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/research.php"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/research.php"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/projects.php</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/projects.php"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/projects.php"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/projects.php</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/projects.php"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/projects.php"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/publications.php</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/publications.php"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/publications.php"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/publications.php</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/publications.php"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/publications.php"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/team.php</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/team.php"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/team.php"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/team.php</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/team.php"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/team.php"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/registration.php</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/registration.php"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/registration.php"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/registration.php</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/registration.php"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/registration.php"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/partners.php</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/partners.php"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/partners.php"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/partners.php</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/partners.php"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/partners.php"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/gallery.php</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/gallery.php"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/gallery.php"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/gallery.php</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/gallery.php"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/gallery.php"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/operations.php</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/operations.php"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/operations.php"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/operations.php</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/operations.php"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/operations.php"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/codebases.php</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/codebases.php"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/codebases.php"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/codebases.php</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/codebases.php"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/codebases.php"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/contact.php</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/contact.php"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/contact.php"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/contact.php</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/contact.php"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/contact.php"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/privacy.php</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/privacy.php"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/privacy.php"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/privacy.php</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/privacy.php"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/privacy.php"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/cookies.php</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/cookies.php"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/cookies.php"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/cookies.php</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/cookies.php"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/cookies.php"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/news-item.php?id=new-lab-cohort</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/news-item.php?id=new-lab-cohort"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/news-item.php?id=new-lab-cohort"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/news-item.php?id=new-lab-cohort</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/news-item.php?id=new-lab-cohort"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/news-item.php?id=new-lab-cohort"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/news-item.php?id=journal-paper-published</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/news-item.php?id=journal-paper-published"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/news-item.php?id=journal-paper-published"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/news-item.php?id=journal-paper-published</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/news-item.php?id=journal-paper-published"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/news-item.php?id=journal-paper-published"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/news-item.php?id=faculty-showcase</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/news-item.php?id=faculty-showcase"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/news-item.php?id=faculty-showcase"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/news-item.php?id=faculty-showcase</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/news-item.php?id=faculty-showcase"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/news-item.php?id=faculty-showcase"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/news-item.php?id=conference-presentation</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/news-item.php?id=conference-presentation"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/news-item.php?id=conference-presentation"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/news-item.php?id=conference-presentation</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/news-item.php?id=conference-presentation"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/news-item.php?id=conference-presentation"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/news-item.php?id=acm-ccs-bribing-contracts-2025</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/news-item.php?id=acm-ccs-bribing-contracts-2025"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/news-item.php?id=acm-ccs-bribing-contracts-2025"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/news-item.php?id=acm-ccs-bribing-contracts-2025</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/news-item.php?id=acm-ccs-bribing-contracts-2025"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/news-item.php?id=acm-ccs-bribing-contracts-2025"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/news-item.php?id=ieee-ciot-openstack-2025</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/news-item.php?id=ieee-ciot-openstack-2025"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/news-item.php?id=ieee-ciot-openstack-2025"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/news-item.php?id=ieee-ciot-openstack-2025</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/news-item.php?id=ieee-ciot-openstack-2025"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/news-item.php?id=ieee-ciot-openstack-2025"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/news-item.php?id=softcom-b5g-iot-auth-2025</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/news-item.php?id=softcom-b5g-iot-auth-2025"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/news-item.php?id=softcom-b5g-iot-auth-2025"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/news-item.php?id=softcom-b5g-iot-auth-2025</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/news-item.php?id=softcom-b5g-iot-auth-2025"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/news-item.php?id=softcom-b5g-iot-auth-2025"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/news-item.php?id=csnet-compliance-2024</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/news-item.php?id=csnet-compliance-2024"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/news-item.php?id=csnet-compliance-2024"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/news-item.php?id=csnet-compliance-2024</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/news-item.php?id=csnet-compliance-2024"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/news-item.php?id=csnet-compliance-2024"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/news-item.php?id=ieee-wimob-lightweight-crypto-2023</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/news-item.php?id=ieee-wimob-lightweight-crypto-2023"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/news-item.php?id=ieee-wimob-lightweight-crypto-2023"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/news-item.php?id=ieee-wimob-lightweight-crypto-2023</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/news-item.php?id=ieee-wimob-lightweight-crypto-2023"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/news-item.php?id=ieee-wimob-lightweight-crypto-2023"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/news-item.php?id=itnac-iot-attribute-verification-2022</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/news-item.php?id=itnac-iot-attribute-verification-2022"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/news-item.php?id=itnac-iot-attribute-verification-2022"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/news-item.php?id=itnac-iot-attribute-verification-2022</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/news-item.php?id=itnac-iot-attribute-verification-2022"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/news-item.php?id=itnac-iot-attribute-verification-2022"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+</urlset>

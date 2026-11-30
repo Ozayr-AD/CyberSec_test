@@ -1,0 +1,90 @@
+[
+  {
+    "id": "b5g-network-security",
+    "label": { "en": "Mobile networks", "hu": "Mobilhálózatok" },
+    "title": { "en": "B5G Network Security", "hu": "B5G-hálózatbiztonság" },
+    "description": {
+      "en": "Beyond 5G networks rely on distributed, software-defined, and cloud-native infrastructure. This project studies authentication, core-network protection, and detection of malicious user equipment in dynamic network environments.",
+      "hu": "Az 5G utáni (B5G) hálózatok elosztott, szoftveresen definiált és felhőnatív infrastruktúrára épülnek. A projekt a hitelesítést, a maghálózat védelmét és a rosszindulatú felhasználói eszközök felismerését vizsgálja dinamikus hálózati környezetekben."
+    },
+    "audience": {
+      "en": "Network operators and researchers building beyond-5G systems.",
+      "hu": "Hálózatüzemeltetők és B5G-rendszereket fejlesztő kutatók."
+    },
+    "aim": {
+      "en": "Develop practical approaches to authentication, API protection, and rogue-device detection.",
+      "hu": "Gyakorlati megoldások kidolgozása a hitelesítés, az API-védelem és a jogosulatlan eszközök felismerése terén."
+    },
+    "directions": [
+      { "en": "Distributed secondary authentication across network domains and edge nodes.", "hu": "Elosztott másodlagos hitelesítés hálózati tartományok és peremcsomópontok között." },
+      { "en": "Web application firewall security for B5G core services and APIs.", "hu": "Webalkalmazás-tűzfalas védelem B5G maghálózati szolgáltatásokhoz és API-khoz." },
+      { "en": "Behavioral detection of rogue or compromised user equipment.", "hu": "Jogosulatlan vagy kompromittált felhasználói eszközök viselkedésalapú felismerése." }
+    ]
+  },
+  {
+    "id": "distributed-ml-security",
+    "label": { "en": "Machine learning", "hu": "Gépi tanulás" },
+    "title": { "en": "Distributed ML Security", "hu": "Elosztott gépi tanulás biztonsága" },
+    "description": {
+      "en": "Distributed learning can expose data through model updates and can be disrupted by malicious participants. The project develops privacy-preserving and robust learning methods for environments where data and computation are spread across multiple parties.",
+      "hu": "Az elosztott tanulás során a modellfrissítések adatokat szivárogtathatnak ki, a rosszindulatú résztvevők pedig megzavarhatják a folyamatot. A projekt adatvédelmet biztosító és robusztus tanulási módszereket fejleszt olyan környezetekhez, ahol az adatok és a számítások több fél között oszlanak meg."
+    },
+    "audience": {
+      "en": "Organizations training models across separate data holders.",
+      "hu": "Több, egymástól független adatgazda adatain modellt tanító szervezetek."
+    },
+    "aim": {
+      "en": "Protect collaborative training from update leakage and malicious contributions.",
+      "hu": "A közös tanítás védelme a frissítéseken keresztüli adatszivárgással és a rosszindulatú hozzájárulásokkal szemben."
+    },
+    "directions": [
+      { "en": "MPC-based federated learning for collaborative training.", "hu": "MPC-alapú föderált tanulás közös modelltanításhoz." },
+      { "en": "Secure aggregation that protects individual client updates.", "hu": "Biztonságos aggregáció, amely védi az egyes kliensek frissítéseit." },
+      { "en": "Robustness against poisoned updates and inference attacks.", "hu": "Ellenálló képesség mérgezett frissítésekkel és következtetési támadásokkal szemben." }
+    ]
+  },
+  {
+    "id": "compliance-verification",
+    "label": { "en": "Privacy and governance", "hu": "Adatvédelem és szabályozás" },
+    "title": { "en": "Compliance Verification", "hu": "Megfelelőség-ellenőrzés" },
+    "description": {
+      "en": "This project investigates ways to translate privacy and regulatory requirements into measurable technical controls. It focuses on automated verification, evidence collection, and detecting data flows or access patterns that do not follow policy.",
+      "hu": "A projekt azt vizsgálja, hogyan alakíthatók az adatvédelmi és szabályozási követelmények mérhető technikai kontrollokká. Fókuszában az automatizált ellenőrzés, a bizonyítékgyűjtés, valamint a szabályoknak nem megfelelő adatáramlások és hozzáférési minták felismerése áll."
+    },
+    "audience": {
+      "en": "Teams responsible for privacy controls and audit readiness.",
+      "hu": "Az adatvédelmi kontrollokért és az auditra való felkészülésért felelős csapatok."
+    },
+    "aim": {
+      "en": "Make policy checks and compliance evidence more systematic and privacy-aware.",
+      "hu": "A szabályellenőrzések és a megfelelőségi bizonyítékok rendszerezettebbé és adatvédelem-tudatosabbá tétele."
+    },
+    "directions": [
+      { "en": "Mapping GDPR requirements to technical controls.", "hu": "A GDPR-követelmények leképezése technikai kontrollokra." },
+      { "en": "Checking data access, retention, and processing policies.", "hu": "Az adathozzáférési, -megőrzési és -kezelési szabályok ellenőrzése." },
+      { "en": "Collecting privacy-aware evidence for audits.", "hu": "Adatvédelem-tudatos bizonyítékgyűjtés auditokhoz." }
+    ]
+  },
+  {
+    "id": "cloud-security",
+    "label": { "en": "Cloud infrastructure", "hu": "Felhőinfrastruktúra" },
+    "title": { "en": "Cloud Security", "hu": "Felhőbiztonság" },
+    "description": {
+      "en": "Cloud Security research strengthens identity, authentication, and access control in modern infrastructure. The work examines token management and adaptive policies that account for context and risk while protecting network and machine-learning services.",
+      "hu": "A felhőbiztonsági kutatás a modern infrastruktúrák identitáskezelését, hitelesítését és hozzáférés-szabályozását erősíti. A munka a tokenkezelést, valamint a kontextust és a kockázatot figyelembe vevő adaptív szabályokat vizsgálja a hálózati és gépi tanulási szolgáltatások védelmében."
+    },
+    "audience": {
+      "en": "Cloud operators and developers of hosted services.",
+      "hu": "Felhőüzemeltetők és felhőben futó szolgáltatások fejlesztői."
+    },
+    "aim": {
+      "en": "Improve identity and access decisions through context-aware authentication and token policies.",
+      "hu": "Pontosabb identitás- és hozzáférési döntések kontextusfüggő hitelesítéssel és tokenszabályokkal."
+    },
+    "directions": [
+      { "en": "Authentication and identity management in OpenStack Keystone.", "hu": "Hitelesítés és identitáskezelés az OpenStack Keystone-ban." },
+      { "en": "Risk-aware token lifetime and renewal strategies.", "hu": "Kockázatalapú tokenélettartam- és megújítási stratégiák." },
+      { "en": "Access controls for cloud-hosted network and ML services.", "hu": "Hozzáférés-szabályozás felhőben futó hálózati és gépi tanulási szolgáltatásokhoz." }
+    ]
+  }
+]
