@@ -1,0 +1,134 @@
+<?php
+/**
+ * Checks data/*.json before you upload the site.
+ *   php bin/check-content.php
+ * Exits with code 1 when there are errors. Command line only.
+ */
+if (PHP_SAPI !== 'cli') { require __DIR__ . '/../includes/deny.php'; }
+define('SITE', true);
+require __DIR__ . '/../includes/bootstrap.php';
+require __DIR__ . '/../includes/icons.php';
+
+$root = dirname(__DIR__);
+$errors = [];
+$warnings = [];
+
+$load = static function (string $name) use ($root, &$errors): array {
+  $raw = @file_get_contents($root . '/data/' . $name . '.json');
+  $data = is_string($raw) ? json_decode($raw, true) : null;
+  if (!is_array($data)) {
+    $errors[] = "data/$name.json: missing or invalid JSON (" . json_last_error_msg() . ')';
+    return [];
+  }
+  return $data;
+};
+$checkText = static function (string $where, array $row, string $field, bool $required = true) use (&$errors, &$warnings): void {
+  $value = $row[$field] ?? null;
+  if (is_string($value)) $value = ['en' => $value];
+  if (!is_array($value) || trim((string) ($value['en'] ?? '')) === '') {
+    if ($required) $errors[] = "$where: \"$field\" needs English text";
+    return;
+  }
+  if (trim((string) ($value['hu'] ?? '')) === '') $warnings[] = "$where: \"$field\" has no Hungarian text (English is shown)";
+};
+$checkIds = static function (string $file, array $rows, string $pattern = '/^[a-z0-9-]+$/') use (&$errors): void {
+  $seen = [];
+  foreach ($rows as $index => $row) {
+    $id = is_array($row) ? (string) ($row['id'] ?? '') : '';
+    if (!preg_match($pattern, $id)) $errors[] = "$file #$index: \"id\" is missing or has invalid characters";
+    elseif (isset($seen[$id])) $errors[] = "$file: duplicate id \"$id\"";
+    $seen[$id] = true;
+  }
+};
+
+/* news.json */
+$news = $load('news');
+$checkIds('news.json', $news);
+$categories = array_keys(news_categories());
+foreach ($news as $index => $item) {
+  $where = 'news.json "' . ($item['id'] ?? "#$index") . '"';
+  if (!preg_match('/^\d{4}-\d{2}(-\d{2})?$/', (string) ($item['date'] ?? ''))) $errors[] = "$where: \"date\" must be YYYY-MM or YYYY-MM-DD";
+  if (!in_array($item['category'] ?? '', $categories, true)) $errors[] = "$where: unknown category (use " . implode(', ', $categories) . ')';
+  if (!in_array($item['status'] ?? 'published', ['published', 'hidden', 'draft'], true)) $errors[] = "$where: \"status\" must be published, hidden, or draft";
+  $checkText($where, $item, 'title');
+  $checkText($where, $item, 'summary');
+  if (!empty($item['image']['src']) && !is_file($root . '/assets/images/' . $item['image']['src'])) $errors[] = "$where: image file not found";
+  if (!empty($item['related']['publication']) && publication_find((string) $item['related']['publication']) === null) $errors[] = "$where: related publication not found";
+  if (!empty($item['related']['project']) && project_find((string) $item['related']['project']) === null) $errors[] = "$where: related project not found";
+  if (preg_match_all('/./u', tr($item['title'] ?? '')) > 90) $warnings[] = "$where: title is long; keep headlines under about 70 characters";
+}
+
+/* publications.json */
+$publications = $load('publications');
+$checkIds('publications.json', $publications, '/^[a-z0-9-]+$/');
+foreach ($publications as $index => $publication) {
+  $where = 'publications.json "' . ($publication['id'] ?? "#$index") . '"';
+  if (!is_int($publication['year'] ?? null)) $errors[] = "$where: \"year\" must be a number";
+  if (!in_array($publication['type'] ?? '', ['journal', 'conference'], true)) $errors[] = "$where: \"type\" must be journal or conference";
+  foreach (['venue', 'title', 'authors'] as $field) {
+    if (trim((string) ($publication[$field] ?? '')) === '') $errors[] = "$where: \"$field\" is empty";
+  }
+  if (!str_starts_with((string) ($publication['url'] ?? ''), 'https://')) $errors[] = "$where: \"url\" must start with https://";
+}
+
+/* projects.json and research.json */
+foreach (['projects' => ['label', 'title', 'description', 'audience', 'aim'], 'research' => ['label', 'title', 'short', 'description']] as $file => $fields) {
+  $rows = $load($file);
+  $checkIds("$file.json", $rows);
+  foreach ($rows as $index => $row) {
+    $where = "$file.json \"" . ($row['id'] ?? "#$index") . '"';
+    foreach ($fields as $field) $checkText($where, $row, $field);
+    if ($file === 'research' && research_icon((string) ($row['icon'] ?? '')) === '') $errors[] = "$where: unknown icon";
+    foreach ($row['directions'] ?? [] as $directionIndex => $direction) $checkText("$where direction " . ($directionIndex + 1), ['text' => $direction], 'text');
+  }
+}
+
+/* team.json and students.json */
+$team = $load('team');
+$checkIds('team.json', $team);
+foreach ($team as $index => $member) {
+  $where = 'team.json "' . ($member['id'] ?? "#$index") . '"';
+  if (!in_array($member['group'] ?? '', ['researchers', 'developers'], true)) $errors[] = "$where: \"group\" must be researchers or developers";
+  foreach (['name', 'role', 'text'] as $field) $checkText($where, $member, $field);
+  $photo = (string) ($member['photo'] ?? '');
+  if ($photo !== '' && !is_file($root . '/assets/images/' . $photo)) $errors[] = "$where: photo file not found";
+  if ($photo === '' && trim((string) ($member['initials'] ?? '')) === '') $errors[] = "$where: needs a \"photo\" or \"initials\"";
+  if (($member['url'] ?? '') !== '' && !str_starts_with((string) $member['url'], 'https://')) $errors[] = "$where: \"url\" must start with https://";
+}
+foreach ($load('students') as $index => $student) {
+  if (!is_string($student) || trim($student) === '') $errors[] = "students.json #$index: every entry must be a non-empty name";
+}
+
+/* codebases.json */
+$codebases = $load('codebases');
+$checkIds('codebases.json', $codebases);
+foreach ($codebases as $index => $codebase) {
+  $where = 'codebases.json "' . ($codebase['id'] ?? "#$index") . '"';
+  foreach (['label', 'title', 'description'] as $field) $checkText($where, $codebase, $field);
+  if (!str_starts_with((string) ($codebase['repository'] ?? ''), 'https://')) $errors[] = "$where: \"repository\" must start with https://";
+}
+
+/* gallery.json */
+$gallery = $load('gallery');
+$checkIds('gallery.json', $gallery);
+foreach ($gallery as $index => $photo) {
+  $where = 'gallery.json "' . ($photo['id'] ?? "#$index") . '"';
+  foreach (['caption', 'category'] as $field) $checkText($where, $photo, $field);
+  if (!in_array($photo['layout'] ?? '', ['standard', 'wide', 'tall'], true)) $errors[] = "$where: \"layout\" must be standard, wide, or tall";
+  foreach (['gallery/', 'gallery/thumbs/'] as $folder) {
+    if (!is_file($root . '/assets/images/' . $folder . ($photo['file'] ?? ''))) $errors[] = "$where: missing assets/images/$folder" . ($photo['file'] ?? '');
+  }
+}
+
+/* semester.json */
+$semester = $load('semester');
+foreach ($semester['dates'] ?? [] as $index => $row) {
+  $where = 'semester.json date #' . ($index + 1);
+  if (!preg_match('/^\d{4}-\d{2}-\d{2}$/', (string) ($row['date'] ?? ''))) $errors[] = "$where: \"date\" must be YYYY-MM-DD";
+  $checkText($where, $row, 'label');
+}
+
+foreach ($warnings as $warning) fwrite(STDOUT, "warning: $warning\n");
+foreach ($errors as $error) fwrite(STDERR, "ERROR: $error\n");
+fwrite(STDOUT, sprintf("%d error(s), %d warning(s)\n", count($errors), count($warnings)));
+exit($errors === [] ? 0 : 1);
