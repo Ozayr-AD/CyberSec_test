@@ -6,11 +6,11 @@
     "category": "people",
     "title": {
       "en": "A new cohort joins the lab",
-      "hu": "Új évfolyam kezdi meg a munkát a laborban"
+      "hu": "Új tagokkal bővült a labor"
     },
     "summary": {
       "en": "A new group of members has started contributing to the lab’s research and collaborative projects.",
-      "hu": "Új tagok csatlakoztak a laborhoz, és bekapcsolódtak a kutatásokba és a közös projektekbe."
+      "hu": "Új kutató és hallgatói tagok csatlakoztak a laborhoz, és bekapcsolódtak kutatásainkba és közös projektjeinkbe."
     },
     "image": {
       "src": "gallery/thumbs/team.jpg",
@@ -89,11 +89,11 @@
     "category": "conference",
     "title": {
       "en": "Consensus manipulation through bribing contracts at ACM CCS 2025",
-      "hu": "Konszenzusmanipuláció megvesztegetési szerződésekkel az ACM CCS 2025-ön"
+      "hu": "Konszenzus manipulálása megvesztegetési szerződésekkel az ACM CCS 2025-ön"
     },
     "summary": {
       "en": "The research shows how bribing contracts can be used to manipulate trustless consensus.",
-      "hu": "A kutatás bemutatja, hogyan használhatók megvesztegetési szerződések a bizalmat nem igénylő konszenzus manipulálására."
+      "hu": "A kutatás bemutatja, hogyan befolyásolható bizalmat nem igénylő konszenzus megvesztegetési szerződések segítségével."
     },
     "location": { "en": "Taiwan", "hu": "Tajvan" },
     "related": { "publication": "ca2ba8363ecd" }

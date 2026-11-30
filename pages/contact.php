@@ -17,10 +17,10 @@ include_once __DIR__ . '/../includes/page-intro.php';
       <h2><?= t('ELTE Cybersecurity Lab', 'ELTE Kiberbiztonsági Laboratórium') ?></h2>
       <p><?= t('Eötvös Loránd University', 'Eötvös Loránd Tudományegyetem') ?><br><?= t('Faculty of Informatics', 'Informatikai Kar') ?><br><?= t('Department of Computer Algebra', 'Komputeralgebra Tanszék') ?></p>
       <p><?= t('H-1117 Budapest, Pázmány Péter sétány 1/C, Hungary', '1117 Budapest, Pázmány Péter sétány 1/C') ?></p>
-      <p><?= t('For inquiries, please contact the lab manager:', 'Kérdés esetén keresd a labor vezetőjét:') ?> <?= e(SITE_LAB_MANAGER_EMAIL) ?></p>
+      <p><?= t('For inquiries, please contact the lab manager:', 'Kérdéseivel forduljon a laborvezetőhöz:') ?> <?= e(SITE_LAB_MANAGER_EMAIL) ?></p>
       <p><?= site_text(
         'Want to join a semester project? See <a href="' . e(page_url('registration.php')) . '">how registration works</a>.',
-        'Szeretnél csatlakozni egy féléves projekthez? Nézd meg, <a href="' . e(page_url('registration.php')) . '">hogyan működik a jelentkezés</a>.'
+        'Szeretne csatlakozni egy féléves projekthez? Tekintse meg, <a href="' . e(page_url('registration.php')) . '">hogyan zajlik a jelentkezés</a>.'
       ) ?></p>
       <div class="contact-actions">
         <a class="btn btn-outline" href="https://github.com/elte-cybersec" target="_blank" rel="noopener noreferrer"><?= t('Lab on GitHub', 'A labor a GitHubon') ?> <span aria-hidden="true">↗</span></a>

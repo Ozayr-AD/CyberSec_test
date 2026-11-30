@@ -15,8 +15,8 @@ include_once __DIR__ . '/../includes/page-intro.php';
 <main class="page-content">
   <div class="container">
     <div class="stats-row" aria-label="<?= t('Project overview', 'Projektek áttekintése') ?>">
-      <div class="stat-chip"><strong><?= count($projects) ?></strong><?= t('Main projects', 'Fő projekt') ?></div>
-      <div class="stat-chip"><strong><?= $directionCount ?></strong><?= t('Project directions', 'Projektirány') ?></div>
+      <div class="stat-chip"><strong><?= count($projects) ?></strong><?= t('Main projects', 'Kiemelt projekt') ?></div>
+      <div class="stat-chip"><strong><?= $directionCount ?></strong><?= t('Project directions', 'Kutatási irány') ?></div>
       <div class="stat-chip"><strong>5G–Cloud</strong><?= t('Connected research systems', 'Összekapcsolt kutatási rendszerek') ?></div>
     </div>
     <div class="content-grid">

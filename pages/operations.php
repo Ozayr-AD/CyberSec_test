@@ -5,7 +5,7 @@ $activePage = 'operations';
 $pageHeading = site_text('How We Work', 'Így dolgozunk');
 $pageIntro = site_text(
   'Lab activities are organized as small-group projects, bringing together different skills and perspectives around a shared research goal, experimental platform, or prototype.',
-  'A labor tevékenysége kiscsoportos projektekben szerveződik, amelyek különböző készségeket és nézőpontokat hoznak össze egy közös kutatási cél, kísérleti platform vagy prototípus köré.'
+  'A labor munkája kiscsoportos projektekben szerveződik. A projektek eltérő készségekkel és nézőpontokkal rendelkező résztvevőket kapcsolnak össze egy közös kutatási cél, kísérleti platform vagy prototípus köré.'
 );
 $roles = [
   [['Theory · builds', 'Elmélet · épít'], ['Theorist', 'Teoretikus'], ['Develops the theoretical background, security assumptions, and threat model.', 'Kidolgozza az elméleti hátteret, a biztonsági feltevéseket és a fenyegetési modellt.']],
@@ -16,7 +16,7 @@ $roles = [
 $principles = [
   [['Supervision', 'Témavezetés'], ['Each team has a professional supervisor who helps shape the research question, plan the work, guide technical and methodological decisions, and give feedback while the team develops its results.', 'Minden csapatnak van egy szakmai témavezetője, aki segít a kutatási kérdés kialakításában és a munka megtervezésében, irányítja a technikai és módszertani döntéseket, és visszajelzést ad, miközben a csapat kidolgozza az eredményeit.']],
   [['Open Source', 'Nyílt forráskód'], ['When possible, projects share reusable code, tools, datasets, and experimental insights so that other researchers and practitioners can build on the work.', 'Ahol lehetséges, a projektek megosztják az újrahasznosítható kódot, eszközöket, adatkészleteket és kísérleti tapasztalatokat, hogy más kutatók és szakemberek is építhessenek rájuk.']],
-  [['Teamwork as Training', 'A csapatmunka mint képzés'], ['Members practice coordinating shared tasks, dividing responsibilities, communicating findings, and bringing different contributions together into one research outcome.', 'A tagok gyakorolják a közös feladatok összehangolását, a felelősségek megosztását, az eredmények kommunikálását és a különböző hozzájárulások egyetlen kutatási eredménnyé formálását.']],
+  [['Teamwork as Training', 'Csapatmunka és szakmai gyakorlás'], ['Members practice coordinating shared tasks, dividing responsibilities, communicating findings, and bringing different contributions together into one research outcome.', 'A tagok gyakorolják a közös feladatok összehangolását, a felelősségmegosztást és az eredmények bemutatását, valamint azt, hogyan alkotnak a különböző hozzájárulások egy egységes kutatási eredményt.']],
 ];
 include_once __DIR__ . '/../includes/header.php';
 include_once __DIR__ . '/../includes/page-intro.php';

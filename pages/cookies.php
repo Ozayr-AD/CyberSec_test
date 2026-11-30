@@ -5,7 +5,7 @@ $activePage = 'cookies';
 $pageHeading = site_text('Cookie policy', 'Süti tájékoztató');
 $pageIntro = site_text(
   'This website uses one essential cookie. YouTube cookies are used only if you accept them.',
-  'A weboldal egyetlen alapvető sütit használ. YouTube sütik csak akkor kerülnek a böngésződbe, ha elfogadod őket.'
+  'A weboldal egyetlen alapvető sütit használ. A YouTube sütijei csak akkor kerülnek a böngészőbe, ha Ön ehhez hozzájárul.'
 );
 $googleCookies = '<a href="' . e(site_text('https://policies.google.com/technologies/cookies?hl=en', 'https://policies.google.com/technologies/cookies?hl=hu')) . '" target="_blank" rel="noopener noreferrer">' . t('How Google uses cookies', 'Hogyan használja a Google a sütiket') . '</a>';
 include_once __DIR__ . '/../includes/header.php';
@@ -19,7 +19,7 @@ include_once __DIR__ . '/../includes/page-intro.php';
         <h2>elte_consent</h2>
         <p><?= t(
           'Stores your choice from the cookie banner (“essential” or “youtube”), so you are not asked on every page. Expires after 180 days. It contains no other information.',
-          'A sütisávban hozott választásodat tárolja („essential” vagy „youtube”), hogy ne kérdezzünk rá minden oldalon. 180 nap után lejár. Más adatot nem tartalmaz.'
+          'A sütisávban hozott választást tárolja („essential” vagy „youtube”), így a sáv nem jelenik meg minden oldalon. 180 nap elteltével lejár. Más adatot nem tartalmaz.'
         ) ?></p>
       </article>
       <article class="content-card">

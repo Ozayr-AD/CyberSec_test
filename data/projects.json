@@ -5,7 +5,7 @@
     "title": { "en": "B5G Network Security", "hu": "B5G-hálózatbiztonság" },
     "description": {
       "en": "Beyond 5G networks rely on distributed, software-defined, and cloud-native infrastructure. This project studies authentication, core-network protection, and detection of malicious user equipment in dynamic network environments.",
-      "hu": "Az 5G utáni (B5G) hálózatok elosztott, szoftveresen definiált és felhőnatív infrastruktúrára épülnek. A projekt a hitelesítést, a maghálózat védelmét és a rosszindulatú felhasználói eszközök felismerését vizsgálja dinamikus hálózati környezetekben."
+      "hu": "Az 5G utáni (B5G) hálózatok elosztott, szoftveresen definiált és felhőalapú infrastruktúrára épülnek. A projekt a hitelesítést, a maghálózat védelmét és a rosszindulatú felhasználói eszközök felismerését vizsgálja dinamikus hálózati környezetekben."
     },
     "audience": {
       "en": "Network operators and researchers building beyond-5G systems.",
@@ -35,7 +35,7 @@
     },
     "aim": {
       "en": "Protect collaborative training from update leakage and malicious contributions.",
-      "hu": "A közös tanítás védelme a frissítéseken keresztüli adatszivárgással és a rosszindulatú hozzájárulásokkal szemben."
+      "hu": "A közös tanítás védelme a modellfrissítésekből eredő adatszivárgással és a rosszindulatú hozzájárulásokkal szemben."
     },
     "directions": [
       { "en": "MPC-based federated learning for collaborative training.", "hu": "MPC-alapú föderált tanulás közös modelltanításhoz." },
@@ -49,19 +49,19 @@
     "title": { "en": "Compliance Verification", "hu": "Megfelelőség-ellenőrzés" },
     "description": {
       "en": "This project investigates ways to translate privacy and regulatory requirements into measurable technical controls. It focuses on automated verification, evidence collection, and detecting data flows or access patterns that do not follow policy.",
-      "hu": "A projekt azt vizsgálja, hogyan alakíthatók az adatvédelmi és szabályozási követelmények mérhető technikai kontrollokká. Fókuszában az automatizált ellenőrzés, a bizonyítékgyűjtés, valamint a szabályoknak nem megfelelő adatáramlások és hozzáférési minták felismerése áll."
+      "hu": "A projekt azt vizsgálja, hogyan alakíthatók az adatvédelmi és szabályozási követelmények mérhető technikai ellenőrzésekké. Fókuszában az automatizált ellenőrzés, a bizonyítékgyűjtés, valamint a szabályoknak nem megfelelő adatáramlások és hozzáférési minták felismerése áll."
     },
     "audience": {
       "en": "Teams responsible for privacy controls and audit readiness.",
-      "hu": "Az adatvédelmi kontrollokért és az auditra való felkészülésért felelős csapatok."
+      "hu": "Az adatvédelmi ellenőrzésekért és az auditokra való felkészülésért felelős csapatok."
     },
     "aim": {
       "en": "Make policy checks and compliance evidence more systematic and privacy-aware.",
-      "hu": "A szabályellenőrzések és a megfelelőségi bizonyítékok rendszerezettebbé és adatvédelem-tudatosabbá tétele."
+      "hu": "A szabályellenőrzések és a megfelelőségi bizonyítékok rendszerezése és az adatvédelmi szempontok érvényesítése."
     },
     "directions": [
-      { "en": "Mapping GDPR requirements to technical controls.", "hu": "A GDPR-követelmények leképezése technikai kontrollokra." },
-      { "en": "Checking data access, retention, and processing policies.", "hu": "Az adathozzáférési, -megőrzési és -kezelési szabályok ellenőrzése." },
+      { "en": "Mapping GDPR requirements to technical controls.",       "hu": "A GDPR-követelmények leképezése műszaki ellenőrzésekre." },
+      { "en": "Checking data access, retention, and processing policies.",       "hu": "Az adathozzáférési, adatmegőrzési és adatkezelési szabályok ellenőrzése." },
       { "en": "Collecting privacy-aware evidence for audits.", "hu": "Adatvédelem-tudatos bizonyítékgyűjtés auditokhoz." }
     ]
   },

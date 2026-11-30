@@ -20,11 +20,11 @@
     "title": { "en": "Cloud Security and Digital Identity", "hu": "Felhőbiztonság és digitális identitás" },
     "short": {
       "en": "Examine authentication, access control, decentralized identity, and zero-trust approaches.",
-      "hu": "Hitelesítés, hozzáférés-szabályozás, decentralizált identitás és zéró bizalmi megközelítések vizsgálata."
+      "hu": "Hitelesítés, hozzáférés-szabályozás, decentralizált identitás és zero-trust megközelítések vizsgálata."
     },
     "description": {
       "en": "Research focuses on authentication, access control, identity federation, and adaptive security for cloud environments. We explore decentralized identity and verifiable credentials, zero-trust architectures, cloud-native security controls, and operational resilience.",
-      "hu": "Kutatásunk a felhőkörnyezetek hitelesítésére, hozzáférés-szabályozására, identitásföderációjára és adaptív biztonságára összpontosít. Foglalkozunk a decentralizált identitással és az ellenőrizhető hitelesítő adatokkal, a zéró bizalmi architektúrákkal, a felhőnatív biztonsági kontrollokkal és az üzemeltetési ellenálló képességgel."
+      "hu": "Kutatásunk a felhőkörnyezetek hitelesítésére, hozzáférés-szabályozására, identitásösszekapcsolására és alkalmazkodó védelmére összpontosít. Foglalkozunk a decentralizált identitással és az ellenőrizhető hitelesítő adatokkal, a zero-trust architektúrákkal, a felhőalapú biztonsági mechanizmusokkal és az üzemeltetési ellenálló képességgel."
     }
   },
   {
@@ -76,11 +76,11 @@
     "title": { "en": "Next-Generation Network Security", "hu": "Új generációs hálózatok biztonsága" },
     "short": {
       "en": "Authentication, network slicing, impersonation threats, and privacy-preserving protocols for modern mobile networks.",
-      "hu": "Hitelesítés, hálózatszeletelés, megszemélyesítéses fenyegetések és adatvédelmet biztosító protokollok modern mobilhálózatokhoz."
+      "hu": "Hitelesítés, hálózatszeletelés, megszemélyesítési fenyegetések és adatvédelmet biztosító protokollok modern mobilhálózatokhoz."
     },
     "description": {
       "en": "We study authentication, privacy, slice isolation, and resilience in 5G and next-generation mobile systems. Current topics include impersonation and signaling attacks, rogue infrastructure, privacy-preserving authentication, and security in virtualized, software-driven network cores.",
-      "hu": "Az 5G és az új generációs mobilrendszerek hitelesítését, adatvédelmét, szeletizolációját és ellenálló képességét kutatjuk. Aktuális témáink közé tartoznak a megszemélyesítéses és jelzésalapú támadások, a hamis infrastruktúra, az adatvédelmet biztosító hitelesítés, valamint a virtualizált, szoftvervezérelt hálózati magok biztonsága."
+      "hu": "Az 5G és az új generációs mobilrendszerek hitelesítését, adatvédelmét, hálózatszelet-izolációját és ellenálló képességét kutatjuk. Aktuális témáink közé tartoznak a megszemélyesítési és jelzésalapú támadások, a hamis infrastruktúra, az adatvédelmet biztosító hitelesítés, valamint a virtualizált, szoftvervezérelt hálózati magok biztonsága."
     }
   }
 ]

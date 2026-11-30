@@ -6,7 +6,7 @@
     "title": { "en": "MPC-based Federated Learning with SPDZ", "hu": "MPC-alapú föderált tanulás SPDZ-vel" },
     "description": {
       "en": "Privacy-preserving federated learning with Flower and MP-SPDZ for secure federated averaging without exposing private client data.",
-      "hu": "Adatvédelmet biztosító föderált tanulás Flower és MP-SPDZ használatával: biztonságos föderált átlagolás a kliensek privát adatainak felfedése nélkül."
+      "hu": "Adatvédelmet biztosító föderált tanulás Flower és MP-SPDZ használatával: biztonságos föderált átlagolás a kliensek személyes adatainak felfedése nélkül."
     }
   },
   {
