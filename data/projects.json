@@ -1,6 +1,10 @@
 [
   {
     "id": "b5g-network-security",
+    "researchDirection": {
+      "id": "next-generation-networks",
+      "title": { "en": "Resilient 5G and Beyond-5G Systems", "hu": "Ellenálló 5G és 5G utáni rendszerek" }
+    },
     "label": { "en": "Mobile networks", "hu": "Mobilhálózatok" },
     "title": { "en": "B5G Network Security", "hu": "B5G-hálózatbiztonság" },
     "description": {
@@ -23,6 +27,10 @@
   },
   {
     "id": "distributed-ml-security",
+    "researchDirection": {
+      "id": "ai-security",
+      "title": { "en": "Privacy-Preserving and Robust Machine Learning", "hu": "Adatvédelmet biztosító és robusztus gépi tanulás" }
+    },
     "label": { "en": "Machine learning", "hu": "Gépi tanulás" },
     "title": { "en": "Distributed ML Security", "hu": "Elosztott gépi tanulás biztonsága" },
     "description": {
@@ -45,6 +53,10 @@
   },
   {
     "id": "compliance-verification",
+    "researchDirection": {
+      "id": "number-theory",
+      "title": { "en": "Formal Security Analysis and Modelling", "hu": "Formális biztonsági elemzés és modellezés" }
+    },
     "label": { "en": "Privacy and governance", "hu": "Adatvédelem és szabályozás" },
     "title": { "en": "Compliance Verification", "hu": "Megfelelőség-ellenőrzés" },
     "description": {
@@ -67,6 +79,10 @@
   },
   {
     "id": "cloud-security",
+    "researchDirection": {
+      "id": "cloud-identity",
+      "title": { "en": "Cloud, Identity, and Zero-Trust Security", "hu": "Felhő-, identitás- és zero-trust biztonság" }
+    },
     "label": { "en": "Cloud infrastructure", "hu": "Felhőinfrastruktúra" },
     "title": { "en": "Cloud Security", "hu": "Felhőbiztonság" },
     "description": {
@@ -85,6 +101,84 @@
       { "en": "Authentication and identity management in OpenStack Keystone.", "hu": "Hitelesítés és identitáskezelés az OpenStack Keystone-ban." },
       { "en": "Risk-aware token lifetime and renewal strategies.", "hu": "Kockázatalapú tokenélettartam- és megújítási stratégiák." },
       { "en": "Access controls for cloud-hosted network and ML services.", "hu": "Hozzáférés-szabályozás felhőben futó hálózati és gépi tanulási szolgáltatásokhoz." }
+    ]
+  },
+  {
+    "id": "post-quantum-cryptography",
+    "researchDirection": {
+      "id": "cryptography",
+      "title": { "en": "Post-Quantum and Privacy-Enhancing Cryptography", "hu": "Posztkvantum- és adatvédelmet erősítő kriptográfia" }
+    },
+    "label": { "en": "Applied cryptography", "hu": "Alkalmazott kriptográfia" },
+    "title": { "en": "Post-Quantum Public-Key Cryptography", "hu": "Posztkvantum nyilvános kulcsú kriptográfia" },
+    "description": {
+      "en": "This project investigates the secure and efficient deployment of post-quantum public-key families, including lattice-based, code-based, hash-based, multivariate, and isogeny-based constructions.",
+      "hu": "A projekt a posztkvantum nyilvános kulcsú konstrukciók, köztük a rácsalapú, kódalapú, hash-alapú, többváltozós és izogénián alapuló rendszerek biztonságos és hatékony alkalmazását vizsgálja."
+    },
+    "audience": {
+      "en": "Organizations preparing cryptographic systems for the post-quantum era.",
+      "hu": "Olyan szervezetek, amelyek kriptográfiai rendszereiket felkészítik a posztkvantum korszakra."
+    },
+    "aim": {
+      "en": "Compare candidate families and develop implementation guidance for secure migration.",
+      "hu": "A jelölt konstrukciócsaládok összehasonlítása és gyakorlati útmutatás kidolgozása a biztonságos átálláshoz."
+    },
+    "directions": [
+      { "en": "Lattice-based encryption and digital signatures.", "hu": "Rácsalapú titkosítás és digitális aláírás." },
+      { "en": "Code-based, hash-based, multivariate, and isogeny-based public-key systems.", "hu": "Kód-, hash-, többváltozós és izogénián alapuló nyilvános kulcsú rendszerek." },
+      { "en": "Hybrid migration, implementation security, and cryptographic agility.", "hu": "Hibrid átállás, implementációbiztonság és kriptográfiai rugalmasság." }
+    ]
+  },
+  {
+    "id": "blockchain-financial-security",
+    "researchDirection": {
+      "id": "blockchain",
+      "title": { "en": "Decentralized Systems and Financial Security", "hu": "Decentralizált rendszerek és pénzügyi biztonság" }
+    },
+    "label": { "en": "Blockchain and digital assets", "hu": "Blokklánc és digitális eszközök" },
+    "title": { "en": "Blockchain and Decentralized-Finance Security", "hu": "Blokklánc- és decentralizált pénzügyi biztonság" },
+    "description": {
+      "en": "This project analyzes emerging risks in public blockchains and decentralized financial systems, with emphasis on consensus, smart contracts, bridges, rollups, wallets, and transaction ordering.",
+      "hu": "A projekt a nyilvános blokkláncok és decentralizált pénzügyi rendszerek új kockázatait vizsgálja, különös tekintettel a konszenzusra, okosszerződésekre, láncközi hidakra, rollupokra, tárcákra és tranzakciós sorrendezésre."
+    },
+    "audience": {
+      "en": "Protocol developers, digital-asset operators, and decentralized-finance security teams.",
+      "hu": "Protokollfejlesztők, digitális eszközzel foglalkozó üzemeltetők és decentralizált pénzügyi biztonsági csapatok."
+    },
+    "aim": {
+      "en": "Identify, measure, and mitigate systemic and application-level blockchain risks.",
+      "hu": "A blokkláncok rendszerszintű és alkalmazásszintű kockázatainak felismerése, mérésük és csökkentésük."
+    },
+    "directions": [
+      { "en": "Consensus manipulation, validator economics, and MEV.", "hu": "Konszenzusmanipuláció, validátorgazdaságtan és MEV." },
+      { "en": "Smart-contract, bridge, wallet, and account-abstraction security.", "hu": "Okosszerződés-, láncközi híd-, tárca- és account abstraction-biztonság." },
+      { "en": "Zero-knowledge rollups, cross-chain protocols, and privacy-preserving transactions.", "hu": "Zero-knowledge rollupok, láncközi protokollok és adatvédelmet biztosító tranzakciók." }
+    ]
+  },
+  {
+    "id": "formal-protocol-analysis",
+    "researchDirection": {
+      "id": "number-theory",
+      "title": { "en": "Formal Security Analysis and Modelling", "hu": "Formális biztonsági elemzés és modellezés" }
+    },
+    "label": { "en": "Formal methods", "hu": "Formális módszerek" },
+    "title": { "en": "Formal Analysis of Security Protocols", "hu": "Biztonsági protokollok formális elemzése" },
+    "description": {
+      "en": "The project develops rigorous models and verification workflows for cryptographic, authentication, and distributed protocols under realistic adversarial assumptions.",
+      "hu": "A projekt szigorú modelleket és ellenőrzési folyamatokat alakít ki kriptográfiai, hitelesítési és elosztott protokollok valós támadói feltételekkel történő vizsgálatához."
+    },
+    "audience": {
+      "en": "Protocol designers and teams requiring verifiable security assurance.",
+      "hu": "Protokolltervezők és ellenőrizhető biztonsági garanciát igénylő csapatok."
+    },
+    "aim": {
+      "en": "Uncover protocol flaws and translate formal guarantees into implementation requirements.",
+      "hu": "Protokollhibák feltárása és formális garanciák megvalósítási követelménnyé alakítása."
+    },
+    "directions": [
+      { "en": "Symbolic and computational protocol verification.", "hu": "Szimbólikus és számítási protokollellenőrzés." },
+      { "en": "Automated analysis with ProVerif and Tamarin.", "hu": "Automatikus elemzés ProVerif és Tamarin eszközökkel." },
+      { "en": "Composability, adversarial modelling, and verification of deployed implementations.", "hu": "Komponálhatóság, támadói modellezés és telepített megvalósítások ellenőrzése." }
     ]
   }
 ]
