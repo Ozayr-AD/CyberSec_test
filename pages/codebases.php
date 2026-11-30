@@ -1,4 +1,5 @@
 <?php
+if (!defined('SITE')) { http_response_code(404); exit; }
 $pageTitle = 'Codebases';
 $activePage = 'codebases';
 $pageHeading = 'Codebases';

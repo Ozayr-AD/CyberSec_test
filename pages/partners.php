@@ -1,8 +1,9 @@
 <?php
+if (!defined('SITE')) { http_response_code(404); exit; }
 $pageTitle = 'Our Collaborations';
 $activePage = 'partners';
 $pageHeading = 'Our Collaborations';
-$pageIntro = 'We collaborate with leading research and technology inistitutions to advance cybersecurity research and innovation.';
+$pageIntro = 'We collaborate with leading research and technology institutions to advance cybersecurity research and innovation.';
 include_once __DIR__ . '/../header.php';
 include_once __DIR__ . '/../includes/page-intro.php';
 ?>

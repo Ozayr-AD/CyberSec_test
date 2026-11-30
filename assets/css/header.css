@@ -1,3 +1,20 @@
+/* Logo lettering moved out of the inline SVG for CSP compatibility. */
+.brand .small,
+.site-footer .small {
+  font-family: "Times New Roman", Times, serif;
+  font-weight: lighter;
+  font-size: 16px;
+  font-stretch: expanded;
+  fill: #f0f0f0;
+}
+
+.brand .large,
+.site-footer .large {
+  font-family: "Times New Roman", Times, serif;
+  font-size: 44px;
+  fill: #f0f0f0;
+}
+
 /* ---------- ELTE masthead ---------- */
 .site-header {
   background: var(--elte);

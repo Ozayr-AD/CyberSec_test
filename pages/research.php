@@ -1,8 +1,13 @@
 <?php
+if (!defined('SITE')) { http_response_code(404); exit; }
+require_once __DIR__ . '/../includes/i18n.php';
 $pageTitle = 'Research';
 $activePage = 'research';
 $pageHeading = 'Research Areas';
 $pageIntro = 'Our lab studies how to build secure, privacy-preserving, and trustworthy digital systems. We combine theoretical foundations with practical experimentation, including attack analysis, protocol design, implementation, and security evaluation.';
+$pageTitle = site_locale() === 'hu' ? 'Kutatás' : 'Research';
+$pageHeading = site_locale() === 'hu' ? 'Kutatási területek' : 'Research Areas';
+$pageIntro = site_locale() === 'hu' ? 'Laboratóriumunk biztonságos, adatvédelmet biztosító és megbízható digitális rendszereket kutat elméleti és gyakorlati módszerekkel.' : $pageIntro;
 include_once __DIR__ . '/../header.php';
 include_once __DIR__ . '/../includes/page-intro.php';
 ?>

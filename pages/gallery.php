@@ -1,4 +1,5 @@
 <?php
+if (!defined('SITE')) { http_response_code(404); exit; }
 $pageTitle = 'Gallery';
 $activePage = 'gallery';
 $pageHeading = 'Life around the lab';
@@ -86,38 +87,5 @@ include_once __DIR__ . '/../includes/page-intro.php';
   </div>
   <p class="gallery-lightbox-help">Use the arrow keys to browse <span aria-hidden="true">·</span> Esc to close</p>
 </dialog>
-<script>
-  (() => {
-    const dialog = document.querySelector('.gallery-lightbox');
-    const image = dialog.querySelector('.gallery-lightbox-image');
-    const caption = dialog.querySelector('.gallery-lightbox-caption');
-    const openers = [...document.querySelectorAll('.gallery-open')];
-    let activeIndex = 0;
-
-    const showImage = (index) => {
-      activeIndex = (index + openers.length) % openers.length;
-      const opener = openers[activeIndex];
-      image.src = opener.dataset.fullSrc;
-      image.alt = opener.dataset.caption;
-      caption.textContent = opener.dataset.caption;
-    };
-
-    openers.forEach((opener, index) => opener.addEventListener('click', () => {
-      showImage(index);
-      dialog.showModal();
-      dialog.querySelector('.gallery-lightbox-close').focus();
-    }));
-
-    dialog.querySelector('.gallery-lightbox-close').addEventListener('click', () => dialog.close());
-    dialog.querySelector('.gallery-lightbox-prev').addEventListener('click', () => showImage(activeIndex - 1));
-    dialog.querySelector('.gallery-lightbox-next').addEventListener('click', () => showImage(activeIndex + 1));
-    dialog.addEventListener('click', (event) => {
-      if (event.target === dialog) dialog.close();
-    });
-    dialog.addEventListener('keydown', (event) => {
-      if (event.key === 'ArrowLeft') showImage(activeIndex - 1);
-      if (event.key === 'ArrowRight') showImage(activeIndex + 1);
-    });
-  })();
-</script>
+<script src="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/js/gallery.js" defer></script>
 <?php include __DIR__ . '/../footer.php'; ?>

@@ -14,7 +14,7 @@
   --line: #d6e6e6;
   --paper: #f4f8f8;
   --bg: #fff;
-  --font: "Open Sans", system-ui, -apple-system, sans-serif;
+  --font: system-ui, -apple-system, "Segoe UI", sans-serif;
   --maxw: 1140px;
   --radius: 14px;
   --shadow-card: 0 12px 28px rgba(0, 87, 91, 0.12);

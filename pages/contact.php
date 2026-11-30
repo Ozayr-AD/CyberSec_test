@@ -1,4 +1,5 @@
 <?php
+if (!defined('SITE')) { http_response_code(404); exit; }
 $pageTitle = 'Contact';
 $activePage = 'contact';
 $pageHeading = 'Contact the Lab';
@@ -15,7 +16,7 @@ include_once __DIR__ . '/../includes/page-intro.php';
       <p>H-1117 Budapest, Pázmány Péter sétány 1/C, Hungary</p>
       <div class="contact-actions">
 <p>For inquiries, please contact the lab manager at:
-  <strong>[Alshawki] AT inf DOT elte DOT hu</strong>.
+  <a href="mailto:alshawki@inf.elte.hu">alshawki@inf.elte.hu</a>.
 </p>        <a class="btn btn-outline" href="https://github.com/elte-cybersec" target="_blank" rel="noopener noreferrer">Lab on GitHub</a>
       </div>
     </article>

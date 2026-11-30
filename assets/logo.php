@@ -2,22 +2,6 @@
 /** ELTE masthead logo, rendered as an inline SVG. */
 ?>
 <svg width="300" height="52" viewBox="0 0 320 54" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <style>
-    .small{
-      font-family:  "Times New Roman", Times, serif;
-      font-weight: lighter;
-      font-size: 16px;
-      font-stretch: expanded;
-      color: #f0f0f0;
-      fill: #f0f0f0;
-    }
-    .large{
-      font-family: "Times New Roman", Times, serif;
-      font-size: 44px;
-      color: #f0f0f0;
-      fill: #f0f0f0
-    }
-  </style>
 <g mask="url(#mask0_2637_6764)">
   <text x="60" y="12" class="small">CYBERSECURITY LAB</text>
   <text x="60" y="47" class="large">ELTE IK</text>

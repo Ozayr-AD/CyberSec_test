@@ -1,8 +1,13 @@
 <?php
+if (!defined('SITE')) { http_response_code(404); exit; }
+require_once __DIR__ . '/../includes/i18n.php';
 $pageTitle = 'Projects';
 $activePage = 'projects';
 $pageHeading = 'Projects Overview';
 $pageIntro = 'The lab’s projects connect cybersecurity research with practical systems work across B5G networks, distributed machine learning, compliance, and cloud security.';
+$pageTitle = site_locale() === 'hu' ? 'Projektek' : 'Projects';
+$pageHeading = site_locale() === 'hu' ? 'Projektek áttekintése' : 'Projects Overview';
+$pageIntro = site_locale() === 'hu' ? 'A laboratórium projektjei az 5G-n túli hálózatokra, az elosztott gépi tanulásra, a megfelelőségre és a felhőbiztonságra összpontosítanak.' : $pageIntro;
 include_once __DIR__ . '/../header.php';
 include_once __DIR__ . '/../includes/page-intro.php';
 ?>

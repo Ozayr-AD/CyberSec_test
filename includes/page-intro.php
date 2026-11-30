@@ -1,4 +1,5 @@
 <?php
+if (!defined('SITE')) { http_response_code(404); exit; }
 $pageKicker = $pageKicker ?? 'ELTE Cybersecurity Lab';
 $pageHeading = $pageHeading ?? $pageTitle;
 $pageIntro = $pageIntro ?? '';

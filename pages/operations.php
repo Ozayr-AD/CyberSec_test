@@ -1,4 +1,5 @@
 <?php
+if (!defined('SITE')) { http_response_code(404); exit; }
 $pageTitle = 'Operations';
 $activePage = 'operations';
 $pageHeading = 'How We Work';

@@ -1,4 +1,5 @@
 <?php
+if (!defined('SITE')) { http_response_code(404); exit; }
 // Shared status badge indicating that the website is still under production.
 ?>
 

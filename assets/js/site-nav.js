@@ -16,10 +16,21 @@
   toggle.addEventListener('click', () => setOpen(toggle.getAttribute('aria-expanded') !== 'true'));
 
   links.addEventListener('click', (event) => {
-    if (event.target.closest('a') && mobileQuery.matches) setOpen(false);
+    const summary = event.target.closest('.nav-dropdown > summary');
+    if (summary) {
+      const clickedDropdown = summary.parentElement;
+      nav.querySelectorAll('.nav-dropdown[open]').forEach((dropdown) => {
+        if (dropdown !== clickedDropdown) dropdown.open = false;
+      });
+    } else if (event.target.closest('a') && mobileQuery.matches) {
+      setOpen(false);
+    }
   });
 
   document.addEventListener('click', (event) => {
+    if (!event.target.closest('.nav-dropdown')) {
+      nav.querySelectorAll('.nav-dropdown[open]').forEach((dropdown) => { dropdown.open = false; });
+    }
     if (mobileQuery.matches && nav.classList.contains('is-open') && !nav.contains(event.target)) {
       setOpen(false);
     }

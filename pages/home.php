@@ -1,5 +1,7 @@
 <?php
-$pageTitle = 'Cybersecurity Lab';
+if (!defined('SITE')) { http_response_code(404); exit; }
+require_once __DIR__ . '/../includes/i18n.php';
+$pageTitle = site_locale() === 'hu' ? 'Kiberbiztonsági Laboratórium' : 'Cybersecurity Lab';
 $activePage = 'home';
 require_once __DIR__ . '/../includes/news-data.php';
 
@@ -80,7 +82,8 @@ include_once __DIR__ . '/../header.php';
           <text class="diagram-attack-label" x="207" y="281">attack path</text>
           <text class="diagram-caption" x="250" y="213">Observe · test · harden</text>
         </svg>
-        <figcaption id="hero-diagram-caption">     </figure>
+        <figcaption id="hero-diagram-caption">How an attacker probes a service and how defense controls protect its data.</figcaption>
+      </figure>
     </div>
   </section>
 
@@ -233,14 +236,11 @@ include_once __DIR__ . '/../header.php';
         </a>
       </div>
       <div class="elte-video-frame">
-        <iframe
-          src="https://www.youtube-nocookie.com/embed/qOlEE2SvmhU"
-          title="Study at ELTE in the Vibrant City of Budapest"
-          loading="lazy"
-          referrerpolicy="strict-origin-when-cross-origin"
-          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-          allowfullscreen
-        ></iframe>
+        <div class="video-consent-placeholder" data-video-consent>
+          <p><?= site_text('This video is hosted by YouTube. Load it to allow YouTube to receive your IP address and device data.', 'A videót a YouTube tárolja. Betöltésével a YouTube megkapja az IP-címedet és az eszközöd adatait.') ?></p>
+          <button class="btn btn-primary" type="button" data-load-video><?= site_text('Load YouTube video', 'YouTube-videó betöltése') ?></button>
+          <span class="video-consent-note"><?= site_text('YouTube may receive your IP address and device data when the video loads.', 'A YouTube a videó betöltésekor megkaphatja az IP-címedet és az eszközöd adatait.') ?></span>
+        </div>
       </div>
     </div>
   </section>

@@ -1,4 +1,7 @@
 <?php
+if (!defined('SITE')) { http_response_code(404); exit; }
+if (!defined('SITE')) { http_response_code(404); exit; }
+if (!defined('SITE')) { http_response_code(404); exit; }
 /** Shared ELTE navy footer. */
 require_once __DIR__ . '/includes/news-data.php';
 ?>
@@ -27,6 +30,9 @@ require_once __DIR__ . '/includes/news-data.php';
         <li><a href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>publications.php">Publications</a></li>
         <li><a href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>team.php">Our Team</a></li>
         <li><a href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>contact.php">Contact</a></li>
+        <li><a href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>registration.php"><?= site_text('Registration', 'Jelentkezés') ?></a></li>
+        <li><a href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>privacy.php"><?= site_text('Privacy', 'Adatvédelem') ?></a></li>
+        <li><a href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>cookies.php"><?= site_text('Cookies', 'Sütik') ?></a></li>
       </ul>
     </div>
   </div>
@@ -47,7 +53,7 @@ require_once __DIR__ . '/includes/news-data.php';
       </button>
     </header>
     <div class="news-widget-content">
-      <?php foreach ($newsItems as $item): ?>
+      <?php foreach (array_slice($newsItems, 0, 4) as $item): ?>
         <a class="news-widget-item" href="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>news.php#news-<?= htmlspecialchars($item['id'], ENT_QUOTES, 'UTF-8') ?>">
           <span class="news-widget-item-meta">
             <span class="news-widget-category"><?= htmlspecialchars($item['category'], ENT_QUOTES, 'UTF-8') ?></span>
@@ -69,9 +75,13 @@ require_once __DIR__ . '/includes/news-data.php';
   </button>
 </aside>
 <?php if (($activePage ?? '') === 'home'): ?>
-  <script src="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/js/hero-network.js" defer></script>
+  <script src="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/js/hero-network.js?v=<?= rawurlencode((string) (@filemtime(__DIR__ . '/assets/js/hero-network.js') ?: 1)) ?>" defer></script>
 <?php endif; ?>
-<script src="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/js/site-nav.js" defer></script>
-<script src="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/js/news-widget.js" defer></script>
+
+<?php foreach (['site-nav.js', 'news-widget.js', 'privacy.js'] as $footerScript): ?>
+<script src="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/js/<?= rawurlencode($footerScript) ?>?v=<?= rawurlencode((string) (@filemtime(__DIR__ . '/assets/js/' . $footerScript) ?: 1)) ?>" defer></script>
+<?php endforeach; ?>
+
+
 </body>
 </html>

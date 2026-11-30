@@ -9,6 +9,7 @@
         "image": "gallery/team.jpg",
         "image_alt": "ELTE Cybersecurity Lab members meeting around a table.",
         "image_caption": "Members of the lab meeting together in the department."
+        ,"summary": "A new group of members has started contributing to the lab’s research and collaborative projects."
     },
     {
         "id": "journal-paper-published",
@@ -17,14 +18,16 @@
         "title": "Paper on privacy preserving attribute verification protocol for decentralized authentication published in Cluster Computing Journal",
         "home_title": "New paper published in Cluster Computing Journal",
         "date_value": "2026-10"
+        ,"summary": "The team’s work on privacy-preserving attribute verification has been published in Cluster Computing Journal."
     },
     {
         "id": "faculty-showcase",
         "date": "Sep 2026",
         "category": "Community",
-        "title": "Cyber security and Crypography Research Group joins the faculty's research showcase",
+        "title": "Cyber security and Cryptography Research Group joins the faculty's research showcase",
         "home_title": "Research Group joins the faculty research showcase",
         "date_value": "2026-09"
+        ,"summary": "The group shared its cybersecurity and cryptography research with the faculty community."
     },
     {
         "id": "conference-presentation",
@@ -33,7 +36,8 @@
         "title": "Research results on Edge-Assisted Trust Establishment and Pre-Authentication for 6G Networks presented at IEEE NetSoft 2026 in Berlin",
         "home_title": "Research presented at IEEE NetSoft 2026",
         "date_value": "2026-06",
-        "related_project": "b5g-network-security"
+        "related_project": "b5g-network-security",
+        "summary": "The team presented its work on edge-assisted trust and pre-authentication for 6G networks."
     },
     {
         "id": "security-gauntlet-v2",
@@ -41,54 +45,61 @@
         "category": "Tools",
         "title": "Security Gauntlet v2 launches with new attack scenarios",
         "home_title": "Security Gauntlet v2 launches new attack scenarios",
-        "date_value": "2026-03"
+        "date_value": "2026-03",
+        "summary": "The latest Security Gauntlet release adds new scenarios for hands-on security training."
     },
     {
-        "id": "conference-presentation",
+        "id": "acm-ccs-bribing-contracts-2025",
         "date": "October 2025",
         "category": "Conference",
         "title": "Research results on Trustless Consensus Manipulation Through Bribing Contracts presented at ACM CCS 2025 in Taiwan",
         "home_title": "Research presented at ACM CCS 2025",
-        "date_value": "2025-10"
+        "date_value": "2025-10",
+        "summary": "The research examined how bribing contracts can be used to manipulate trustless consensus."
     },
     {
-        "id": "conference-presentation",
+        "id": "ieee-ciot-openstack-2025",
         "date": "Oct 2025",
         "category": "Conference",
         "title": "Research results on Keystone Authentication Mechanisms in OpenStack presented at IEEE CIoT 2025 in London",
         "home_title": "Research presented at IEEE CIoT 2025",
-        "date_value": "2025-10"
+        "date_value": "2025-10",
+        "summary": "The team presented Keystone authentication mechanisms designed for OpenStack environments."
     },
     {
-        "id": "conference-presentation",
+        "id": "softcom-b5g-iot-auth-2025",
         "date": "Sep 2025",
         "category": "Conference",
         "title": "Research results on Verifiable Decentralized Authentication and Access Control in B5G/6G IoT Environments presented at SoftCOM 2025 in Split, Croatia",
         "home_title": "Research presented at SoftCOM 2025",
-        "date_value": "2025-09"
+        "date_value": "2025-09",
+        "summary": "The work explored verifiable decentralized authentication and access control for B5G and 6G IoT."
     },
     {
-        "id": "conference-presentation",
+        "id": "csnet-compliance-2024",
         "date": "Dec 2024",
         "category": "Conference",
         "title": "Research results on Regulatory Compliance Verification presented at CSNet 2024 in Paris, France",
         "home_title": "Research presented at CSNet 2024",
-        "date_value": "2024-12"
+        "date_value": "2024-12",
+        "summary": "The presentation introduced the group’s approach to verifying regulatory compliance."
     },
     {
-        "id": "conference-presentation",
+        "id": "ieee-wimob-lightweight-crypto-2023",
         "date": "June 2023",
         "category": "Conference",
         "title": "Research results on Distributed Cryptography for Lightweight Encryption presented at IEEE WiMob 2023 in Montreal, Canada",
         "home_title": "Research presented at IEEE WiMob 2023",
-        "date_value": "2023-06"
+        "date_value": "2023-06",
+        "summary": "The research presented distributed cryptography methods for lightweight encryption."
     },
     {
-        "id": "conference-presentation",
+        "id": "itnac-iot-attribute-verification-2022",
         "date": "Nov 2022",
         "category": "Conference",
         "title": "Research results on attribute verification for IoT presented at ITNAC 2022 in Sydney, Australia",
         "home_title": "Research presented at ITNAC 2022",
-        "date_value": "2022-11"
+        "date_value": "2022-11",
+        "summary": "The team shared research on attribute verification techniques for Internet of Things systems."
     }
 ]
