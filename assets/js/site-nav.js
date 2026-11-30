@@ -9,7 +9,9 @@
   const setOpen = (open) => {
     nav.classList.toggle('is-open', open);
     toggle.setAttribute('aria-expanded', String(open));
-    toggle.setAttribute('aria-label', open ? 'Close navigation menu' : 'Open navigation menu');
+    toggle.setAttribute('aria-label', open
+      ? (toggle.dataset.labelClose || 'Close navigation menu')
+      : (toggle.dataset.labelOpen || 'Open navigation menu'));
   };
 
   nav.classList.add('is-enhanced');

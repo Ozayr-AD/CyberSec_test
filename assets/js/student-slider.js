@@ -34,7 +34,10 @@
 
     previous.disabled = track.scrollLeft <= 1;
     next.disabled = track.scrollLeft >= maxScroll - 1;
-    status.textContent = `${String(first).padStart(2, '0')}–${String(last).padStart(2, '0')} of ${slides.length}`;
+    status.textContent = (status.dataset.template || '{first}–{last} of {total}')
+      .replace('{first}', String(first).padStart(2, '0'))
+      .replace('{last}', String(last).padStart(2, '0'))
+      .replace('{total}', String(slides.length));
   };
 
   const queueUpdate = () => {

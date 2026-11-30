@@ -194,4 +194,22 @@
     color: #fff;
   }
 }
-.nav-language { display: none !important; }
+/* English / Magyar switch */
+.lab-nav .nav-language {
+  align-self: center;
+  min-height: 30px;
+  padding: 0 12px;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  border-radius: 999px;
+  color: #fff;
+}
+.lab-nav .nav-language::after { display: none; }
+.lab-nav .nav-language:hover { background: rgba(255, 255, 255, 0.12); }
+@media (max-width: 760px) {
+  .lab-nav-links > .nav-language {
+    width: auto;
+    min-height: 36px;
+    align-self: flex-start;
+    margin: 8px 8px 0;
+  }
+}

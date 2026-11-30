@@ -1,25 +1,31 @@
 <?php
-if (!defined('SITE')) { http_response_code(404); exit; }
-$pageTitle = 'Contact';
+if (!defined('SITE')) { require __DIR__ . '/../includes/deny.php'; }
+$pageTitle = site_text('Contact', 'Kapcsolat');
 $activePage = 'contact';
-$pageHeading = 'Contact the Lab';
-$pageIntro = 'Reach out about student projects, research collaboration, or general questions about the ELTE Cybersecurity Lab.';
-include_once __DIR__ . '/../header.php';
+$pageHeading = site_text('Contact the Lab', 'Kapcsolat a laborral');
+$pageIntro = site_text(
+  'Reach out about student projects, research collaboration, or general questions about the ELTE Cybersecurity Lab.',
+  'Keress minket hallgatói projektekkel, kutatási együttműködéssel vagy a laborral kapcsolatos általános kérdésekkel.'
+);
+include_once __DIR__ . '/../includes/header.php';
 include_once __DIR__ . '/../includes/page-intro.php';
 ?>
 <main class="page-content">
   <div class="container">
     <article class="content-card contact-card">
-      <span class="card-label">Faculty of Informatics · Department of Computer Algebra</span>
-      <h2>ELTE Cybersecurity Lab</h2>
-      <p>ELTE Eötvös Loránd University<br>Faculty of Informatics<br>Department of Computer Algebra</p>
-      <p>H-1117 Budapest, Pázmány Péter sétány 1/C, Hungary</p>
+      <span class="card-label"><?= t('Faculty of Informatics · Department of Computer Algebra', 'Informatikai Kar · Komputeralgebra Tanszék') ?></span>
+      <h2><?= t('ELTE Cybersecurity Lab', 'ELTE Kiberbiztonsági Laboratórium') ?></h2>
+      <p><?= t('Eötvös Loránd University', 'Eötvös Loránd Tudományegyetem') ?><br><?= t('Faculty of Informatics', 'Informatikai Kar') ?><br><?= t('Department of Computer Algebra', 'Komputeralgebra Tanszék') ?></p>
+      <p><?= t('H-1117 Budapest, Pázmány Péter sétány 1/C, Hungary', '1117 Budapest, Pázmány Péter sétány 1/C') ?></p>
+      <p><?= t('For inquiries, please contact the lab manager:', 'Kérdés esetén keresd a labor vezetőjét:') ?> <?= e(SITE_LAB_MANAGER_EMAIL) ?></p>
+      <p><?= site_text(
+        'Want to join a semester project? See <a href="' . e(page_url('registration.php')) . '">how registration works</a>.',
+        'Szeretnél csatlakozni egy féléves projekthez? Nézd meg, <a href="' . e(page_url('registration.php')) . '">hogyan működik a jelentkezés</a>.'
+      ) ?></p>
       <div class="contact-actions">
-<p>For inquiries, please contact the lab manager at:
-  <a href="mailto:alshawki@inf.elte.hu">alshawki@inf.elte.hu</a>.
-</p>        <a class="btn btn-outline" href="https://github.com/elte-cybersec" target="_blank" rel="noopener noreferrer">Lab on GitHub</a>
+        <a class="btn btn-outline" href="https://github.com/elte-cybersec" target="_blank" rel="noopener noreferrer"><?= t('Lab on GitHub', 'A labor a GitHubon') ?> <span aria-hidden="true">↗</span></a>
       </div>
     </article>
   </div>
 </main>
-<?php include __DIR__ . '/../footer.php'; ?>
+<?php include __DIR__ . '/../includes/footer.php'; ?>

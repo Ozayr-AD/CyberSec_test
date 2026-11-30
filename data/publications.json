@@ -1,169 +1,173 @@
 [
-    {
-        "id": "3ab3fa82f81d",
-        "year": 2024,
-        "venue": "IEEE CSCN",
-        "title": "Footprint-Optimized Orchestration and Management of Secure Complex Services over 6G Continuum",
-        "authors": "Mohammed Alshawki, Péter Vörös",
-        "url": "https://ieeexplore.ieee.org/abstract/document/10849715/authors#authors"
-    },
-    {
-        "id": "eb40e893f674",
-        "year": 2024,
-        "venue": "IFIPIoT",
-        "title": "Enhancing IoT Security in 6G Networks: AI-Based Intrusion Detection, Penetration Testing, and Blockchain-Based Trust Management (Work-in-Progress Paper)",
-        "authors": "Mohammed Alshawki, Péter Vörös",
-        "url": "https://link.springer.com/chapter/10.1007/978-3-031-82065-6_5"
-    },
-    {
-        "id": "eccabcb5311a",
-        "year": 2023,
-        "venue": "Complex & Intelligent Systems",
-        "title": "Fedlabx: a practical and privacy-preserving framework for federated learning",
-        "authors": "Mohammed B. Alshawki, Marcell Zoltay, Marcell Gál",
-        "url": "https://link.springer.com/article/10.1007/s40747-023-01184-3"
-    },
-    {
-        "id": "df9b9b19ca6b",
-        "year": 2023,
-        "date_value": "2023-01",
-        "venue": "Sensors",
-        "title": "Privacy-Preserving Blockchain Technologies",
-        "authors": "Mohammed B. Alshawki",
-        "url": "https://www.mdpi.com/1424-8220/23/16/7172"
-    },
-    {
-        "id": "393a4c2f5162",
-        "year": 2026,
-        "date_value": "2026-01",
-        "venue": "IEEE NetSoft",
-        "title": "Edge-Assisted Trust Establishment and Pre-Authentication for 6G Networks",
-        "authors": "Mohammed B. Alshawki, Janneke van Oosterhout, Yehao Zhou, Daniel H. M. Marques, Sandor Laki, Peter Ligeti",
-        "url": "https://ieeexplore.ieee.org/abstract/document/11603459"
-    },
-    {
-        "id": "645436d80817",
-        "year": 2025,
-        "date_value": "2025-01",
-        "venue": "Electronics",
-        "title": "Catch Me If You Can: Rogue AI Detection and Correction at Scale",
-        "authors": "Fatemeh Stodt, Jan Stodt, Mohammed Alshawki, Javad Salimi Sratakhti, Christoph Reich",
-        "url": "https://www.mdpi.com/2079-9292/14/20/4122"
-    },
-    {
-        "id": "ca2ba8363ecd",
-        "year": 2025,
-        "date_value": "2025-01",
-        "venue": "ACM CCS 2025",
-        "title": "Bribers, Bribers on The Chain, Is Resisting All in Vain? Trustless Consensus Manipulation Through Bribing Contracts",
-        "authors": "Bence Soóki-Tóth, István András Seres, Kamilla Kara, Ábel Nagy, Balázs Pejó, Gergely Biczók",
-        "url": "https://ia.cr/2025/1719"
-    },
-    {
-        "id": "38c4ee8f6ff3",
-        "year": 2025,
-        "date_value": "2025-01",
-        "venue": "Journal of Cybersecurity and Privacy",
-        "title": "Blockchain-Enabled GDPR Compliance Enforcement for IIoT Data Access",
-        "authors": "Amina Isazade, Ali Malik, Mohammed B. Alshawki",
-        "url": "https://doi.org/10.3390/jcp5040084"
-    },
-    {
-        "id": "344aaa98e86b",
-        "year": 2024,
-        "date_value": "2024-01",
-        "venue": "ICRIC 2023 · Springer LNEE",
-        "title": "Authentication and Data Access Challenges in Safeguarding Industrial IoT",
-        "authors": "Mohammed-Oussama Fadel, Mohammed B. Alshawki",
-        "url": "https://doi.org/10.1007/978-981-97-3442-9_59"
-    },
-    {
-        "id": "30f9a52ab0d3",
-        "year": 2025,
-        "date_value": "2025-01",
-        "venue": "ACM CCS 2025",
-        "title": "Forking the RANDAO: Manipulating Ethereum’s Distributed Randomness Beacon",
-        "authors": "Ábel Nagy, János Tapolcai, István András Seres, Bence Ladóczki",
-        "url": "https://ia.cr/2025/037"
-    },
-    {
-        "id": "3385dc2356fe",
-        "year": 2025,
-        "date_value": "2025-01",
-        "venue": "IEEE CIoT 2025",
-        "title": "Securing Cloud and IoT Identity: An Analysis of Keystone Authentication Mechanisms in OpenStack",
-        "authors": "Obada Alnaddaf, Mohammed B. Alshawki",
-        "url": "https://doi.org/10.1109/CIoT67574.2025.11410152"
-    },
-    {
-        "id": "d75c491f6dbd",
-        "year": 2025,
-        "date_value": "2025-01",
-        "venue": "IEEE ICDCS 2025",
-        "title": "Byzantine-Resilient Federated Learning: Evaluating MPC Approaches",
-        "authors": "Yasin Abdullah, Mohammed B. Alshawki, Peter Ligeti, Wissem Soussi, Burkhard Stiller",
-        "url": "https://doi.org/10.1109/ICDCSW63273.2025.00101"
-    },
-    {
-        "id": "610aaf6a2d15",
-        "year": 2025,
-        "date_value": "2025-01",
-        "venue": "ACM AsiaCCS 2025",
-        "title": "poqeth: Efficient, post-quantum signature verification on Ethereum",
-        "authors": "Ruslan Kysil, István András Seres, Péter Kutas, Nándor Kelecsényi",
-        "url": "https://doi.org/10.1145/3708821.3736193"
-    },
-    {
-        "id": "62558a6a7406",
-        "year": 2025,
-        "date_value": "2025-01",
-        "venue": "SoftCOM 2025",
-        "title": "VITA: Verifiable Decentralized Authentication and Access Control in B5G/6G IoT Environments",
-        "authors": "Mohammed B. Alshawki, Yehao Zhou, Sándor Laki, Péter Ligeti",
-        "url": "https://doi.org/10.23919/SoftCOM66362.2025.11197380"
-    },
-    {
-        "id": "5778ca14840c",
-        "year": 2024,
-        "date_value": "2024-01",
-        "venue": "CSNet 2024",
-        "title": "Regulatory Compliance Verification: A Privacy Preserving Approach",
-        "authors": "Massimo Morello, Petri Sainio, Mohammed B. Alshawki",
-        "url": "https://doi.org/10.1109/CSNet64211.2024.10851761"
-    },
-    {
-        "id": "4fe5e6d3de03",
-        "year": 2024,
-        "date_value": "2024-01",
-        "venue": "IEEE Access",
-        "title": "Blockchain-Based Privacy-Preserving Shop Floor Auditing Architecture",
-        "authors": "Fatemeh Stodt, Mohammed B. Alshawki, Christoph Reich, Fabrice Theoleyre, Peter Ligeti",
-        "url": "https://doi.org/10.1109/ACCESS.2024.3366492"
-    },
-    {
-        "id": "0b9474ab6a99",
-        "year": 2023,
-        "date_value": "2023-01",
-        "venue": "WiMob 2023",
-        "title": "Distributed Cryptography for Lightweight Encryption in Decentralized CP-ABE",
-        "authors": "Mohammed B. Alshawki, Janneke Van Oosterhout, Péter Ligeti, Christoph Reich",
-        "url": "https://doi.org/10.1109/WiMob58348.2023.10187882"
-    },
-    {
-        "id": "d7acbb95b612",
-        "year": 2022,
-        "venue": "ITNAC 2022",
-        "title": "Attribute Verifier for Internet of Things",
-        "authors": "Mohammed B. Alshawki, Yuping Yan, Peter Ligeti, Christoph Reich",
-        "url": "https://doi.org/10.1109/ITNAC55475.2022.9998348"
-    },
-    {
-        "id": "c010eb51a0aa",
-        "year": 2022,
-        "date_value": "2022-01",
-        "venue": "ICSIP 2022",
-        "title": "Security Verification of Key Exchange in Ciphertext-Policy Attribute Based Encryption",
-        "authors": "Baasansuren Bat-Erdene, Yuping Yan, Mohammed B. Alshawki, Peter Ligeti",
-        "url": "https://doi.org/10.1109/ICSIP55141.2022.9887218"
-    }
+  {
+    "id": "393a4c2f5162",
+    "year": 2026,
+    "type": "conference",
+    "venue": "IEEE NetSoft",
+    "title": "Edge-Assisted Trust Establishment and Pre-Authentication for 6G Networks",
+    "authors": "Mohammed B. Alshawki, Janneke van Oosterhout, Yehao Zhou, Daniel H. M. Marques, Sandor Laki, Peter Ligeti",
+    "url": "https://ieeexplore.ieee.org/abstract/document/11603459"
+  },
+  {
+    "id": "645436d80817",
+    "year": 2025,
+    "type": "journal",
+    "venue": "Electronics",
+    "title": "Catch Me If You Can: Rogue AI Detection and Correction at Scale",
+    "authors": "Fatemeh Stodt, Jan Stodt, Mohammed Alshawki, Javad Salimi Sratakhti, Christoph Reich",
+    "url": "https://www.mdpi.com/2079-9292/14/20/4122"
+  },
+  {
+    "id": "ca2ba8363ecd",
+    "year": 2025,
+    "type": "conference",
+    "venue": "ACM CCS",
+    "title": "Bribers, Bribers on The Chain, Is Resisting All in Vain? Trustless Consensus Manipulation Through Bribing Contracts",
+    "authors": "Bence Soóki-Tóth, István András Seres, Kamilla Kara, Ábel Nagy, Balázs Pejó, Gergely Biczók",
+    "url": "https://ia.cr/2025/1719"
+  },
+  {
+    "id": "38c4ee8f6ff3",
+    "year": 2025,
+    "type": "journal",
+    "venue": "Journal of Cybersecurity and Privacy",
+    "title": "Blockchain-Enabled GDPR Compliance Enforcement for IIoT Data Access",
+    "authors": "Amina Isazade, Ali Malik, Mohammed B. Alshawki",
+    "url": "https://doi.org/10.3390/jcp5040084"
+  },
+  {
+    "id": "30f9a52ab0d3",
+    "year": 2025,
+    "type": "conference",
+    "venue": "ACM CCS",
+    "title": "Forking the RANDAO: Manipulating Ethereum’s Distributed Randomness Beacon",
+    "authors": "Ábel Nagy, János Tapolcai, István András Seres, Bence Ladóczki",
+    "url": "https://ia.cr/2025/037"
+  },
+  {
+    "id": "3385dc2356fe",
+    "year": 2025,
+    "type": "conference",
+    "venue": "IEEE CIoT",
+    "title": "Securing Cloud and IoT Identity: An Analysis of Keystone Authentication Mechanisms in OpenStack",
+    "authors": "Obada Alnaddaf, Mohammed B. Alshawki",
+    "url": "https://doi.org/10.1109/CIoT67574.2025.11410152"
+  },
+  {
+    "id": "d75c491f6dbd",
+    "year": 2025,
+    "type": "conference",
+    "venue": "IEEE ICDCS",
+    "title": "Byzantine-Resilient Federated Learning: Evaluating MPC Approaches",
+    "authors": "Yasin Abdullah, Mohammed B. Alshawki, Peter Ligeti, Wissem Soussi, Burkhard Stiller",
+    "url": "https://doi.org/10.1109/ICDCSW63273.2025.00101"
+  },
+  {
+    "id": "610aaf6a2d15",
+    "year": 2025,
+    "type": "conference",
+    "venue": "ACM AsiaCCS",
+    "title": "poqeth: Efficient, post-quantum signature verification on Ethereum",
+    "authors": "Ruslan Kysil, István András Seres, Péter Kutas, Nándor Kelecsényi",
+    "url": "https://doi.org/10.1145/3708821.3736193"
+  },
+  {
+    "id": "62558a6a7406",
+    "year": 2025,
+    "type": "conference",
+    "venue": "SoftCOM",
+    "title": "VITA: Verifiable Decentralized Authentication and Access Control in B5G/6G IoT Environments",
+    "authors": "Mohammed B. Alshawki, Yehao Zhou, Sándor Laki, Péter Ligeti",
+    "url": "https://doi.org/10.23919/SoftCOM66362.2025.11197380"
+  },
+  {
+    "id": "3ab3fa82f81d",
+    "year": 2024,
+    "type": "conference",
+    "venue": "IEEE CSCN",
+    "title": "Footprint-Optimized Orchestration and Management of Secure Complex Services over 6G Continuum",
+    "authors": "Mohammed Alshawki, Péter Vörös",
+    "url": "https://ieeexplore.ieee.org/abstract/document/10849715"
+  },
+  {
+    "id": "eb40e893f674",
+    "year": 2024,
+    "type": "conference",
+    "venue": "IFIPIoT",
+    "title": "Enhancing IoT Security in 6G Networks: AI-Based Intrusion Detection, Penetration Testing, and Blockchain-Based Trust Management (Work-in-Progress Paper)",
+    "authors": "Mohammed Alshawki, Péter Vörös",
+    "url": "https://link.springer.com/chapter/10.1007/978-3-031-82065-6_5"
+  },
+  {
+    "id": "344aaa98e86b",
+    "year": 2024,
+    "type": "conference",
+    "venue": "ICRIC 2023 · Springer LNEE",
+    "title": "Authentication and Data Access Challenges in Safeguarding Industrial IoT",
+    "authors": "Mohammed-Oussama Fadel, Mohammed B. Alshawki",
+    "url": "https://doi.org/10.1007/978-981-97-3442-9_59"
+  },
+  {
+    "id": "5778ca14840c",
+    "year": 2024,
+    "type": "conference",
+    "venue": "CSNet",
+    "title": "Regulatory Compliance Verification: A Privacy Preserving Approach",
+    "authors": "Massimo Morello, Petri Sainio, Mohammed B. Alshawki",
+    "url": "https://doi.org/10.1109/CSNet64211.2024.10851761"
+  },
+  {
+    "id": "4fe5e6d3de03",
+    "year": 2024,
+    "type": "journal",
+    "venue": "IEEE Access",
+    "title": "Blockchain-Based Privacy-Preserving Shop Floor Auditing Architecture",
+    "authors": "Fatemeh Stodt, Mohammed B. Alshawki, Christoph Reich, Fabrice Theoleyre, Peter Ligeti",
+    "url": "https://doi.org/10.1109/ACCESS.2024.3366492"
+  },
+  {
+    "id": "eccabcb5311a",
+    "year": 2023,
+    "type": "journal",
+    "venue": "Complex & Intelligent Systems",
+    "title": "Fedlabx: a practical and privacy-preserving framework for federated learning",
+    "authors": "Mohammed B. Alshawki, Marcell Zoltay, Marcell Gál",
+    "url": "https://link.springer.com/article/10.1007/s40747-023-01184-3"
+  },
+  {
+    "id": "df9b9b19ca6b",
+    "year": 2023,
+    "type": "journal",
+    "venue": "Sensors",
+    "title": "Privacy-Preserving Blockchain Technologies",
+    "authors": "Mohammed B. Alshawki",
+    "url": "https://www.mdpi.com/1424-8220/23/16/7172"
+  },
+  {
+    "id": "0b9474ab6a99",
+    "year": 2023,
+    "type": "conference",
+    "venue": "IEEE WiMob",
+    "title": "Distributed Cryptography for Lightweight Encryption in Decentralized CP-ABE",
+    "authors": "Mohammed B. Alshawki, Janneke Van Oosterhout, Péter Ligeti, Christoph Reich",
+    "url": "https://doi.org/10.1109/WiMob58348.2023.10187882"
+  },
+  {
+    "id": "d7acbb95b612",
+    "year": 2022,
+    "type": "conference",
+    "venue": "ITNAC",
+    "title": "Attribute Verifier for Internet of Things",
+    "authors": "Mohammed B. Alshawki, Yuping Yan, Peter Ligeti, Christoph Reich",
+    "url": "https://doi.org/10.1109/ITNAC55475.2022.9998348"
+  },
+  {
+    "id": "c010eb51a0aa",
+    "year": 2022,
+    "type": "conference",
+    "venue": "ICSIP",
+    "title": "Security Verification of Key Exchange in Ciphertext-Policy Attribute Based Encryption",
+    "authors": "Baasansuren Bat-Erdene, Yuping Yan, Mohammed B. Alshawki, Peter Ligeti",
+    "url": "https://doi.org/10.1109/ICSIP55141.2022.9887218"
+  }
 ]

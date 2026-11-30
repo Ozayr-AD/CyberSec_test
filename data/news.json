@@ -1,105 +1,181 @@
 [
-    {
-        "id": "new-lab-cohort",
-        "date": "Nov 2026",
-        "category": "People",
-        "title": "A new cohort begins work at the ELTE Cybersecurity Lab",
-        "home_title": "A new cohort begins work at the lab",
-        "date_value": "2026-11",
-        "image": "gallery/team.jpg",
-        "image_alt": "ELTE Cybersecurity Lab members meeting around a table.",
-        "image_caption": "Members of the lab meeting together in the department."
-        ,"summary": "A new group of members has started contributing to the lab’s research and collaborative projects."
+  {
+    "id": "new-lab-cohort",
+    "status": "published",
+    "date": "2026-11",
+    "category": "people",
+    "title": {
+      "en": "A new cohort joins the lab",
+      "hu": "Új évfolyam kezdi meg a munkát a laborban"
     },
-    {
-        "id": "journal-paper-published",
-        "date": "Oct 2026",
-        "category": "Publication",
-        "title": "Paper on privacy preserving attribute verification protocol for decentralized authentication published in Cluster Computing Journal",
-        "home_title": "New paper published in Cluster Computing Journal",
-        "date_value": "2026-10"
-        ,"summary": "The team’s work on privacy-preserving attribute verification has been published in Cluster Computing Journal."
+    "summary": {
+      "en": "A new group of members has started contributing to the lab’s research and collaborative projects.",
+      "hu": "Új tagok csatlakoztak a laborhoz, és bekapcsolódtak a kutatásokba és a közös projektekbe."
     },
-    {
-        "id": "faculty-showcase",
-        "date": "Sep 2026",
-        "category": "Community",
-        "title": "Cyber security and Cryptography Research Group joins the faculty's research showcase",
-        "home_title": "Research Group joins the faculty research showcase",
-        "date_value": "2026-09"
-        ,"summary": "The group shared its cybersecurity and cryptography research with the faculty community."
-    },
-    {
-        "id": "conference-presentation",
-        "date": "June 2026",
-        "category": "Conference",
-        "title": "Research results on Edge-Assisted Trust Establishment and Pre-Authentication for 6G Networks presented at IEEE NetSoft 2026 in Berlin",
-        "home_title": "Research presented at IEEE NetSoft 2026",
-        "date_value": "2026-06",
-        "related_project": "b5g-network-security",
-        "summary": "The team presented its work on edge-assisted trust and pre-authentication for 6G networks."
-    },
-    {
-        "id": "security-gauntlet-v2",
-        "date": "Mar 2026",
-        "category": "Tools",
-        "title": "Security Gauntlet v2 launches with new attack scenarios",
-        "home_title": "Security Gauntlet v2 launches new attack scenarios",
-        "date_value": "2026-03",
-        "summary": "The latest Security Gauntlet release adds new scenarios for hands-on security training."
-    },
-    {
-        "id": "acm-ccs-bribing-contracts-2025",
-        "date": "October 2025",
-        "category": "Conference",
-        "title": "Research results on Trustless Consensus Manipulation Through Bribing Contracts presented at ACM CCS 2025 in Taiwan",
-        "home_title": "Research presented at ACM CCS 2025",
-        "date_value": "2025-10",
-        "summary": "The research examined how bribing contracts can be used to manipulate trustless consensus."
-    },
-    {
-        "id": "ieee-ciot-openstack-2025",
-        "date": "Oct 2025",
-        "category": "Conference",
-        "title": "Research results on Keystone Authentication Mechanisms in OpenStack presented at IEEE CIoT 2025 in London",
-        "home_title": "Research presented at IEEE CIoT 2025",
-        "date_value": "2025-10",
-        "summary": "The team presented Keystone authentication mechanisms designed for OpenStack environments."
-    },
-    {
-        "id": "softcom-b5g-iot-auth-2025",
-        "date": "Sep 2025",
-        "category": "Conference",
-        "title": "Research results on Verifiable Decentralized Authentication and Access Control in B5G/6G IoT Environments presented at SoftCOM 2025 in Split, Croatia",
-        "home_title": "Research presented at SoftCOM 2025",
-        "date_value": "2025-09",
-        "summary": "The work explored verifiable decentralized authentication and access control for B5G and 6G IoT."
-    },
-    {
-        "id": "csnet-compliance-2024",
-        "date": "Dec 2024",
-        "category": "Conference",
-        "title": "Research results on Regulatory Compliance Verification presented at CSNet 2024 in Paris, France",
-        "home_title": "Research presented at CSNet 2024",
-        "date_value": "2024-12",
-        "summary": "The presentation introduced the group’s approach to verifying regulatory compliance."
-    },
-    {
-        "id": "ieee-wimob-lightweight-crypto-2023",
-        "date": "June 2023",
-        "category": "Conference",
-        "title": "Research results on Distributed Cryptography for Lightweight Encryption presented at IEEE WiMob 2023 in Montreal, Canada",
-        "home_title": "Research presented at IEEE WiMob 2023",
-        "date_value": "2023-06",
-        "summary": "The research presented distributed cryptography methods for lightweight encryption."
-    },
-    {
-        "id": "itnac-iot-attribute-verification-2022",
-        "date": "Nov 2022",
-        "category": "Conference",
-        "title": "Research results on attribute verification for IoT presented at ITNAC 2022 in Sydney, Australia",
-        "home_title": "Research presented at ITNAC 2022",
-        "date_value": "2022-11",
-        "summary": "The team shared research on attribute verification techniques for Internet of Things systems."
+    "image": {
+      "src": "gallery/thumbs/team.jpg",
+      "alt": {
+        "en": "ELTE Cybersecurity Lab members meeting around a table.",
+        "hu": "Az ELTE Kiberbiztonsági Laboratórium tagjai egy asztal körül beszélgetnek."
+      },
+      "caption": {
+        "en": "Members of the lab meeting together in the department.",
+        "hu": "A labor tagjai a tanszéken."
+      }
     }
+  },
+  {
+    "id": "journal-paper-published",
+    "status": "published",
+    "date": "2026-10",
+    "category": "publication",
+    "title": {
+      "en": "Attribute-verification paper published in Cluster Computing",
+      "hu": "Megjelent cikkünk a Cluster Computing folyóiratban"
+    },
+    "summary": {
+      "en": "The team’s paper on a privacy-preserving attribute verification protocol for decentralized authentication has been published in Cluster Computing.",
+      "hu": "Megjelent a Cluster Computing folyóiratban a decentralizált hitelesítéshez kidolgozott, adatvédelmet biztosító attribútum-ellenőrzési protokollunkról szóló cikk."
+    }
+  },
+  {
+    "id": "faculty-showcase",
+    "status": "published",
+    "date": "2026-09",
+    "category": "community",
+    "title": {
+      "en": "Research group joins the faculty research showcase",
+      "hu": "Kutatócsoportunk részt vett a kari kutatási bemutatón"
+    },
+    "summary": {
+      "en": "The Cybersecurity and Cryptography Research Group shared its research with the faculty community.",
+      "hu": "A Kiberbiztonsági és Kriptográfiai Kutatócsoport bemutatta kutatásait a kar közösségének."
+    }
+  },
+  {
+    "id": "conference-presentation",
+    "status": "published",
+    "date": "2026-06",
+    "category": "conference",
+    "title": {
+      "en": "Edge-assisted trust for 6G presented at IEEE NetSoft 2026",
+      "hu": "Peremhálózati bizalomépítés 6G-hez az IEEE NetSoft 2026 konferencián"
+    },
+    "summary": {
+      "en": "The team presented its work on edge-assisted trust establishment and pre-authentication for 6G networks.",
+      "hu": "Bemutattuk a 6G-hálózatok peremeszközökkel támogatott bizalomépítéséről és előzetes hitelesítéséről szóló munkánkat."
+    },
+    "location": { "en": "Berlin, Germany", "hu": "Berlin, Németország" },
+    "related": { "project": "b5g-network-security", "publication": "393a4c2f5162" }
+  },
+  {
+    "id": "security-gauntlet-v2",
+    "status": "hidden",
+    "date": "2026-03",
+    "category": "tool",
+    "title": {
+      "en": "Security Gauntlet v2 launches with new attack scenarios",
+      "hu": "Megjelent a Security Gauntlet v2 új támadási forgatókönyvekkel"
+    },
+    "summary": {
+      "en": "The latest Security Gauntlet release adds new scenarios for hands-on security training.",
+      "hu": "A Security Gauntlet új kiadása új forgatókönyvekkel bővíti a gyakorlati biztonsági képzést."
+    }
+  },
+  {
+    "id": "acm-ccs-bribing-contracts-2025",
+    "status": "published",
+    "date": "2025-10",
+    "category": "conference",
+    "title": {
+      "en": "Consensus manipulation through bribing contracts at ACM CCS 2025",
+      "hu": "Konszenzusmanipuláció megvesztegetési szerződésekkel az ACM CCS 2025-ön"
+    },
+    "summary": {
+      "en": "The research shows how bribing contracts can be used to manipulate trustless consensus.",
+      "hu": "A kutatás bemutatja, hogyan használhatók megvesztegetési szerződések a bizalmat nem igénylő konszenzus manipulálására."
+    },
+    "location": { "en": "Taiwan", "hu": "Tajvan" },
+    "related": { "publication": "ca2ba8363ecd" }
+  },
+  {
+    "id": "ieee-ciot-openstack-2025",
+    "status": "published",
+    "date": "2025-10",
+    "category": "conference",
+    "title": {
+      "en": "OpenStack Keystone authentication analysis at IEEE CIoT 2025",
+      "hu": "Az OpenStack Keystone hitelesítésének elemzése az IEEE CIoT 2025-ön"
+    },
+    "summary": {
+      "en": "The team presented its analysis of Keystone authentication mechanisms in OpenStack.",
+      "hu": "Bemutattuk az OpenStack Keystone hitelesítési mechanizmusairól készült elemzésünket."
+    },
+    "location": { "en": "London, United Kingdom", "hu": "London, Egyesült Királyság" },
+    "related": { "project": "cloud-security", "publication": "3385dc2356fe" }
+  },
+  {
+    "id": "softcom-b5g-iot-auth-2025",
+    "status": "published",
+    "date": "2025-09",
+    "category": "conference",
+    "title": {
+      "en": "Decentralized authentication for B5G/6G IoT at SoftCOM 2025",
+      "hu": "Decentralizált hitelesítés B5G/6G IoT-hez a SoftCOM 2025-ön"
+    },
+    "summary": {
+      "en": "The work explored verifiable decentralized authentication and access control for B5G and 6G IoT environments.",
+      "hu": "A munka ellenőrizhető, decentralizált hitelesítést és hozzáférés-szabályozást vizsgált B5G és 6G IoT-környezetekben."
+    },
+    "location": { "en": "Split, Croatia", "hu": "Split, Horvátország" },
+    "related": { "project": "b5g-network-security", "publication": "62558a6a7406" }
+  },
+  {
+    "id": "csnet-compliance-2024",
+    "status": "published",
+    "date": "2024-12",
+    "category": "conference",
+    "title": {
+      "en": "Privacy-preserving compliance verification at CSNet 2024",
+      "hu": "Adatvédelmet biztosító megfelelőség-ellenőrzés a CSNet 2024-en"
+    },
+    "summary": {
+      "en": "The presentation introduced the group’s approach to verifying regulatory compliance while preserving privacy.",
+      "hu": "Az előadás bemutatta a csoport megközelítését a szabályozási megfelelőség adatvédelmet biztosító ellenőrzésére."
+    },
+    "location": { "en": "Paris, France", "hu": "Párizs, Franciaország" },
+    "related": { "project": "compliance-verification", "publication": "5778ca14840c" }
+  },
+  {
+    "id": "ieee-wimob-lightweight-crypto-2023",
+    "status": "published",
+    "date": "2023-06",
+    "category": "conference",
+    "title": {
+      "en": "Lightweight encryption for decentralized CP-ABE at IEEE WiMob 2023",
+      "hu": "Könnyűsúlyú titkosítás decentralizált CP-ABE-hez az IEEE WiMob 2023-on"
+    },
+    "summary": {
+      "en": "The research presented distributed cryptography methods for lightweight encryption in decentralized CP-ABE.",
+      "hu": "A kutatás elosztott kriptográfiai módszereket mutatott be könnyűsúlyú titkosításhoz decentralizált CP-ABE-rendszerekben."
+    },
+    "location": { "en": "Montreal, Canada", "hu": "Montréal, Kanada" },
+    "related": { "publication": "0b9474ab6a99" }
+  },
+  {
+    "id": "itnac-iot-attribute-verification-2022",
+    "status": "published",
+    "date": "2022-11",
+    "category": "conference",
+    "title": {
+      "en": "Attribute verification for IoT at ITNAC 2022",
+      "hu": "Attribútum-ellenőrzés IoT-rendszerekhez az ITNAC 2022-n"
+    },
+    "summary": {
+      "en": "The team shared research on attribute verification techniques for Internet of Things systems.",
+      "hu": "Bemutattuk az IoT-rendszerek attribútum-ellenőrzési technikáiról szóló kutatásunkat."
+    },
+    "location": { "en": "Sydney, Australia", "hu": "Sydney, Ausztrália" },
+    "related": { "publication": "d7acbb95b612" }
+  }
 ]

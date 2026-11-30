@@ -1,21 +1,6 @@
-/* Logo lettering moved out of the inline SVG for CSP compatibility. */
-.brand .small,
-.site-footer .small {
-  font-family: "Times New Roman", Times, serif;
-  font-weight: lighter;
-  font-size: 16px;
-  font-stretch: expanded;
-  fill: #f0f0f0;
-}
-
-.brand .large,
-.site-footer .large {
-  font-family: "Times New Roman", Times, serif;
-  font-size: 44px;
-  fill: #f0f0f0;
-}
-
-/* ---------- ELTE masthead ---------- */
+/* ---------- ELTE masthead ----------
+   The logo is assets/images/logos/elte-ik-cybersecurity-lab.svg; its colours
+   and lettering are defined inside the SVG file. */
 .site-header {
   background: var(--elte);
   border-top: 5px solid var(--brand);
@@ -36,7 +21,7 @@
   align-items: center;
   line-height: 0;
 }
-.brand svg {
+.brand img {
   display: block;
   width: 300px;
   max-width: 100%;

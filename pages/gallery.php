@@ -1,71 +1,58 @@
 <?php
-if (!defined('SITE')) { http_response_code(404); exit; }
-$pageTitle = 'Gallery';
+if (!defined('SITE')) { require __DIR__ . '/../includes/deny.php'; }
+$pageTitle = site_text('Gallery', 'Galéria');
 $activePage = 'gallery';
-$pageHeading = 'Life around the lab';
-$pageIntro = 'A visual field note from our campus, research spaces, and the places where ideas take shape.';
-$photos = [
-  ['gallery/Outside.jpg', 'ELTE campus exterior', 'Campus', 'wide', 'gallery/Outside.jpg'],
-  ['gallery/drone-shot.jpg', 'Aerial view of the campus', 'Campus', 'tall', 'gallery/drone-shot.jpg'],
-  ['gallery/Snow-northbuilding.jpg', 'North building in winter', 'Seasons', 'standard', 'gallery/Snow-northbuilding.jpg'],
-  ['gallery/snow-walkway.jpg', 'Snow-covered campus walkway', 'Seasons', 'standard', 'gallery/snow-walkway.jpg'],
-  ['gallery/uni.jpg', 'University building', 'Campus', 'wide', 'gallery/uni.jpg'],
-  ['optimized/gallery/hallway2.jpg', 'University hallway', 'Inside the university', 'standard', 'gallery/hallway2.jpg'],
-  ['gallery/Hallway.jpg', 'Campus corridor', 'Inside the university', 'tall', 'gallery/Hallway.jpg'],
-  ['gallery/class-hallway.jpg', 'Classroom hallway', 'Inside the university', 'standard', 'gallery/class-hallway.jpg'],
-  ['gallery/team.jpg', 'ELTE Cybersecurity Lab members meeting around a table', 'People', 'wide', 'gallery/team.jpg'],
-];
-include_once __DIR__ . '/../header.php';
+$pageHeading = site_text('Life around the lab', 'Élet a labor körül');
+$pageIntro = site_text(
+  'A visual field note from our campus, research spaces, and the places where ideas take shape.',
+  'Vizuális jegyzetek a kampuszról, a kutatási terekről és azokról a helyekről, ahol az ötletek formát öltenek.'
+);
+// Photos are read from data/gallery.json. Each file exists twice:
+// assets/images/gallery/thumbs/ (grid, max 800 px) and assets/images/gallery/ (viewer, max 1600 px).
+$photos = gallery_all();
+include_once __DIR__ . '/../includes/header.php';
 include_once __DIR__ . '/../includes/page-intro.php';
 ?>
 <main class="page-content">
   <div class="container">
-    <section class="gallery-section" aria-label="Campus and lab photographs">
+    <section class="gallery-section" aria-label="<?= t('Campus and lab photographs', 'Fotók a kampuszról és a laborról') ?>">
       <div class="gallery-heading">
         <div>
-          <p class="gallery-eyebrow">FIELD NOTES <span aria-hidden="true">/</span> 2024—26</p>
-          <h2>Through our lens</h2>
+          <p class="gallery-eyebrow"><?= t('FIELD NOTES', 'TEREPJEGYZETEK') ?> <span aria-hidden="true">/</span> 2024–26</p>
+          <h2><?= t('Through our lens', 'A mi szemünkkel') ?></h2>
         </div>
-        <p class="gallery-count"><strong><?= count($photos) ?></strong> moments <span aria-hidden="true">·</span> ELTE Budapest</p>
+        <p class="gallery-count"><strong><?= count($photos) ?></strong> <?= t('moments', 'pillanat') ?> <span aria-hidden="true">·</span> ELTE Budapest</p>
       </div>
       <div class="gallery-grid">
-        <?php foreach ($photos as $index => [$imagePath, $caption, $category, $layout, $fullImagePath]): ?>
+        <?php foreach ($photos as $index => $photo): ?>
           <?php
-          $imageUrl = $base . 'assets/images/' . $imagePath;
-          $fullImageUrl = $base . 'assets/images/' . $fullImagePath;
-          $imageStem = preg_replace('/\.[^.]+$/', '', $imagePath);
-          $avifPath = 'assets/images/' . $imageStem . '.avif';
-          $webpPath = 'assets/images/' . $imageStem . '.webp';
+          $caption = tr($photo['caption']);
+          $category = tr($photo['category']);
+          $thumbPath = 'gallery/thumbs/' . $photo['file'];
+          [$thumbWidth, $thumbHeight] = image_size($thumbPath, [800, 600]);
           ?>
-          <figure class="gallery-photo gallery-photo--<?= htmlspecialchars($layout, ENT_QUOTES, 'UTF-8') ?>">
+          <figure class="gallery-photo gallery-photo--<?= e((string) $photo['layout']) ?>">
             <button
               class="gallery-open"
               type="button"
-              data-full-src="<?= htmlspecialchars($fullImageUrl, ENT_QUOTES, 'UTF-8') ?>"
-              data-caption="<?= htmlspecialchars($caption, ENT_QUOTES, 'UTF-8') ?>"
-              aria-label="Open full-size image: <?= htmlspecialchars($caption, ENT_QUOTES, 'UTF-8') ?>"
+              data-full-src="<?= e(asset_url('assets/images/gallery/' . $photo['file'])) ?>"
+              data-caption="<?= e($caption) ?>"
+              aria-label="<?= t('Open full-size image:', 'Teljes méretű kép megnyitása:') ?> <?= e($caption) ?>"
             >
               <span class="gallery-image-wrap">
-              <picture>
-                <?php if (is_file(__DIR__ . '/../' . $avifPath)): ?>
-                  <source srcset="<?= htmlspecialchars($base . $avifPath, ENT_QUOTES, 'UTF-8') ?>" type="image/avif">
-                <?php endif; ?>
-                <?php if (is_file(__DIR__ . '/../' . $webpPath)): ?>
-                  <source srcset="<?= htmlspecialchars($base . $webpPath, ENT_QUOTES, 'UTF-8') ?>" type="image/webp">
-                <?php endif; ?>
                 <img
-                  src="<?= htmlspecialchars($imageUrl, ENT_QUOTES, 'UTF-8') ?>"
-                  alt="<?= htmlspecialchars($caption, ENT_QUOTES, 'UTF-8') ?>"
+                  src="<?= e(asset_url('assets/images/' . $thumbPath)) ?>"
+                  alt="<?= e($caption) ?>"
+                  width="<?= $thumbWidth ?>"
+                  height="<?= $thumbHeight ?>"
                   loading="lazy"
                   decoding="async"
-                  sizes="(max-width: 680px) calc(100vw - 40px), (max-width: 1000px) 50vw, 33vw"
                 >
-              </picture>
               <span class="gallery-photo-number" aria-hidden="true"><?= str_pad((string) ($index + 1), 2, '0', STR_PAD_LEFT) ?></span>
               <span class="gallery-hover-caption" aria-hidden="true">
-                <span class="gallery-hover-category"><?= htmlspecialchars($category, ENT_QUOTES, 'UTF-8') ?></span>
-                <span class="gallery-hover-title"><?= htmlspecialchars($caption, ENT_QUOTES, 'UTF-8') ?></span>
-                <span class="gallery-hover-hint">View full size <span>↗</span></span>
+                <span class="gallery-hover-category"><?= e($category) ?></span>
+                <span class="gallery-hover-title"><?= e($caption) ?></span>
+                <span class="gallery-hover-hint"><?= t('View full size', 'Teljes méret') ?> <span>↗</span></span>
               </span>
               </span>
             </button>
@@ -75,17 +62,17 @@ include_once __DIR__ . '/../includes/page-intro.php';
     </section>
   </div>
 </main>
-<dialog class="gallery-lightbox" aria-label="Image viewer">
+<dialog class="gallery-lightbox" aria-label="<?= t('Image viewer', 'Képnézegető') ?>">
   <div class="gallery-lightbox-toolbar">
     <p class="gallery-lightbox-caption" aria-live="polite"></p>
-    <button class="gallery-lightbox-close" type="button" aria-label="Close image viewer">Close <span aria-hidden="true">×</span></button>
+    <button class="gallery-lightbox-close" type="button" aria-label="<?= t('Close image viewer', 'Képnézegető bezárása') ?>"><?= t('Close', 'Bezárás') ?> <span aria-hidden="true">×</span></button>
   </div>
   <div class="gallery-lightbox-stage">
-    <button class="gallery-lightbox-nav gallery-lightbox-prev" type="button" aria-label="Previous image">‹</button>
+    <button class="gallery-lightbox-nav gallery-lightbox-prev" type="button" aria-label="<?= t('Previous image', 'Előző kép') ?>">‹</button>
     <img class="gallery-lightbox-image" src="" alt="">
-    <button class="gallery-lightbox-nav gallery-lightbox-next" type="button" aria-label="Next image">›</button>
+    <button class="gallery-lightbox-nav gallery-lightbox-next" type="button" aria-label="<?= t('Next image', 'Következő kép') ?>">›</button>
   </div>
-  <p class="gallery-lightbox-help">Use the arrow keys to browse <span aria-hidden="true">·</span> Esc to close</p>
+  <p class="gallery-lightbox-help"><?= t('Use the arrow keys to browse', 'Lapozás a nyílbillentyűkkel') ?> <span aria-hidden="true">·</span> <?= t('Esc to close', 'bezárás: Esc') ?></p>
 </dialog>
-<script src="<?= htmlspecialchars($base, ENT_QUOTES, 'UTF-8') ?>assets/js/gallery.js" defer></script>
-<?php include __DIR__ . '/../footer.php'; ?>
+<script src="<?= e(versioned_asset_url('assets/js/gallery.js')) ?>" defer></script>
+<?php include __DIR__ . '/../includes/footer.php'; ?>

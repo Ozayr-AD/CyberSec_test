@@ -3,7 +3,7 @@
   if (!filters) return;
 
   const entries = [...document.querySelectorAll('[data-news-entry]')];
-  const groups = [...document.querySelectorAll('.news-year-group')];
+  const years = [...document.querySelectorAll('[data-news-year]')];
   const empty = document.querySelector('[data-news-empty]');
 
   filters.addEventListener('click', (event) => {
@@ -25,9 +25,11 @@
       if (visible) visibleCount += 1;
     });
 
-    groups.forEach((group) => {
-      const hasVisibleEntry = group.querySelector('[data-news-entry]:not(.news-entry-hidden)');
-      group.classList.toggle('news-year-hidden', !hasVisibleEntry);
+    years.forEach((year) => {
+      const hasVisibleEntry = Boolean(year.querySelector('[data-news-entry]:not(.news-entry-hidden)'));
+      year.classList.toggle('news-year-hidden', !hasVisibleEntry);
+      // Collapsed older years open automatically when a category filter is chosen.
+      if (year instanceof HTMLDetailsElement && selected !== 'all' && hasVisibleEntry) year.open = true;
     });
 
     if (empty) empty.hidden = visibleCount > 0;
