@@ -20,7 +20,7 @@ $phases = [
     'when' => ['Before the semester', 'A félév előtt'],
     'title' => ['Apply', 'Jelentkezés'],
     'text' => ['Write to the lab manager (' . $labManagerEmail . ') about your studies, your interests, and the kind of work you are looking for: a thesis, a project course, or research. You will get the open topics and the next steps for enrolment.', 'Írj a labor vezetőjének (' . $labManagerEmail . ') a tanulmányaidról, az érdeklődési körödről és arról, milyen munkát keresel: szakdolgozatot, projektkurzust vagy kutatást. Válaszként megkapod a nyitott témákat és a beiratkozás következő lépéseit.'],
-    'outcome' => ['A short introduction email', 'Rövid bemutatkozó e-mail'],
+    'outcome' => null,
     'link' => null,
   ],
   [
@@ -34,7 +34,7 @@ $phases = [
     'when' => ['During the semester', 'A félév során'],
     'title' => ['Work and meet regularly', 'Rendszeres munka és konzultáció'],
     'text' => ['Teams meet their supervisor regularly to discuss progress, solve problems, and review results. Between meetings you work independently and together with your teammates.', 'A csapatok rendszeresen egyeztetnek a témavezetőjükkel a haladásról, a felmerülő problémákról és az eredményekről. A találkozók között önállóan és a csapattársaiddal együtt dolgozol.'],
-    'outcome' => ['Steady progress with regular feedback', 'Folyamatos haladás rendszeres visszajelzéssel'],
+    'outcome' => null,
     'link' => null,
   ],
   [
@@ -86,7 +86,9 @@ include_once __DIR__ . '/../includes/page-intro.php';
               <span class="registration-phase-when"><?= t(...$phase['when']) ?></span>
               <h3><?= t(...$phase['title']) ?></h3>
               <p><?= t(...$phase['text']) ?></p>
-              <p class="registration-outcome"><strong><?= t('Outcome:', 'Eredmény:') ?></strong> <?= t(...$phase['outcome']) ?></p>
+              <?php if ($phase['outcome'] !== null): ?>
+                <p class="registration-outcome"><strong><?= t('Outcome:', 'Eredmény:') ?></strong> <?= t(...$phase['outcome']) ?></p>
+              <?php endif; ?>
               <?php if ($phase['link'] !== null): ?>
                 <a class="text-link" href="<?= e($phase['link'][0]) ?>"><?= t($phase['link'][1], $phase['link'][2]) ?> <span aria-hidden="true">→</span></a>
               <?php endif; ?>
