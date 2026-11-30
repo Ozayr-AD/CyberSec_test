@@ -5,7 +5,10 @@
     "name": { "en": "Dr. Mohammed Alshawki", "hu": "Dr. Mohammed Alshawki" },
     "photo": "team/alshawki.jpg",
     "url": "https://malshawki.github.io/",
-    "role": { "en": "Associate Professor · Lab Manager", "hu": "Egyetemi docens · laborvezető" },
+    "role": {
+      "en": "Associate Professor · Lab Manager",
+      "hu": "Egyetemi docens · laborvezető"
+    },
     "text": {
       "en": "Research in applied cryptography, AI-driven security, and 6G network resilience.",
       "hu": "Kutatási területe az alkalmazott kriptográfia, az MI-alapú biztonság és a 6G-hálózatok ellenálló képessége."
@@ -24,18 +27,6 @@
     }
   },
   {
-    "id": "attila-kovacs",
-    "group": "researchers",
-    "name": { "en": "Dr. Attila Kovács", "hu": "Dr. Kovács Attila" },
-    "photo": "team/attila.jpg",
-    "url": "https://hu.linkedin.com/in/attila-kovacs-226b444",
-    "role": { "en": "Professor", "hu": "Egyetemi tanár" },
-    "text": {
-      "en": "Research in algorithmic number theory, generalized number systems, and software quality.",
-      "hu": "Kutatási területe az algoritmikus számelmélet, az általánosított számrendszerek és a szoftverminőség."
-    }
-  },
-  {
     "id": "mate-gyarmati",
     "group": "researchers",
     "name": { "en": "Dr. Máté Gyarmati", "hu": "Dr. Gyarmati Máté" },
@@ -51,7 +42,10 @@
   {
     "id": "istvan-andras-seres",
     "group": "researchers",
-    "name": { "en": "Dr. István András Seres", "hu": "Dr. Seres István András" },
+    "name": {
+      "en": "Dr. István András Seres",
+      "hu": "Dr. Seres István András"
+    },
     "photo": "team/istvan.jpg",
     "url": "https://www.linkedin.com/in/seresistvanandras",
     "role": { "en": "Associate Professor", "hu": "Egyetemi docens" },
@@ -79,7 +73,10 @@
     "photo": "",
     "initials": "OH",
     "url": "",
-    "role": { "en": "Junior Research Fellow", "hu": "Tudományos segédmunkatárs" },
+    "role": {
+      "en": "Junior Research Fellow",
+      "hu": "Tudományos segédmunkatárs"
+    },
     "text": {
       "en": "Research in quantum information, including quantum cryptography and side-channel security.",
       "hu": "Kutatási területe a kvantuminformáció, köztük a kvantumkriptográfia és az oldalcsatorna-biztonság."
@@ -100,10 +97,16 @@
   {
     "id": "saeed-fathallah-khanloo-brise",
     "group": "developers",
-    "name": { "en": "Saeed Fathallah Khanloo Brise", "hu": "Saeed Fathallah Khanloo Brise" },
+    "name": {
+      "en": "Saeed Fathallah Khanloo Brise",
+      "hu": "Saeed Fathallah Khanloo Brise"
+    },
     "photo": "team/saeed.jpg",
     "url": "https://www.linkedin.com/in/saeedkhanloo",
-    "role": { "en": "Frontend Developer & Web Portal Developer", "hu": "Frontend- és webportál-fejlesztő" },
+    "role": {
+      "en": "Frontend Developer & Web Portal Developer",
+      "hu": "Frontend- és webportál-fejlesztő"
+    },
     "text": {
       "en": "Built and maintains the lab portal and its project, publication, tool, and team resources.",
       "hu": "Fejleszti és karbantartja a labor portálját, valamint a projekt-, publikációs, eszköz- és csapatoldalakat."
@@ -115,7 +118,10 @@
     "name": { "en": "Muhammad Uzair", "hu": "Muhammad Uzair" },
     "photo": "team/uzair.jpg",
     "url": "https://www.linkedin.com/in/md-uzair-global",
-    "role": { "en": "Frontend Developer & Web Portal Developer", "hu": "Frontend- és webportál-fejlesztő" },
+    "role": {
+      "en": "Frontend Developer & Web Portal Developer",
+      "hu": "Frontend- és webportál-fejlesztő"
+    },
     "text": {
       "en": "Built and maintains the lab portal and its project, publication, tool, and team resources.",
       "hu": "Fejleszti és karbantartja a labor portálját, valamint a projekt-, publikációs, eszköz- és csapatoldalakat."
