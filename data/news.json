@@ -36,7 +36,18 @@
     "summary": {
       "en": "The team’s paper on a privacy-preserving attribute verification protocol for decentralized authentication has been published in Cluster Computing.",
       "hu": "Megjelent a Cluster Computing folyóiratban a decentralizált hitelesítéshez kidolgozott, adatvédelmet biztosító attribútum-ellenőrzési protokollunkról szóló cikk."
-    }
+    },
+    "body": {
+      "en": [
+        "The paper introduces VeriPriv, a protocol that lets a user prove they hold specific attributes without revealing unrelated personal information.",
+        "VeriPriv supports two kinds of proof: that the user holds one attribute out of a given set, or that they hold several required attributes. It is designed to preserve privacy and to keep proofs from being linked back to the person who made them. The authors also discuss applications, including the Internet of Things and federated learning."
+      ],
+      "hu": [
+        "A cikk bemutatja a VeriPriv protokollt, amellyel a felhasználó igazolhatja, hogy bizonyos attribútumokkal rendelkezik, anélkül hogy ezen túl más személyes adatot felfedne.",
+        "A VeriPriv kétféle igazolást támogat: hogy a felhasználó egy adott halmazból legalább egy attribútummal rendelkezik, vagy hogy több előírt attribútummal is. A protokoll célja a magánszféra védelme, és az, hogy az igazolásokat ne lehessen a készítőjükhöz visszakötni. A szerzők alkalmazási lehetőségeket is tárgyalnak, többek között az IoT és a föderált tanulás területén."
+      ]
+    },
+    "related": { "publication": "veripriv-cluster-computing-2026" }
   },
   {
     "id": "faculty-showcase",
@@ -50,6 +61,14 @@
     "summary": {
       "en": "The Cybersecurity and Cryptography Research Group shared its research with the faculty community.",
       "hu": "A Kiberbiztonsági és Kriptográfiai Kutatócsoport bemutatta kutatásait a kar közösségének."
+    },
+    "body": {
+      "en": [
+        "The group’s research covers cryptography and security, including zero-knowledge proofs, post-quantum cryptography, federated learning, and the security of AI systems."
+      ],
+      "hu": [
+        "A csoport a kriptográfia és a biztonság területén kutat, többek között a zéró-ismeretű bizonyítások, a posztkvantum-kriptográfia, a föderált tanulás és a mesterségesintelligencia-rendszerek biztonsága témakörében."
+      ]
     }
   },
   {
@@ -64,6 +83,16 @@
     "summary": {
       "en": "The team presented its work on edge-assisted trust establishment and pre-authentication for 6G networks.",
       "hu": "Bemutattuk a 6G-hálózatok peremeszközökkel támogatott bizalomépítéséről és előzetes hitelesítéséről szóló munkánkat."
+    },
+    "body": {
+      "en": [
+        "The work explores checking a device’s attributes at the network edge before the device completes full authentication. This can shorten the time a device is connected to the network without being authenticated, and helps limit the attack surface.",
+        "The authors evaluated the approach on hardware and used formal verification to analyze its security."
+      ],
+      "hu": [
+        "A munka azt vizsgálja, hogyan ellenőrizhetők egy eszköz attribútumai már a hálózat peremén, mielőtt az eszköz befejezné a teljes hitelesítést. Ez lerövidítheti azt az időszakot, amikor az eszköz már csatlakozik a hálózathoz, de még nincs hitelesítve, és segít csökkenteni a támadási felületet.",
+        "A szerzők a megközelítést hardveren értékelték, biztonságát pedig formális verifikációval elemezték."
+      ]
     },
     "location": { "en": "Berlin, Germany", "hu": "Berlin, Németország" },
     "related": { "project": "b5g-network-security", "publication": "393a4c2f5162" }
@@ -95,6 +124,16 @@
       "en": "The research shows how bribing contracts can be used to manipulate trustless consensus.",
       "hu": "A kutatás bemutatja, hogyan befolyásolható bizalmat nem igénylő konszenzus megvesztegetési szerződések segítségével."
     },
+    "body": {
+      "en": [
+        "The paper studies how smart contracts can be used to manipulate blockchain consensus. It implements and evaluates three approaches: paying validators to support a proposed block, paying validators to exit, and running an auction to influence randomness.",
+        "The work also includes a game-theoretic analysis of these attacks."
+      ],
+      "hu": [
+        "A cikk azt vizsgálja, hogyan használhatók okosszerződések a blokklánc-konszenzus manipulálására. Három megközelítést valósít meg és értékel: a validátorok megfizetését egy javasolt blokk támogatásáért, a validátorok megfizetését a kilépésért, valamint egy aukciót a véletlenszerűség befolyásolására.",
+        "A munka a támadások játékelméleti elemzését is tartalmazza."
+      ]
+    },
     "location": { "en": "Taiwan", "hu": "Tajvan" },
     "related": { "publication": "ca2ba8363ecd" }
   },
@@ -110,6 +149,16 @@
     "summary": {
       "en": "The team presented its analysis of Keystone authentication mechanisms in OpenStack.",
       "hu": "Bemutattuk az OpenStack Keystone hitelesítési mechanizmusairól készült elemzésünket."
+    },
+    "body": {
+      "en": [
+        "The work compares four ways to authenticate in OpenStack Keystone: passwords, time-based one-time passwords (TOTP), OAuth, and application credentials.",
+        "Using demonstrations and a comparative analysis, the authors discuss how each method fits different security and operational needs, including cloud and IoT deployments."
+      ],
+      "hu": [
+        "A munka négy hitelesítési módot hasonlít össze az OpenStack Keystone-ban: a jelszót, az időalapú egyszer használatos jelszót (TOTP), az OAuth-t és az alkalmazás-hitelesítő adatokat (application credentials).",
+        "Bemutatók és összehasonlító elemzés alapján a szerzők azt tárgyalják, hogy az egyes módszerek milyen biztonsági és üzemeltetési igényekhez illeszkednek, többek között felhő- és IoT-környezetekben."
+      ]
     },
     "location": { "en": "London, United Kingdom", "hu": "London, Egyesült Királyság" },
     "related": { "project": "cloud-security", "publication": "3385dc2356fe" }
@@ -127,6 +176,16 @@
       "en": "The work explored verifiable decentralized authentication and access control for B5G and 6G IoT environments.",
       "hu": "A munka ellenőrizhető, decentralizált hitelesítést és hozzáférés-szabályozást vizsgált B5G és 6G IoT-környezetekben."
     },
+    "body": {
+      "en": [
+        "The VITA approach uses a blockchain to decentralize authentication and access control for IoT devices, so the network depends less on a single central component.",
+        "The authors evaluated VITA on a 5G testbed. It achieved lower authentication latency than the traditional approach it was compared with, and later authentications based on a token were faster still."
+      ],
+      "hu": [
+        "A VITA megközelítés blokklánc segítségével decentralizálja az IoT-eszközök hitelesítését és hozzáférés-szabályozását, így a hálózat kevésbé függ egyetlen központi komponenstől.",
+        "A szerzők a VITA-t 5G-tesztkörnyezetben értékelték. A hitelesítési késleltetés alacsonyabb volt, mint az összehasonlításul választott hagyományos megközelítésnél, a későbbi, tokenalapú hitelesítések pedig még gyorsabbak voltak."
+      ]
+    },
     "location": { "en": "Split, Croatia", "hu": "Split, Horvátország" },
     "related": { "project": "b5g-network-security", "publication": "62558a6a7406" }
   },
@@ -142,6 +201,16 @@
     "summary": {
       "en": "The presentation introduced the group’s approach to verifying regulatory compliance while preserving privacy.",
       "hu": "Az előadás bemutatta a csoport megközelítését a szabályozási megfelelőség adatvédelmet biztosító ellenőrzésére."
+    },
+    "body": {
+      "en": [
+        "The paper explores how an organization can prove that it meets a security requirement without exposing unrelated private information.",
+        "Its use case is Article 32 of the GDPR, on the security of processing. The authors adapt an attribute-verification protocol so that an external verifier can check compliance status while learning less about the organization’s underlying data."
+      ],
+      "hu": [
+        "A cikk azt vizsgálja, hogyan igazolhatja egy szervezet, hogy megfelel egy biztonsági követelménynek, anélkül hogy ehhez nem kapcsolódó bizalmas adatokat tárna fel.",
+        "Az alkalmazási példa a GDPR 32. cikke, amely az adatkezelés biztonságáról szól. A szerzők egy attribútum-ellenőrzési protokollt alakítanak át úgy, hogy egy külső ellenőrző megállapíthassa a megfelelést, miközben kevesebbet tud meg a szervezet mögöttes adatairól."
+      ]
     },
     "location": { "en": "Paris, France", "hu": "Párizs, Franciaország" },
     "related": { "project": "compliance-verification", "publication": "5778ca14840c" }
@@ -159,6 +228,16 @@
       "en": "The research presented distributed cryptography methods for lightweight encryption in decentralized CP-ABE.",
       "hu": "A kutatás elosztott kriptográfiai módszereket mutatott be könnyűsúlyú titkosításhoz decentralizált CP-ABE-rendszerekben."
     },
+    "body": {
+      "en": [
+        "Attribute-based encryption is computationally expensive for resource-constrained IoT devices. The paper studies two ways to reduce that cost: secret sharing and outsourced computation.",
+        "The results indicate that secret sharing performs better when access policies use few attributes, while the two approaches perform similarly when many attributes are involved."
+      ],
+      "hu": [
+        "Az attribútumalapú titkosítás számításigényes a korlátozott erőforrású IoT-eszközök számára. A cikk két módszert vizsgál a költség csökkentésére: a titokmegosztást és a számítások kiszervezését.",
+        "Az eredmények szerint kevés attribútumot használó hozzáférési szabályok esetén a titokmegosztás teljesít jobban, sok attribútum esetén pedig a két megközelítés hasonlóan teljesít."
+      ]
+    },
     "location": { "en": "Montreal, Canada", "hu": "Montréal, Kanada" },
     "related": { "publication": "0b9474ab6a99" }
   },
@@ -174,6 +253,16 @@
     "summary": {
       "en": "The team shared research on attribute verification techniques for Internet of Things systems.",
       "hu": "Bemutattuk az IoT-rendszerek attribútum-ellenőrzési technikáiról szóló kutatásunkat."
+    },
+    "body": {
+      "en": [
+        "The work proposes a decentralized challenge-response method for verifying the attributes of IoT users. A user can prove that they hold one required attribute, or all attributes in a specified set, without disclosing unrelated identity or attribute data.",
+        "The design supports issuers that are managed independently of each other, so it does not rely on a single central authority."
+      ],
+      "hu": [
+        "A munka decentralizált, kihívás–válasz alapú módszert javasol az IoT-felhasználók attribútumainak ellenőrzésére. A felhasználó igazolhatja, hogy rendelkezik egy előírt attribútummal vagy egy megadott halmaz összes attribútumával, anélkül hogy ehhez nem kapcsolódó személyazonossági vagy attribútumadatokat fedne fel.",
+        "A rendszer egymástól függetlenül működtetett kibocsátókat támogat, így nem függ egyetlen központi hatóságtól."
+      ]
     },
     "location": { "en": "Sydney, Australia", "hu": "Sydney, Ausztrália" },
     "related": { "publication": "d7acbb95b612" }

@@ -54,12 +54,12 @@ $pageRoutes = [
 ];
 $canonicalPath = $canonicalPath ?? ($pageRoutes[$activePage] ?? '');
 $alternateUrls = [
-  'en' => SITE_ORIGIN . locale_url('en', $canonicalPath),
-  'hu' => SITE_ORIGIN . locale_url('hu', $canonicalPath),
+  'en' => public_url('en', $canonicalPath),
+  'hu' => public_url('hu', $canonicalPath),
 ];
 $canonicalUrl = $alternateUrls[site_locale()];
 $hasHungarianPage = is_file($siteRoot . '/hu/' . (strtok($canonicalPath, '?') ?: 'index.php'));
-$socialImage = SITE_ORIGIN . asset_url('assets/icon-favicons/android-chrome-512x512.png');
+$socialImage = SITE_ORIGIN . '/assets/icon-favicons/android-chrome-512x512.png';
 
 // Language switch: the same page in the other language, keeping the query (e.g. ?id= on news items).
 $switchLocale = $isHungarian ? 'en' : 'hu';

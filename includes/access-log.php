@@ -9,6 +9,7 @@ if (!defined('SITE')) { require __DIR__ . '/deny.php'; }
  *   page       normal page view
  *   not_found  page answered with 404 (unknown news item, hidden page, …)
  *   blocked    direct request to an internal file (includes/, pages/, bin/, logs/)
+ *              or to a folder address (assets/, data/, …; see includes/folder-guard.php)
  *   error      server error
  *
  * Files: SITE_LOG_DIR/access-YYYY-MM-DD.php (Budapest time). Each file starts
@@ -30,7 +31,7 @@ function access_log_start(): void
     $fatal = $error !== null && in_array($error['type'], [E_ERROR, E_PARSE, E_CORE_ERROR, E_COMPILE_ERROR, E_USER_ERROR], true);
     $status = $fatal ? 500 : (int) (http_response_code() ?: 200);
     $event = match (true) {
-      defined('SITE_REQUEST_BLOCKED') => 'blocked',
+      defined('SITE_REQUEST_BLOCKED'), defined('SITE_FOLDER_GUARD') => 'blocked',
       $fatal || $status >= 500 => 'error',
       $status === 404 => 'not_found',
       default => 'page',

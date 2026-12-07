@@ -52,6 +52,12 @@ foreach ($news as $index => $item) {
   if (!in_array($item['status'] ?? 'published', ['published', 'hidden', 'draft'], true)) $errors[] = "$where: \"status\" must be published, hidden, or draft";
   $checkText($where, $item, 'title');
   $checkText($where, $item, 'summary');
+  if (isset($item['body'])) {
+    $bodyEnglish = $item['body']['en'] ?? null;
+    $isParagraphList = static fn($list): bool => is_array($list) && $list !== [] && array_filter($list, static fn($paragraph): bool => !is_string($paragraph) || trim($paragraph) === '') === [];
+    if (!$isParagraphList($bodyEnglish)) $errors[] = "$where: \"body\" needs \"en\" as a list of non-empty paragraphs";
+    if (!$isParagraphList($item['body']['hu'] ?? null)) $warnings[] = "$where: \"body\" has no Hungarian paragraphs";
+  }
   if (!empty($item['image']['src']) && !is_file($root . '/assets/images/' . $item['image']['src'])) $errors[] = "$where: image file not found";
   if (!empty($item['related']['publication']) && publication_find((string) $item['related']['publication']) === null) $errors[] = "$where: related publication not found";
   if (!empty($item['related']['project']) && project_find((string) $item['related']['project']) === null) $errors[] = "$where: related project not found";
