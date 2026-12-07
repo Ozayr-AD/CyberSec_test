@@ -1,5 +1,14 @@
 [
   {
+    "id": "veripriv-cluster-computing-2026",
+    "year": 2026,
+    "type": "journal",
+    "venue": "Cluster Computing",
+    "title": "VeriPriv: a privacy preserving attribute verification protocol for decentralized authentication",
+    "authors": "Mohammed Alshawki, Yuping Yan, Fatemeh Stodt, Christoph Reich, Peter Ligeti",
+    "url": "https://doi.org/10.1007/s10586-026-06646-0"
+  },
+  {
     "id": "393a4c2f5162",
     "year": 2026,
     "type": "conference",

@@ -8,6 +8,7 @@ $pageIntro = site_text(
   'Laboratóriumunk azt kutatja, hogyan építhetők biztonságos, adatvédelmet biztosító és megbízható digitális rendszerek. Az elméleti alapokat gyakorlati kísérletezéssel ötvözzük, beleértve a támadáselemzést, a protokolltervezést, a megvalósítást és a biztonsági értékelést.'
 );
 $researchAreas = research_all();
+$projects = projects_all();
 include_once __DIR__ . '/../includes/header.php';
 include_once __DIR__ . '/../includes/page-intro.php';
 ?>
@@ -19,6 +20,16 @@ include_once __DIR__ . '/../includes/page-intro.php';
           <span class="card-label"><?= sprintf('%02d', $index + 1) ?> · <?= e(tr($area['label'])) ?></span>
           <h2><?= e(tr($area['title'])) ?></h2>
           <p><?= e(tr($area['description'])) ?></p>
+          <?php $direction = is_array($area['direction'] ?? null) ? $area['direction'] : null; ?>
+          <?php if ($direction !== null): ?>
+            <p><strong><?= e(tr($direction['title'])) ?></strong><br><?= e(tr($direction['summary'])) ?></p>
+          <?php endif; ?>
+          <?php foreach ($projects as $project): ?>
+            <?php if ((string) (($project['researchDirection']['id'] ?? '')) === (string) $area['id']): ?>
+              <p><a class="text-link" href="<?= e(page_url('projects.php#' . $project['id'])) ?>"><?= t('View related project', 'Kapcsolódó projekt') ?>: <?= e(tr($project['title'])) ?> <span aria-hidden="true">→</span></a></p>
+              <?php break; ?>
+            <?php endif; ?>
+          <?php endforeach; ?>
         </article>
       <?php endforeach; ?>
     </div>

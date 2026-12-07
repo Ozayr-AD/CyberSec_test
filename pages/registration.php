@@ -5,7 +5,7 @@ $activePage = 'registration';
 $pageHeading = site_text('Registration', 'Jelentkezés');
 $pageIntro = site_text(
   'Join a semester project at the lab. This is how a semester works, from your first message to the final presentation.',
-  'Csatlakozz a labor egy féléves projektjéhez! Így zajlik egy félév az első megkereséstől a záró prezentációig.'
+  'Csatlakozzon a labor egy féléves projektjéhez! Így zajlik a munka az első megkereséstől a záró előadásig.'
 );
 $labManagerEmail = SITE_LAB_MANAGER_EMAIL; // plain text with [at], never a mailto: link
 $semester = semester_info();
@@ -19,7 +19,7 @@ $phases = [
   [
     'when' => ['Before the semester', 'A félév előtt'],
     'title' => ['Apply', 'Jelentkezés'],
-    'text' => ['Write to the lab manager (' . $labManagerEmail . ') about your studies, your interests, and the kind of work you are looking for: a thesis, a project course, or research. You will get the open topics and the next steps for enrolment.', 'Írj a labor vezetőjének (' . $labManagerEmail . ') a tanulmányaidról, az érdeklődési körödről és arról, milyen munkát keresel: szakdolgozatot, projektkurzust vagy kutatást. Válaszként megkapod a nyitott témákat és a beiratkozás következő lépéseit.'],
+    'text' => ['Write to the lab manager (' . $labManagerEmail . ') about your studies, your interests, and the kind of work you are looking for: a thesis, a project course, or research. You will get the open topics and the next steps for enrolment.', 'Írjon a laborvezetőnek (' . $labManagerEmail . ') tanulmányairól, érdeklődési köréről és a vállalni kívánt munkáról: szakdolgozatról, projektkurzushoz kötődő munkáról vagy kutatásról. A válaszban megkapja a rendelkezésre álló témák és a beiratkozás következő lépéseinek ismertetését.'],
     'outcome' => null,
     'link' => null,
   ],

@@ -38,7 +38,12 @@ function site_base(): string
   if ($base !== null) return $base;
   $script = str_replace('\\', '/', (string) ($_SERVER['SCRIPT_NAME'] ?? '/'));
   $directory = rtrim(str_replace('\\', '/', dirname($script)), '/');
-  if (basename($directory) === 'hu') {
+  if (defined('SITE_URL_DEPTH')) {
+    // includes/folder-guard.php runs from a subfolder such as assets/css/.
+    for ($level = 0; $level < SITE_URL_DEPTH; $level++) {
+      $directory = rtrim(str_replace('\\', '/', dirname($directory)), '/');
+    }
+  } elseif (basename($directory) === 'hu') {
     $directory = rtrim(str_replace('\\', '/', dirname($directory)), '/');
   }
   $directory = trim($directory, '/.');
@@ -49,6 +54,15 @@ function site_base(): string
 function locale_url(string $locale, string $page = ''): string
 {
   return site_base() . ($locale === 'hu' ? 'hu/' : '') . ltrim($page, '/');
+}
+
+/**
+ * Public address of a page on SITE_ORIGIN, for canonical, hreflang and social links.
+ * Unlike locale_url() it never contains the folder a test copy runs in.
+ */
+function public_url(string $locale, string $page = ''): string
+{
+  return SITE_ORIGIN . '/' . ($locale === 'hu' ? 'hu/' : '') . ltrim($page, '/');
 }
 
 /** URL of a page in the current language. */

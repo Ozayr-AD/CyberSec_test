@@ -5,7 +5,7 @@ $activePage = 'team';
 $pageHeading = site_text('Our Team', 'Csapatunk');
 $pageIntro = site_text(
   'Meet the researchers, developers, and students behind the ELTE Cybersecurity Lab.',
-  'Ismerd meg az ELTE Kiberbiztonsági Laboratórium kutatóit, fejlesztőit és hallgatóit.'
+  'Ismerje meg az ELTE Kiberbiztonsági Laboratórium kutatóit, fejlesztőit és hallgatóit.'
 );
 // People are read from data/team.json and data/students.json through includes/content-data.php.
 $researchers = team_members('researchers');
@@ -48,7 +48,7 @@ include_once __DIR__ . '/../includes/page-intro.php';
         <div class="student-alumni-copy">
           <p class="student-alumni-eyebrow"><?= t('Our student community', 'Hallgatói közösségünk') ?></p>
           <h2 class="content-heading" id="student-alumni-title"><?= t('Student Alumni', 'Volt hallgatóink') ?></h2>
-          <p class="student-alumni-description"><?= t('Meet the student alumni who have been part of the lab.', 'Ismerd meg volt hallgatóinkat, akik a labor munkájában részt vettek.') ?></p>
+          <p class="student-alumni-description"><?= t('Meet the student alumni who have been part of the lab.', 'Ismerje meg a laborban korábban kutatást végzett volt hallgatóinkat.') ?></p>
         </div>
         <?php if (count($students) > 0): ?>
           <div class="student-slider-controls" data-slider-controls hidden>

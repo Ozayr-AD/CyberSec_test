@@ -17,7 +17,7 @@ include_once __DIR__ . '/../includes/page-intro.php';
         <div class="partner-copy-panel">
           <span class="partner-eyebrow"><?= t('Industry Collaborator', 'Ipari partner') ?></span>
           <h2>Nokia</h2>
-          <p class="partner-focus"><?= t('Communications security standardization', 'Kommunikációbiztonsági szabványosítás') ?></p>
+          <p class="partner-focus"><?= t('Communications security standardization', 'Kommunikációbiztonsági szabványok') ?></p>
           <p><?= t(
             'Nokia contributes to the standards that shape modern communications. This standards context is relevant to our research on authentication, network services, and security in beyond-5G systems.',
             'A Nokia részt vesz a modern kommunikációt meghatározó szabványok kidolgozásában. Ez a szabványosítási háttér kapcsolódik a hitelesítéssel, a hálózati szolgáltatásokkal és a B5G-rendszerek biztonságával foglalkozó kutatásainkhoz.'
@@ -27,7 +27,7 @@ include_once __DIR__ . '/../includes/page-intro.php';
           </a>
         </div>
         <div class="partner-visual partner-visual-nokia">
-          <span class="partner-visual-caption" aria-hidden="true"><?= t('Connecting the future', 'A jövő összekapcsolása') ?></span>
+          <span class="partner-visual-caption" aria-hidden="true"><?= t('Connecting the future', 'A jövő összekötése') ?></span>
           <img src="<?= e(versioned_asset_url('assets/images/logos/nokia.svg')) ?>" alt="<?= t('Nokia logo', 'Nokia logó') ?>" width="360" height="360" loading="lazy" decoding="async">
           <span class="partner-visual-orbit" aria-hidden="true"></span>
         </div>

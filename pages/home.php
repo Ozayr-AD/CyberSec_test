@@ -42,10 +42,10 @@ include_once __DIR__ . '/../includes/header.php';
       <div class="hero-copy">
       <span class="eyebrow"><?= t('Faculty of Informatics · Department of Computer Algebra', 'Informatikai Kar · Komputeralgebra Tanszék') ?></span>
       <h1><?= t('Cybersecurity Lab', 'Kiberbiztonsági Laboratórium') ?></h1>
-      <p class="tagline"><?= t('Where we study how complex digital systems fail under attack and how they can be made more secure in practice.', 'Azt kutatjuk, hogyan hibásodnak meg az összetett digitális rendszerek támadások hatására, és hogyan tehetők biztonságosabbá a gyakorlatban.') ?></p>
+      <p class="tagline"><?= t('Where we study how complex digital systems fail under attack and how they can be made more secure in practice.', 'Azt kutatjuk, hogyan sérülhetnek az összetett digitális rendszerek támadás következtében, és hogyan tehetők biztonságosabbá a gyakorlatban.') ?></p>
       <div class="actions">
-        <a class="btn btn-primary" href="<?= e(page_url('research.php')) ?>"><?= t('Explore our research', 'Kutatásaink') ?></a>
-        <a class="btn btn-outline" href="<?= e(page_url('registration.php')) ?>"><?= t('Join a semester project', 'Csatlakozz egy projekthez') ?></a>
+        <a class="btn btn-primary" href="<?= e(page_url('research.php')) ?>"><?= t('Explore our research', 'Ismerje meg kutatásainkat') ?></a>
+        <a class="btn btn-outline" href="<?= e(page_url('registration.php')) ?>"><?= t('Join a semester project', 'Csatlakozzon egy féléves projekthez') ?></a>
       </div>
       </div>
       <figure class="hero-diagram" aria-labelledby="hero-diagram-caption">
@@ -55,14 +55,14 @@ include_once __DIR__ . '/../includes/header.php';
         </div>
         <svg viewBox="0 0 640 360" role="img" aria-labelledby="system-diagram-title system-diagram-description">
           <title id="system-diagram-title"><?= t('Conceptual system attack and defense model', 'Egy rendszer támadási és védelmi modellje') ?></title>
-          <desc id="system-diagram-description"><?= t('A user request passes through a service API to protected data. An attacker probes the service while security controls are tested and strengthened.', 'A felhasználói kérés egy szolgáltatási API-n keresztül jut el a védett adatokig. Egy támadó a szolgáltatást próbálgatja, miközben a védelmi kontrollokat teszteljük és erősítjük.') ?></desc>
+          <desc id="system-diagram-description"><?= t('A user request passes through a service API to protected data. An attacker probes the service while security controls are tested and strengthened.', 'A felhasználói kérés egy szolgáltatási API-n keresztül jut el a védett adatokig. Egy támadó teszteli a szolgáltatást, miközben a védelmi mechanizmusokat vizsgáljuk és erősítjük.') ?></desc>
           <defs>
             <marker id="flow-arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 8 4 0 8Z" fill="#009FA3" /></marker>
             <marker id="attack-arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto"><path d="M0 0 8 4 0 8Z" fill="#b54b55" /></marker>
           </defs>
           <path class="diagram-flow" d="M174 151h63M403 151h63" marker-end="url(#flow-arrow)" />
           <rect class="diagram-defense" x="220" y="78" width="200" height="155" rx="18" />
-          <text class="diagram-defense-label" x="240" y="101"><?= t('DEFENSE CONTROLS', 'VÉDELMI KONTROLLOK') ?></text>
+          <text class="diagram-defense-label" x="240" y="101"><?= t('DEFENSE CONTROLS', 'VÉDELMI RENDSZEREK') ?></text>
           <rect class="diagram-node" x="28" y="120" width="146" height="64" rx="12" />
           <circle class="diagram-node-mark" cx="52" cy="152" r="8" />
           <text class="diagram-node-label" x="70" y="148"><?= t('User', 'Felhasználó') ?></text>
@@ -73,15 +73,15 @@ include_once __DIR__ . '/../includes/header.php';
           <rect class="diagram-node" x="466" y="120" width="146" height="64" rx="12" />
           <path class="diagram-data-mark" d="M490 143c0-5 28-5 28 0v19c0 5-28 5-28 0Zm0 0c0 5 28 5 28 0m-28 9c0 5 28 5 28 0" />
           <text class="diagram-node-label" x="530" y="148"><?= t('Data', 'Adatok') ?></text>
-          <text class="diagram-node-sub" x="530" y="166"><?= t('assets', 'adatvagyon') ?></text>
+          <text class="diagram-node-sub" x="530" y="166"><?= t('assets', 'védett adatok') ?></text>
           <rect class="diagram-attacker" x="28" y="270" width="146" height="54" rx="12" />
           <text class="diagram-attacker-label" x="50" y="292"><?= t('Attacker', 'Támadó') ?></text>
-          <text class="diagram-attacker-sub" x="50" y="309"><?= t('probe · exploit', 'próbál · kihasznál') ?></text>
+          <text class="diagram-attacker-sub" x="50" y="309"><?= t('probe · exploit', 'feltérképez · kihasznál') ?></text>
           <path class="diagram-attack" d="M174 296h37c22 0 23-36 38-76" marker-end="url(#attack-arrow)" />
           <text class="diagram-attack-label" x="207" y="281"><?= t('attack path', 'támadási út') ?></text>
-          <text class="diagram-caption" x="250" y="213"><?= t('Observe · test · harden', 'Figyel · tesztel · erősít') ?></text>
+          <text class="diagram-caption" x="250" y="213"><?= t('Observe · test · harden', 'Megfigyel · tesztel · megerősít') ?></text>
         </svg>
-        <figcaption id="hero-diagram-caption"><?= t('How an attacker probes a service and how defense controls protect its data.', 'Hogyan próbálgat egy támadó egy szolgáltatást, és hogyan védik a védelmi kontrollok az adatait.') ?></figcaption>
+        <figcaption id="hero-diagram-caption"><?= t('How an attacker probes a service and how defense controls protect its data.', 'Hogyan tesztelhet egy támadó egy szolgáltatást, és hogyan védik a védelmi mechanizmusok az adatait.') ?></figcaption>
       </figure>
     </div>
   </section>
@@ -142,12 +142,10 @@ include_once __DIR__ . '/../includes/header.php';
           <p class="research-directions-lede"><?= t('Specific questions connect these themes to protocols, systems, and people.', 'Konkrét kérdések kötik össze ezeket a témákat protokollokkal, rendszerekkel és emberekkel.') ?></p>
         </div>
         <div class="research-direction-list">
-          <article class="research-direction"><h4><?= t('Post-Quantum Cryptography', 'Posztkvantum-kriptográfia') ?></h4><p><?= t('Quantum-resistant schemes and their real-world implementation trade-offs.', 'Kvantumbiztos sémák és gyakorlati megvalósításuk kompromisszumai.') ?></p></article>
-          <article class="research-direction"><h4><?= t('Zero-Knowledge and Secret Sharing', 'Nulla ismeretű bizonyítások és titokmegosztás') ?></h4><p><?= t('Proving facts and distributing trust without exposing sensitive information.', 'Állítások bizonyítása és a bizalom elosztása érzékeny információk felfedése nélkül.') ?></p></article>
-          <article class="research-direction"><h4><?= t('AI-Supported Security', 'MI-támogatott biztonság') ?></h4><p><?= t('Robust machine learning for threat detection and security evaluation.', 'Robusztus gépi tanulás fenyegetésészleléshez és biztonsági értékeléshez.') ?></p></article>
-          <article class="research-direction"><h4><?= t('Federated Learning Privacy', 'Adatvédelem a föderált tanulásban') ?></h4><p><?= t('Collaborative model training that protects data and model updates.', 'Közös modelltanítás, amely védi az adatokat és a modellfrissítéseket.') ?></p></article>
-          <article class="research-direction"><h4><?= t('Cyber Intelligence and Resilience', 'Kiberfelderítés és ellenálló képesség') ?></h4><p><?= t('Infrastructure hardening and analysis of security threats.', 'Infrastruktúra-megerősítés és biztonsági fenyegetések elemzése.') ?></p></article>
-          <article class="research-direction"><h4><?= t('Fraud-Prevention Security', 'Csalásmegelőzés') ?></h4><p><?= t('Applied defenses for financial systems and end users.', 'Alkalmazott védelem pénzügyi rendszerek és végfelhasználók számára.') ?></p></article>
+          <?php foreach ($researchAreas as $area): ?>
+            <?php $direction = is_array($area['direction'] ?? null) ? $area['direction'] : []; ?>
+            <article class="research-direction"><h4><?= e(tr($direction['title'] ?? '')) ?></h4><p><?= e(tr($direction['summary'] ?? '')) ?></p></article>
+          <?php endforeach; ?>
         </div>
         <p class="research-more-link"><a class="text-link" href="<?= e(page_url('research.php')) ?>"><?= t('Explore all research areas', 'Összes kutatási terület') ?> <span aria-hidden="true">→</span></a></p>
       </section>
@@ -180,9 +178,9 @@ include_once __DIR__ . '/../includes/header.php';
     <div class="container">
       <span class="kicker"><?= t('Programs', 'Lehetőségek') ?></span>
       <h2><?= t('Study and research with us', 'Tanulj és kutass velünk') ?></h2>
-      <p class="lede"><?= t('From undergraduate projects to doctoral research, the lab welcomes curious students and industry collaborators.', 'Az alapszakos projektektől a doktori kutatásig a labor szívesen fogad érdeklődő hallgatókat és ipari partnereket.') ?></p>
+      <p class="lede"><?= t('From undergraduate projects to doctoral research, the lab welcomes curious students and industry collaborators.', 'Az alapképzési projektektől a doktori kutatásig várjuk a kíváncsi hallgatókat és az ipari partnereket.') ?></p>
       <div class="cards">
-        <article class="card"><small><?= t('Students', 'Hallgatók') ?></small><h3><?= t('BSc & MSc projects', 'BSc- és MSc-projektek') ?></h3><p><?= t('Thesis topics in cryptography, anomaly detection, and applied system security, supervised by lab researchers.', 'Szakdolgozati témák kriptográfia, anomáliadetektálás és alkalmazott rendszerbiztonság területén, a labor kutatóinak témavezetésével.') ?></p><a href="<?= e(page_url('registration.php')) ?>"><?= t('How to join', 'Így csatlakozhatsz') ?> <span aria-hidden="true">→</span></a></article>
+        <article class="card"><small><?= t('Students', 'Hallgatók') ?></small><h3><?= t('BSc & MSc projects', 'BSc- és MSc-projektek') ?></h3><p><?= t('Thesis topics in cryptography, anomaly detection, and applied system security, supervised by lab researchers.', 'Szakdolgozati témák kriptográfia, anomáliadetektálás és alkalmazott rendszerbiztonság területén, laborbeli kutatók témavezetésével.') ?></p><a href="<?= e(page_url('registration.php')) ?>"><?= t('How to join', 'Így csatlakozhatsz') ?> <span aria-hidden="true">→</span></a></article>
         <article class="card"><small><?= t('Research', 'Kutatás') ?></small><h3><?= t('PhD & research fellowships', 'PhD és kutatói ösztöndíjak') ?></h3><p><?= t('Research directions include post-quantum cryptography, zero-knowledge protocols, and federated-learning privacy.', 'Kutatási irányaink között szerepel a posztkvantum-kriptográfia, a nulla ismeretű protokollok és a föderált tanulás adatvédelme.') ?></p><a href="<?= e(page_url('contact.php')) ?>"><?= t('Ask about opportunities', 'Érdeklődj a lehetőségekről') ?> <span aria-hidden="true">→</span></a></article>
         <article class="card"><small><?= t('Industry', 'Ipar') ?></small><h3><?= t('Collaborations & training', 'Együttműködés és képzés') ?></h3><p><?= t('Joint research and security workshops for organizations.', 'Közös kutatás és biztonsági workshopok szervezetek számára.') ?></p><a href="<?= e(page_url('contact.php')) ?>"><?= t('Collaborate with us', 'Működj együtt velünk') ?> <span aria-hidden="true">→</span></a></article>
       </div>

@@ -18,7 +18,7 @@ $sections = [
     site_text('Controller', 'Adatkezelő'),
     site_text(
       'The controller is Eötvös Loránd University (ELTE), 1053 Budapest, Egyetem tér 1–3., Hungary. This website is maintained by the ELTE Cybersecurity Lab (Faculty of Informatics, Department of Computer Algebra, 1117 Budapest, Pázmány Péter sétány 1/C). ELTE’s Data Protection Officer can be reached at ' . $dpoMail . ' (<a href="https://adatvedelem.elte.hu/tisztviselo" target="_blank" rel="noopener noreferrer">ELTE DPO</a>).',
-      'Az adatkezelő az Eötvös Loránd Tudományegyetem (ELTE), 1053 Budapest, Egyetem tér 1–3. A weboldalt az ELTE Kiberbiztonsági Laboratóriuma üzemelteti (Informatikai Kar, Komputeralgebra Tanszék, 1117 Budapest, Pázmány Péter sétány 1/C). Az ELTE adatvédelmi tisztviselője a ' . $dpoMail . ' címen érhető el (<a href="https://adatvedelem.elte.hu/tisztviselo" target="_blank" rel="noopener noreferrer">ELTE adatvédelmi tisztviselő</a>).'
+      'Az adatkezelő az Eötvös Loránd Tudományegyetem (ELTE), 1053 Budapest, Egyetem tér 1–3. A weboldalt az ELTE Kiberbiztonsági Laboratóriuma üzemelteti (Informatikai Kar, Komputeralgebra Tanszék, 1117 Budapest, Pázmány Péter sétány 1/C). Az ELTE adatvédelmi tisztviselője e-mailben érhető el a ' . $dpoMail . ' címen (<a href="https://adatvedelem.elte.hu/tisztviselo" target="_blank" rel="noopener noreferrer">ELTE adatvédelmi tisztviselő</a>).'
     ),
   ],
   [

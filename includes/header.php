@@ -31,7 +31,7 @@ $pageDescriptions = [
   'research' => ['Explore cybersecurity research at ELTE, including cryptography, network security, privacy, and trustworthy systems.', 'Kiberbiztonsági kutatás az ELTE-n: kriptográfia, hálózatbiztonság, adatvédelem és megbízható rendszerek.'],
   'projects' => ['Projects from the ELTE Cybersecurity Lab in network security, privacy, distributed systems, and applied cryptography.', 'Az ELTE Kiberbiztonsági Laboratórium projektjei a hálózatbiztonság, az adatvédelem, az elosztott rendszerek és az alkalmazott kriptográfia területén.'],
   'publications' => ['Selected scientific publications from the ELTE Cybersecurity Lab and its research collaborators.', 'Válogatott tudományos publikációk az ELTE Kiberbiztonsági Laboratóriumától és kutatási partnereitől.'],
-  'team' => ['Meet the researchers, developers, and students of the ELTE Cybersecurity Lab.', 'Ismerd meg az ELTE Kiberbiztonsági Laboratórium kutatóit, fejlesztőit és hallgatóit.'],
+  'team' => ['Meet the researchers, developers, and students of the ELTE Cybersecurity Lab.', 'Ismerje meg az ELTE Kiberbiztonsági Laboratórium kutatóit, fejlesztőit és hallgatóit.'],
   'partners' => ['Research and industry collaborations of the ELTE Cybersecurity Lab.', 'Az ELTE Kiberbiztonsági Laboratórium kutatási és ipari együttműködései.'],
   'contact' => ['Contact the ELTE Cybersecurity Lab about research, student projects, and collaboration.', 'Vedd fel a kapcsolatot az ELTE Kiberbiztonsági Laboratóriummal kutatással, hallgatói projektekkel vagy együttműködéssel kapcsolatban.'],
   'gallery' => ['Photos of the ELTE Cybersecurity Lab, research spaces, and university community.', 'Fotók az ELTE Kiberbiztonsági Laboratóriumról, a kutatási terekről és az egyetemi közösségről.'],
@@ -54,12 +54,12 @@ $pageRoutes = [
 ];
 $canonicalPath = $canonicalPath ?? ($pageRoutes[$activePage] ?? '');
 $alternateUrls = [
-  'en' => SITE_ORIGIN . locale_url('en', $canonicalPath),
-  'hu' => SITE_ORIGIN . locale_url('hu', $canonicalPath),
+  'en' => public_url('en', $canonicalPath),
+  'hu' => public_url('hu', $canonicalPath),
 ];
 $canonicalUrl = $alternateUrls[site_locale()];
 $hasHungarianPage = is_file($siteRoot . '/hu/' . (strtok($canonicalPath, '?') ?: 'index.php'));
-$socialImage = SITE_ORIGIN . asset_url('assets/icon-favicons/android-chrome-512x512.png');
+$socialImage = SITE_ORIGIN . '/assets/icon-favicons/android-chrome-512x512.png';
 
 // Language switch: the same page in the other language, keeping the query (e.g. ?id= on news items).
 $switchLocale = $isHungarian ? 'en' : 'hu';
