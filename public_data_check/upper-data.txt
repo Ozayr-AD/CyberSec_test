@@ -1,0 +1,7 @@
+UPPER-DATA-CHECK-3f9c2a71
+
+This file sits one folder ABOVE public/. It stands in for data/, includes/,
+config/ and the other files that visitors must not be able to open.
+
+If you can read this text in a browser, the folder above public/ is
+reachable from the web.
