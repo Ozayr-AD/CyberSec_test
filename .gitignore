@@ -1,6 +1,4 @@
-# /data/admin-users.json
 /includes/news-data.json.lock
-/README.md
 
 # Access log files contain visitors' IP addresses (personal data): never commit them.
 /logs/access-*.php
