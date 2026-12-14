@@ -728,6 +728,10 @@ On a host without command-line access, download `logs/access-*.php` and run the 
 
 - **Output.** Never print a value without escaping it: use `t()`, `e()`, or `e(tr(...))`. The only exception is HTML you wrote yourself in `site_text()`.
 - **Email addresses.** Show them as text with `[at]` (see `SITE_LAB_MANAGER_EMAIL`), never as `mailto:` links.
+- **Is the folder above the site private?** `bin/public_check.php` tests whether visitors can open files one folder above the main folder. It is blocked while it sits in `bin/`. To use it:
+  1. Create `check_private_data.txt` one folder above the main folder on the server. Its first line must be the `MARKER` value from the top of `bin/public_check.php`.
+  2. Upload a copy of `bin/public_check.php` into the main folder, then open `/public_check.php`.
+  3. Delete both files from the server afterwards. Don't commit the copy in the main folder, because `bin/test-site.php` fails on it.
 
 ---
 

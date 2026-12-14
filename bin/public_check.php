@@ -2,15 +2,20 @@
 declare(strict_types=1);
 
 /*
- * Temporary check: can visitors open files in the folder ABOVE the site's main folder?
+ * Developer check: can visitors open files in the folder ABOVE the site's main folder?
+ * Kept in bin/, where it is blocked. To use it on a server:
  *
- *   ../check_private_data.txt   <- one folder above the main folder. Stands in for
+ *   ../check_private_data.txt   <- create it one folder above the main folder, with the
+ *                                  MARKER below as its first line. Stands in for
  *                                  data/, includes/, config/ ... in a public/ layout.
- *   public_check.php            <- this page, in the main folder
+ *   public_check.php            <- copy this file into the main folder
  *
- * On cyberseclab.elte.hu it opens at /public_check.php. Read the result, then
- * delete both files from the server.
+ * On cyberseclab.elte.hu it then opens at /public_check.php. Read the result, then
+ * delete both files from the server again. Never commit a copy in the main folder:
+ * bin/test-site.php fails on it.
  */
+
+if (basename(__DIR__) === 'bin') { require __DIR__ . '/../includes/deny.php'; }
 
 const DATA_FILE = 'check_private_data.txt';
 const MARKER = 'PRIVATE-DATA-CHECK-3f9c2a71'; // first line of ../check_private_data.txt
