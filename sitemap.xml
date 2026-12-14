@@ -197,6 +197,48 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://cyberseclab.elte.hu/tools.php</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/tools.php"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/tools.php"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/tools.php</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/tools.php"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/tools.php"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/security-gauntlet.php</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/security-gauntlet.php"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/security-gauntlet.php"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/security-gauntlet.php</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/security-gauntlet.php"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/security-gauntlet.php"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/cipher.php</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/cipher.php"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/cipher.php"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/cipher.php</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/cipher.php"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/cipher.php"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
     <loc>https://cyberseclab.elte.hu/news-item.php?id=new-lab-cohort</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/news-item.php?id=new-lab-cohort"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/news-item.php?id=new-lab-cohort"/>

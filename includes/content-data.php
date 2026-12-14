@@ -6,7 +6,7 @@ require_once __DIR__ . '/i18n.php';
  *
  * Pages never read data files directly; they call the functions below.
  * Files in data/: news, publications, projects, research, team, students,
- * codebases, gallery, semester (all JSON).
+ * codebases, gallery, semester, gauntlet (all JSON).
  * Every record has a stable "id" (the future primary key), ISO dates, and
  * translatable fields shaped as {"en": "...", "hu": "..."}.
  * To move to a database, replace the body of content_load() (or the
@@ -18,7 +18,7 @@ function content_load(string $name): array
 {
   static $cache = [];
   if (isset($cache[$name])) return $cache[$name];
-  if (!in_array($name, ['news', 'publications', 'projects', 'research', 'semester', 'team', 'students', 'codebases', 'gallery'], true)) return [];
+  if (!in_array($name, ['news', 'publications', 'projects', 'research', 'semester', 'team', 'students', 'codebases', 'gallery', 'gauntlet'], true)) return [];
   $json = @file_get_contents(dirname(__DIR__) . '/data/' . $name . '.json');
   $rows = is_string($json) ? json_decode($json, true) : null;
   return $cache[$name] = is_array($rows) ? $rows : [];
@@ -151,6 +151,12 @@ function codebases_all(): array
 function gallery_all(): array
 {
   return array_values(array_filter(content_load('gallery'), 'is_array'));
+}
+
+/** Security Gauntlet rounds in the order written in data/gauntlet.json. */
+function gauntlet_all(): array
+{
+  return array_values(array_filter(content_load('gauntlet'), 'is_array'));
 }
 
 /** [width, height] of an image under assets/images/, or the fallback when it cannot be read. */

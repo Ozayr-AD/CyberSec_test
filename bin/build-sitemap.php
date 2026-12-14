@@ -17,7 +17,7 @@ $pages = [
   ['operations.php', 'monthly', '0.6'], ['codebases.php', 'monthly', '0.6'], ['contact.php', 'yearly', '0.5'],
   ['privacy.php', 'yearly', '0.3'], ['cookies.php', 'yearly', '0.3'],
 ];
-if (SITE_MINI_APPS_ENABLED) $pages[] = ['tools.php', 'monthly', '0.5'];
+if (SITE_MINI_APPS_ENABLED) array_push($pages, ['tools.php', 'monthly', '0.5'], ['security-gauntlet.php', 'yearly', '0.4'], ['cipher.php', 'yearly', '0.4']);
 foreach (news_all() as $item) {
   $pages[] = ['news-item.php?id=' . rawurlencode((string) $item['id']), 'yearly', '0.5'];
 }

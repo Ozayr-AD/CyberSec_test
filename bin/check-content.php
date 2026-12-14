@@ -124,6 +124,21 @@ foreach ($gallery as $index => $photo) {
   foreach (['gallery/', 'gallery/thumbs/'] as $folder) {
     if (!is_file($root . '/assets/images/' . $folder . ($photo['file'] ?? ''))) $errors[] = "$where: missing assets/images/$folder" . ($photo['file'] ?? '');
   }
+  $avif = 'gallery/thumbs/' . preg_replace('/\.[^.]+$/', '.avif', (string) ($photo['file'] ?? ''));
+  if (!is_file($root . '/assets/images/' . $avif)) $warnings[] = "$where: no assets/images/$avif, so the gallery loads the larger JPG";
+}
+
+/* gauntlet.json */
+$gauntlet = $load('gauntlet');
+$checkIds('gauntlet.json', $gauntlet);
+foreach ($gauntlet as $index => $round) {
+  $where = 'gauntlet.json "' . ($round['id'] ?? "#$index") . '"';
+  foreach (['topic', 'scenario', 'question', 'explanation'] as $field) $checkText($where, $round, $field);
+  $options = is_array($round['options'] ?? null) ? $round['options'] : [];
+  if (count($options) < 2) $errors[] = "$where: \"options\" needs at least two answers";
+  foreach ($options as $number => $option) $checkText("$where option " . ($number + 1), ['text' => $option], 'text');
+  $correct = count(array_filter($options, static fn($option): bool => ($option['correct'] ?? false) === true));
+  if ($correct !== 1) $errors[] = "$where: exactly one option needs \"correct\": true (found $correct)";
 }
 
 /* semester.json */

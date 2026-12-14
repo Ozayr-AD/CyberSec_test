@@ -131,7 +131,7 @@ All settings are constants at the top of `includes/bootstrap.php`:
 | Setting                   | Meaning                                                                                                                                                |
 | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | `SITE_ORIGIN`             | Public address (`https://cyberseclab.elte.hu`). Used for canonical and hreflang links, social previews and the sitemap.                                |
-| `SITE_MINI_APPS_ENABLED`  | `false` hides the Mini Apps page (`tools.php` answers "Page not found" and leaves the menu).                                                           |
+| `SITE_MINI_APPS_ENABLED`  | `false` hides the Mini Apps (`tools.php`, `security-gauntlet.php` and `cipher.php` answer "Page not found", and the menu link and sitemap entries go). |
 | `SITE_HUNGARIAN_ENABLED`  | Shows the English/Magyar switch and the hreflang links.                                                                                                |
 | `SITE_LAB_MANAGER_EMAIL`  | The lab manager's address as shown on the site, written with `[at]`. Never turn it into a `mailto:` link, so address-harvesting bots can't collect it. |
 | `SITE_ACCESS_LOG_ENABLED` | Switches the access log on or off.                                                                                                                     |
@@ -143,7 +143,7 @@ All settings are constants at the top of `includes/bootstrap.php`:
 
 ## 5. Changing content (JSON files)
 
-Most changes need no PHP at all. News, publications, projects, research areas, the team, codebases, gallery photos and semester dates are all in `data/`.
+Most changes need no PHP at all. News, publications, projects, research areas, the team, codebases, gallery photos, the Security Gauntlet questions and semester dates are all in `data/`.
 
 **Rules for every data file:**
 
@@ -280,8 +280,31 @@ Fields: `id`, `repository` (GitHub address), `label`, `title` and `description`.
   - `assets/images/gallery/` holds the full size, at most 1600 px on the long side.
   - `assets/images/gallery/thumbs/` holds the grid version, at most 800 px.
 - Save both as JPG at about 75–80 % quality.
+- Also save the thumbnail as AVIF with the same name (`team.jpg` → `thumbs/team.avif`), for example in [Squoosh](https://squoosh.app): same size, AVIF, quality about 55. It is about half the size of the JPG, and browsers that support AVIF load it instead. Without it the page still works, but `bin/check-content.php` warns.
 - `layout` is `standard`, `wide` or `tall` and sets how many grid cells the photo takes.
 - Width and height are read from the file automatically.
+
+### Security Gauntlet: `data/gauntlet.json`
+
+Each record is one round of the quiz, shown in file order.
+
+```json
+{
+  "id": "phishing-link",
+  "topic": { "en": "Phishing", "hu": "Adathalászat" },
+  "scenario": { "en": "An email from ...", "hu": "..." },
+  "question": { "en": "What do you do?", "hu": "Mit teszel?" },
+  "options": [
+    { "en": "Sign in quickly ...", "hu": "..." },
+    { "en": "Ignore the link ...", "hu": "...", "correct": true }
+  ],
+  "explanation": { "en": "Report it and ...", "hu": "..." }
+}
+```
+
+- Give each round at least two options. Mark exactly one of them with `"correct": true`.
+- The explanation is shown after any answer, so it should say why the right answer is right and why the tempting wrong ones are wrong.
+- The page counts the rounds by itself. Adding or removing a round needs no code change.
 
 ### Semester dates: `data/semester.json`
 
@@ -457,6 +480,10 @@ $navSecondary = ['team' => ['Our Team', 'Csapatunk', 'team.php']];              
 
 The footer columns and links are in `includes/footer.php`. The floating "Latest news" button at the bottom right shows the 4 newest news items automatically.
 
+### "Under development" line
+
+`includes/header.php` contains an "under development" line for the top of every page. It is commented out in two places: lines 138–141 and lines 184–187. To show the line on the site, uncomment both places. To hide it again, comment them out again.
+
 ---
 
 ## 9. Changing the layout and styling
@@ -587,6 +614,8 @@ All scripts are plain JavaScript in `assets/js/`, loaded with `defer`. Each one 
 | `news-page.js`      | News       | Category filters, opens older years when filtering              |
 | `gallery.js`        | Gallery    | Image viewer (arrow keys, Esc)                                  |
 | `student-slider.js` | Team       | Student alumni carousel                                         |
+| `security-gauntlet.js` | Security Gauntlet | Checks answers, shows the explanation, keeps the score |
+| `cipher.js`         | Cipher     | Caesar, Vigenère and Atbash, worked out as you type             |
 
 - A site-wide script goes in the list at the bottom of `includes/footer.php`.
 - A page script goes at the end of its page, the way `pages/gallery.php` does it:
@@ -727,7 +756,7 @@ php bin/check-content.php             # only the data files
 | PHP warnings   | No warning, notice or error while serving the pages                                                                         |
 | Access log     | Requests are logged; the test removes its own log lines afterwards                                                          |
 
-It exits with code 1 when something fails, so it can also run automatically, for example in a GitHub Action.
+It exits with code 1 when something fails. GitHub runs it automatically on every push and pull request, on PHP 8.0 and the latest PHP (`.github/workflows/test.yml`). A red ✗ next to a commit means the test failed: open the **Actions** tab to see which check. Don't upload a commit with a red ✗ to the server.
 
 What it does not do:
 

@@ -1,0 +1,147 @@
+[
+  {
+    "id": "phishing-link",
+    "topic": { "en": "Phishing", "hu": "Adathalászat" },
+    "scenario": {
+      "en": "An email from “ELTE IT Support” says your mailbox is almost full. The button leads to elte-support-login.com, and the message asks you to sign in within 24 hours.",
+      "hu": "Az „ELTE IT Support” nevében érkezett e-mail szerint majdnem megtelt a postafiókod. A gomb az elte-support-login.com oldalra visz, és az üzenet azt kéri, hogy 24 órán belül jelentkezz be."
+    },
+    "question": { "en": "What do you do?", "hu": "Mit teszel?" },
+    "options": [
+      { "en": "Sign in quickly, before the 24 hours run out.", "hu": "Gyorsan bejelentkezel, mielőtt letelik a 24 óra." },
+      { "en": "Ignore the link, open the university's IT portal by typing its address yourself, and report the email.", "hu": "Nem kattintasz a linkre: az egyetem informatikai portálját a címét begépelve nyitod meg, és jelented az e-mailt.", "correct": true },
+      { "en": "Reply to the email and ask whether it is genuine.", "hu": "Válaszolsz az e-mailre, és megkérdezed, valódi-e." }
+    ],
+    "explanation": {
+      "en": "Report it and go to the real portal yourself. The domain elte-support-login.com is not elte.hu, and urgency is a classic phishing trick. A reply only reaches the attacker, who will of course say the email is genuine.",
+      "hu": "Jelentsd, és magad nyisd meg a valódi portált. Az elte-support-login.com nem az elte.hu, a sürgetés pedig az adathalászat klasszikus trükkje. A válaszod a támadóhoz jut, aki persze azt írja majd, hogy az üzenet valódi."
+    }
+  },
+  {
+    "id": "password-storage",
+    "topic": { "en": "Password storage", "hu": "Jelszótárolás" },
+    "scenario": {
+      "en": "You are building the login for a student project and need to store the users' passwords in the database.",
+      "hu": "Egy hallgatói projekt bejelentkezését készíted, és a felhasználók jelszavait az adatbázisban kell tárolnod."
+    },
+    "question": { "en": "How should you store them?", "hu": "Hogyan tárold őket?" },
+    "options": [
+      { "en": "Encrypted with AES, with the key in the application's configuration file.", "hu": "AES-sel titkosítva, a kulcsot az alkalmazás konfigurációs fájljában tartva." },
+      { "en": "As a SHA-256 hash, so that nobody can read them.", "hu": "SHA-256 hashként, hogy senki ne tudja elolvasni őket." },
+      { "en": "With a slow, salted password hash such as Argon2id or bcrypt.", "hu": "Lassú, sózott jelszóhash-sel, például Argon2id-vel vagy bcrypttel.", "correct": true },
+      { "en": "As plain text, in a database that only administrators can access.", "hu": "Egyszerű szövegként, olyan adatbázisban, amelyhez csak a rendszergazdák férnek hozzá." }
+    ],
+    "explanation": {
+      "en": "Use a slow, salted password hash such as Argon2id or bcrypt. Whoever steals the database together with the configuration file can decrypt AES-encrypted passwords. A single fast hash like SHA-256 can be guessed billions of times per second, and plain text needs no attack at all.",
+      "hu": "Lassú, sózott jelszóhash-t használj, például Argon2id-t vagy bcryptet. Aki az adatbázissal együtt a konfigurációs fájlt is megszerzi, az AES-sel titkosított jelszavakat visszafejti. Egy gyors hash, mint a SHA-256, másodpercenként milliárdszor próbálgatható, az egyszerű szöveghez pedig semmilyen támadás nem kell."
+    }
+  },
+  {
+    "id": "mfa-fatigue",
+    "topic": { "en": "Multi-factor authentication", "hu": "Többfaktoros hitelesítés" },
+    "scenario": {
+      "en": "It is 2 a.m. and your phone keeps asking you to approve sign-ins to your university account. You are not trying to sign in.",
+      "hu": "Hajnali kettő van, és a telefonod egymás után kéri, hogy hagyd jóvá a bejelentkezést az egyetemi fiókodba. Te nem próbálsz bejelentkezni."
+    },
+    "question": { "en": "What is the right response?", "hu": "Mi a helyes válasz?" },
+    "options": [
+      { "en": "Deny the requests, change your password and report it to IT support.", "hu": "Elutasítod a kéréseket, megváltoztatod a jelszavad, és jelzed az informatikai ügyfélszolgálatnak.", "correct": true },
+      { "en": "Approve one so that the requests stop.", "hu": "Jóváhagysz egyet, hogy abbamaradjanak a kérések." },
+      { "en": "Turn off notifications and deal with it in the morning.", "hu": "Kikapcsolod az értesítéseket, és reggel foglalkozol vele." }
+    ],
+    "explanation": {
+      "en": "Deny, change your password and report it. The requests mean someone already knows your password and hopes you will approve out of tiredness: an “MFA fatigue” attack. Approving lets them in; ignoring it leaves your password in their hands.",
+      "hu": "Utasítsd el, változtass jelszót, és jelezd. A kérések azt jelentik, hogy valaki már ismeri a jelszavadat, és arra vár, hogy fáradtságból jóváhagyd: ez az „MFA-fárasztásos” támadás. Ha jóváhagyod, bejut; ha nem teszel semmit, a jelszavad nála marad."
+    }
+  },
+  {
+    "id": "sql-injection",
+    "topic": { "en": "Web security", "hu": "Webbiztonság" },
+    "scenario": {
+      "en": "A search page builds its database query by pasting the user's input into the SQL text: SELECT * FROM courses WHERE name = '<input>'. Someone searches for: ' OR '1'='1",
+      "hu": "Egy keresőoldal úgy állítja össze az adatbázis-lekérdezést, hogy a felhasználó bemenetét beilleszti az SQL-szövegbe: SELECT * FROM courses WHERE name = '<bemenet>'. Valaki erre keres rá: ' OR '1'='1"
+    },
+    "question": { "en": "What is the best fix?", "hu": "Mi a legjobb javítás?" },
+    "options": [
+      { "en": "Remove apostrophes from the input.", "hu": "Eltávolítod az aposztrófokat a bemenetből." },
+      { "en": "Hide database error messages from the user.", "hu": "Elrejted az adatbázis hibaüzeneteit a felhasználó elől." },
+      { "en": "Use a parameterised query (a prepared statement).", "hu": "Paraméterezett lekérdezést (prepared statementet) használsz.", "correct": true }
+    ],
+    "explanation": {
+      "en": "Use a parameterised query. The database then always treats the input as data, never as part of the SQL command. Removing characters misses other tricks and breaks names like O'Brien; hiding errors only makes the attack harder to notice.",
+      "hu": "Használj paraméterezett lekérdezést. Így az adatbázis a bemenetet mindig adatként kezeli, soha nem az SQL-parancs részeként. A karakterek eltávolítása más trükköket nem fog meg, és elrontja az olyan neveket, mint az O'Brien; a hibák elrejtése csak nehezebben észrevehetővé teszi a támadást."
+    }
+  },
+  {
+    "id": "certificate-warning",
+    "topic": { "en": "Network security", "hu": "Hálózatbiztonság" },
+    "scenario": {
+      "en": "On café Wi-Fi, your browser warns “Your connection is not private” when you open your bank's website. The certificate was issued for a different name.",
+      "hu": "Egy kávézó wifijén a böngésző azt írja ki, hogy „A kapcsolat nem privát”, amikor megnyitod a bankod weboldalát. A tanúsítványt más névre állították ki."
+    },
+    "question": { "en": "What do you do?", "hu": "Mit teszel?" },
+    "options": [
+      { "en": "Stop, leave the site and try again later from a trusted network, for example mobile data.", "hu": "Megállsz, elhagyod az oldalt, és később megbízható hálózatról, például mobilnetről próbálod újra.", "correct": true },
+      { "en": "Click “Proceed anyway”, because it is the usual address.", "hu": "A „Továbblépés” gombra kattintasz, hiszen ez a megszokott cím." },
+      { "en": "Open the site in a private window instead.", "hu": "Inkább privát ablakban nyitod meg az oldalt." }
+    ],
+    "explanation": {
+      "en": "Stop and use a trusted network. A certificate for the wrong name is exactly what a man-in-the-middle on the network looks like: someone could be reading and changing your traffic. A private window does not change who is in the middle.",
+      "hu": "Állj meg, és használj megbízható hálózatot. A rossz névre szóló tanúsítvány pontosan így néz ki, ha valaki közbeékelődik a hálózaton (man-in-the-middle): olvashatja és módosíthatja a forgalmadat. A privát ablak ezen nem változtat."
+    }
+  },
+  {
+    "id": "ransomware-backup",
+    "topic": { "en": "Resilience", "hu": "Ellenálló képesség" },
+    "scenario": {
+      "en": "Ransomware has encrypted the lab's file server. The backups are on a network drive that the server writes to every night.",
+      "hu": "Egy zsarolóvírus titkosította a labor fájlszerverét. A mentések egy hálózati meghajtón vannak, amelyre a szerver minden éjjel ír."
+    },
+    "question": { "en": "What would have protected the data best?", "hu": "Mi védte volna meg legjobban az adatokat?" },
+    "options": [
+      { "en": "A stronger password on the file server.", "hu": "Erősebb jelszó a fájlszerveren." },
+      { "en": "Antivirus software on the file server.", "hu": "Vírusirtó a fájlszerveren." },
+      { "en": "Backups kept offline or unchangeable, with restores tested regularly.", "hu": "Offline vagy módosíthatatlan mentések, rendszeresen kipróbált visszaállítással.", "correct": true }
+    ],
+    "explanation": {
+      "en": "Offline or unchangeable backups whose restore has actually been tested. Ransomware encrypts every drive it can reach, so a backup the server can write to is usually lost as well. A password and antivirus help, but neither guarantees you get the data back.",
+      "hu": "Az offline vagy módosíthatatlan mentés, amelynek a visszaállítását ténylegesen kipróbálták. A zsarolóvírus minden elérhető meghajtót titkosít, így az a mentés, amelyre a szerver írhat, általában szintén elvész. A jelszó és a vírusirtó segít, de egyik sem garantálja, hogy visszakapod az adatokat."
+    }
+  },
+  {
+    "id": "replay-attack",
+    "topic": { "en": "Protocol design", "hu": "Protokolltervezés" },
+    "scenario": {
+      "en": "A smart door lock opens when it receives an encrypted “open” message from the owner's phone. An attacker records that message over the air.",
+      "hu": "Egy okos ajtózár akkor nyit, ha a tulajdonos telefonjától titkosított „nyitás” üzenetet kap. Egy támadó rádión rögzíti ezt az üzenetet."
+    },
+    "question": { "en": "What stops the attacker from simply sending the recording again later?", "hu": "Mi akadályozza meg, hogy a támadó később egyszerűen újra elküldje a felvételt?" },
+    "options": [
+      { "en": "Stronger encryption of the “open” message.", "hu": "A „nyitás” üzenet erősebb titkosítása." },
+      { "en": "A fresh challenge (a nonce) from the lock that the phone must answer every time.", "hu": "Egy friss kihívás (nonce) a zártól, amelyre a telefonnak minden alkalommal válaszolnia kell.", "correct": true },
+      { "en": "Keeping the lock's protocol secret.", "hu": "A zár protokolljának titokban tartása." }
+    ],
+    "explanation": {
+      "en": "A fresh challenge, or nonce, that the phone must answer every time, so an old answer is worthless. Stronger encryption does not help: the attacker never decrypts the message, only sends it again. A secret protocol is “security through obscurity” and is soon reverse-engineered.",
+      "hu": "Egy friss kihívás (nonce), amelyre a telefonnak minden alkalommal válaszolnia kell, így egy régi válasz semmit sem ér. Az erősebb titkosítás nem segít: a támadó nem fejti vissza az üzenetet, csak újra elküldi. A titkos protokoll a „biztonság a homály révén” elvére épít, és hamar visszafejtik."
+    }
+  },
+  {
+    "id": "harvest-now-decrypt-later",
+    "topic": { "en": "Post-quantum cryptography", "hu": "Posztkvantum-kriptográfia" },
+    "scenario": {
+      "en": "A hospital stores patient records that must stay confidential for 30 years. Today they are protected by RSA and elliptic-curve key exchange.",
+      "hu": "Egy kórház olyan betegadatokat tárol, amelyeknek 30 évig bizalmasnak kell maradniuk. Ma RSA és elliptikus görbés kulcscsere védi őket."
+    },
+    "question": { "en": "Why should the hospital plan for post-quantum cryptography now?", "hu": "Miért kell a kórháznak már most a posztkvantum-kriptográfiára készülnie?" },
+    "options": [
+      { "en": "Attackers can record encrypted data today and decrypt it later, once a large quantum computer exists.", "hu": "A támadók már ma rögzíthetik a titkosított adatokat, és később visszafejthetik őket, amikor lesz elég nagy kvantumszámítógép.", "correct": true },
+      { "en": "Quantum computers can already break RSA today.", "hu": "A kvantumszámítógépek már ma feltörik az RSA-t." },
+      { "en": "Post-quantum algorithms are faster than RSA.", "hu": "A posztkvantum algoritmusok gyorsabbak az RSA-nál." }
+    ],
+    "explanation": {
+      "en": "Because of “harvest now, decrypt later”: data recorded today can be decrypted once a large quantum computer exists, which may well happen within the 30 years these records must stay secret. No publicly known quantum computer can break RSA yet, and speed is not the reason to switch.",
+      "hu": "A „gyűjtsd most, fejtsd vissza később” támadás miatt: a ma rögzített adatok visszafejthetők lesznek, ha megjelenik egy elég nagy kvantumszámítógép, és ez könnyen belefér abba a 30 évbe, ameddig az adatoknak titokban kell maradniuk. Nyilvánosan ismert kvantumszámítógép ma még nem töri fel az RSA-t, és nem a sebesség miatt kell váltani."
+    }
+  }
+]

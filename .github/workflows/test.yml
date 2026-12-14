@@ -1,0 +1,26 @@
+# Runs bin/test-site.php on every push and pull request, so a broken change
+# is flagged on GitHub before anyone uploads it to the server.
+name: Site test
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        # 8.0: the oldest version the README promises. latest: catches deprecations early.
+        php: ['8.0', 'latest']
+    name: PHP ${{ matrix.php }}
+    steps:
+      # Actions are pinned to exact commits so a changed release cannot alter what runs here.
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: shivammathur/setup-php@eb7c497e18156a6bbabfef1d3a82760b9eda3962 # v2
+        with:
+          php-version: ${{ matrix.php }}
+          coverage: none
+      - run: php bin/test-site.php

@@ -18,8 +18,8 @@ ini_set('display_errors', '0');
 /** Public address used for canonical URLs, hreflang links, and the sitemap. */
 const SITE_ORIGIN = 'https://cyberseclab.elte.hu';
 
-/** Mini apps are hidden until they are redesigned. Set to true to publish tools.php again. */
-const SITE_MINI_APPS_ENABLED = false;
+/** false hides the Mini Apps (tools.php, cipher.php, security-gauntlet.php) and their menu link. */
+const SITE_MINI_APPS_ENABLED = true;
 
 /** Shows the English/Magyar switch in the navigation. */
 const SITE_HUNGARIAN_ENABLED = true;

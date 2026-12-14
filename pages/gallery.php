@@ -9,6 +9,7 @@ $pageIntro = site_text(
 );
 // Photos are read from data/gallery.json. Each file exists twice:
 // assets/images/gallery/thumbs/ (grid, max 800 px) and assets/images/gallery/ (viewer, max 1600 px).
+// The grid also uses an .avif copy of the thumbnail when there is one (about half the size).
 $photos = gallery_all();
 include_once __DIR__ . '/../includes/header.php';
 include_once __DIR__ . '/../includes/page-intro.php';
@@ -29,6 +30,7 @@ include_once __DIR__ . '/../includes/page-intro.php';
           $caption = tr($photo['caption']);
           $category = tr($photo['category']);
           $thumbPath = 'gallery/thumbs/' . $photo['file'];
+          $avifPath = preg_replace('/\.[^.]+$/', '.avif', $thumbPath);
           [$thumbWidth, $thumbHeight] = image_size($thumbPath, [800, 600]);
           ?>
           <figure class="gallery-photo gallery-photo--<?= e((string) $photo['layout']) ?>">
@@ -40,14 +42,19 @@ include_once __DIR__ . '/../includes/page-intro.php';
               aria-label="<?= t('Open full-size image:', 'Teljes méretű kép megnyitása:') ?> <?= e($caption) ?>"
             >
               <span class="gallery-image-wrap">
-                <img
-                  src="<?= e(asset_url('assets/images/' . $thumbPath)) ?>"
-                  alt="<?= e($caption) ?>"
-                  width="<?= $thumbWidth ?>"
-                  height="<?= $thumbHeight ?>"
-                  loading="lazy"
-                  decoding="async"
-                >
+                <picture>
+                  <?php if (is_file(__DIR__ . '/../assets/images/' . $avifPath)): // browsers without AVIF support load the JPG ?>
+                    <source srcset="<?= e(asset_url('assets/images/' . $avifPath)) ?>" type="image/avif">
+                  <?php endif; ?>
+                  <img
+                    src="<?= e(asset_url('assets/images/' . $thumbPath)) ?>"
+                    alt="<?= e($caption) ?>"
+                    width="<?= $thumbWidth ?>"
+                    height="<?= $thumbHeight ?>"
+                    loading="lazy"
+                    decoding="async"
+                  >
+                </picture>
               <span class="gallery-photo-number" aria-hidden="true"><?= str_pad((string) ($index + 1), 2, '0', STR_PAD_LEFT) ?></span>
               <span class="gallery-hover-caption" aria-hidden="true">
                 <span class="gallery-hover-category"><?= e($category) ?></span>

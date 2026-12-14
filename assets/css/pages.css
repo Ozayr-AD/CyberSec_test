@@ -1462,6 +1462,11 @@ html.has-cookie-banner .news-widget {
   background: linear-gradient(135deg, #dcefee, #f2f7f6);
 }
 
+/* The <picture> around each thumbnail must not affect the layout. */
+.gallery-image-wrap picture {
+  display: contents;
+}
+
 .gallery-image-wrap img {
   display: block;
   width: 100%;
@@ -1656,6 +1661,224 @@ html.has-cookie-banner .news-widget {
 
 .tool-card .text-link {
   margin-top: 18px;
+}
+
+/* Mini apps: Cipher (pages/cipher.php) and Security Gauntlet (pages/security-gauntlet.php).
+   Control borders use --gray so they keep the 3:1 contrast that form fields need. */
+.tool-form {
+  display: grid;
+  gap: 18px;
+}
+
+/* Their display rules would otherwise override the hidden attribute. */
+.tool-form[hidden],
+.gauntlet-round .btn[hidden] {
+  display: none;
+}
+
+.tool-settings {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 18px 32px;
+}
+
+.tool-choice {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+}
+
+.tool-choice legend,
+.tool-field label {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--ink);
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.tool-choice label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 38px;
+  padding: 7px 15px;
+  border: 1px solid var(--gray);
+  border-radius: 999px;
+  color: var(--ink);
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.tool-choice label:has(input:checked) {
+  border-color: var(--brand-dark);
+  background: var(--brand-soft);
+}
+
+.tool-choice:disabled label {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.tool-field input,
+.tool-field textarea {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid var(--gray);
+  border-radius: 10px;
+  background: #fff;
+  color: var(--ink);
+  font: inherit;
+  font-size: 15px;
+}
+
+.tool-field input[type="number"] {
+  width: 7em;
+}
+
+.tool-field textarea {
+  min-height: 110px;
+  resize: vertical;
+  font-family: ui-monospace, Consolas, "Cascadia Mono", monospace;
+}
+
+.tool-field textarea[readonly] {
+  background: var(--paper);
+}
+
+.tool-field :is(input, textarea):focus-visible,
+.tool-choice input:focus-visible,
+.gauntlet-option input:focus-visible,
+.gauntlet-feedback:focus-visible {
+  outline: 3px solid var(--brand-dark);
+  outline-offset: 2px;
+}
+
+.content-card.tool-form .tool-note {
+  color: var(--gray);
+  font-size: 13px;
+}
+
+.gauntlet-score {
+  margin-bottom: 18px;
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.gauntlet-rounds {
+  display: grid;
+  gap: 20px;
+  padding: 0;
+  list-style: none;
+}
+
+.content-card .gauntlet-scenario {
+  margin-top: 8px;
+  color: var(--ink);
+  font-size: 15px;
+}
+
+.gauntlet-round fieldset {
+  margin-top: 16px;
+  padding: 0;
+  border: 0;
+}
+
+.gauntlet-round legend {
+  margin-bottom: 10px;
+  color: var(--elte);
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.gauntlet-option {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 11px 14px;
+  border: 1px solid var(--gray);
+  border-radius: 10px;
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.55;
+  cursor: pointer;
+}
+
+.gauntlet-option + .gauntlet-option {
+  margin-top: 8px;
+}
+
+.gauntlet-option input {
+  flex: none;
+  margin-top: 4px;
+}
+
+.gauntlet-option:has(input:checked) {
+  border-color: var(--brand-dark);
+  background: var(--brand-soft);
+}
+
+.gauntlet-option:has(input:disabled) {
+  cursor: default;
+}
+
+/* .gauntlet-round raises specificity above the :has(input:checked) rule. */
+.gauntlet-round .gauntlet-option.is-correct {
+  border-color: #0a6b2f;
+  background: #e8f5ec;
+}
+
+.gauntlet-round .gauntlet-option.is-wrong {
+  border-color: #b3261e;
+  background: #fbeaea;
+}
+
+.gauntlet-option.is-correct::after,
+.gauntlet-option.is-wrong::after {
+  margin-left: auto;
+  font-weight: 700;
+}
+
+.gauntlet-option.is-correct::after {
+  content: "✓";
+  color: #0a6b2f;
+}
+
+.gauntlet-option.is-wrong::after {
+  content: "✗";
+  color: #b3261e;
+}
+
+.gauntlet-round .btn {
+  margin-top: 16px;
+  border: 0;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.gauntlet-feedback {
+  margin-top: 16px;
+  padding: 14px 16px;
+  border-left: 4px solid var(--brand-dark);
+  border-radius: 4px;
+  background: var(--paper);
+}
+
+.content-card .gauntlet-feedback p {
+  color: var(--ink);
+}
+
+.gauntlet-result {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 20px;
+  margin-top: 24px;
+  font-weight: 600;
 }
 
 /* Keep partner features within the shared page color and component system. */

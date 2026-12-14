@@ -494,7 +494,7 @@ $expectedPages = []; // address relative to the site folder => expected status
 foreach (glob($root . '/*.php') ?: [] as $file) {
   $name = basename($file);
   $status = match ($name) {
-    'tools.php' => SITE_MINI_APPS_ENABLED ? 200 : 404,
+    'tools.php', 'cipher.php', 'security-gauntlet.php' => SITE_MINI_APPS_ENABLED ? 200 : 404,
     'news-item.php' => 404, // only works with ?id=
     default => 200,
   };

@@ -135,9 +135,10 @@ foreach ($stylesheetFiles as $stylesheetFile): ?>
 <link rel="stylesheet" href="<?= e(versioned_asset_url('assets/css/' . $stylesheetFile)) ?>">
 <?php endforeach; ?>
 <link rel="stylesheet" href="<?= e(versioned_asset_url('assets/css/print.css')) ?>" media="print">
-<?php if (is_file(__DIR__ . '/under-production.php') && is_file($siteRoot . '/assets/css/under_production.css')): ?>
+<!-- If You want to add under-production styles uncomment the following lines -->
+<!-- /* <?php if (is_file(__DIR__ . '/under-production.php') && is_file($siteRoot . '/assets/css/under_production.css')): ?>
 <link rel="stylesheet" href="<?= e(versioned_asset_url('assets/css/under_production.css')) ?>">
-<?php endif; ?>
+<?php endif; ?> */-->
 </head>
 <body>
 <a class="skip-link" href="<?= e($skipLink) ?>"><?= t('Skip to main content', 'Ugrás a fő tartalomra') ?></a>
@@ -179,7 +180,9 @@ foreach ($stylesheetFiles as $stylesheetFile): ?>
   </nav>
 </header>
 <?php
-if (is_file(__DIR__ . '/under-production.php')) {
-  include_once __DIR__ . '/under-production.php';
-}
+
+// The following code is commented out because it is intended for use when the site is under production. If you want to enable the under-production page, you can uncomment these lines.
+// if (is_file(__DIR__ . '/under-production.php')) {
+//   include_once __DIR__ . '/under-production.php';
+// }
 ?>
