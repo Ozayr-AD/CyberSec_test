@@ -13,6 +13,7 @@ $metaDescription = tr($newsItem['summary'] ?? '') ?: null;
 $canonicalPath = 'news-item.php?id=' . rawurlencode((string) $newsItem['id']);
 $publication = !empty($newsItem['related']['publication']) ? publication_find((string) $newsItem['related']['publication']) : null;
 $project = !empty($newsItem['related']['project']) ? project_find((string) $newsItem['related']['project']) : null;
+$research = is_array($project['researchDirection'] ?? null) ? $project['researchDirection'] : null;
 $body = $newsItem['body'][site_locale()] ?? $newsItem['body']['en'] ?? [];
 $body = is_array($body) ? $body : [$body];
 $moreNews = array_slice(array_values(array_filter(news_all(), static fn(array $item): bool => $item['id'] !== $newsItem['id'])), 0, 3);
@@ -49,7 +50,7 @@ include_once __DIR__ . '/../includes/page-intro.php';
         </div>
       <?php endif; ?>
 
-      <?php if ($publication !== null || $project !== null): ?>
+      <?php if ($publication !== null || $project !== null || $research !== null): ?>
         <div class="news-related">
           <?php if ($publication !== null): ?>
             <section class="news-related-card" aria-labelledby="related-paper-title">
@@ -64,6 +65,12 @@ include_once __DIR__ . '/../includes/page-intro.php';
               <h2 id="related-project-title" class="news-related-label"><?= t('Related project', 'Kapcsolódó projekt') ?></h2>
               <p class="news-related-title"><a href="<?= e(page_url('projects.php#' . $project['id'])) ?>"><?= e(tr($project['title'])) ?> <span aria-hidden="true">→</span></a></p>
               <p class="news-related-meta"><?= e(tr($project['label'])) ?></p>
+            </section>
+          <?php endif; ?>
+          <?php if ($research !== null && !empty($research['id'])): ?>
+            <section class="news-related-card" aria-labelledby="related-research-title">
+              <h2 id="related-research-title" class="news-related-label"><?= t('Research area', 'Kutatási terület') ?></h2>
+              <p class="news-related-title"><a href="<?= e(page_url('research.php#' . rawurlencode((string) $research['id']))) ?>"><?= e(tr($research['title'] ?? '')) ?> <span aria-hidden="true">→</span></a></p>
             </section>
           <?php endif; ?>
         </div>

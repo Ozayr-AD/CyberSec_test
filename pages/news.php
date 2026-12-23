@@ -19,6 +19,7 @@ $publicationLink = static function (array $item): ?array {
   $id = (string) ($item['related']['publication'] ?? '');
   return $id === '' ? null : publication_find($id);
 };
+$newsYears = array_values(array_unique(array_map(static fn(array $item): string => substr((string) $item['date'], 0, 4), $newsItems)));
 
 $pageIntro = site_text('Updates, publications, and events from the ELTE Cybersecurity Lab.', 'Hírek, publikációk és események az ELTE Kiberbiztonsági Laboratóriumból.');
 
@@ -27,15 +28,24 @@ include_once __DIR__ . '/../includes/page-intro.php';
 ?>
 <main class="page-content news-page">
   <div class="container">
-    <nav class="news-filters" aria-label="<?= t('Filter news by category', 'Hírek szűrése kategória szerint') ?>" data-news-filters>
+    <div class="news-controls" data-news-controls hidden>
+      <label class="news-search-label" for="news-search"><?= t('Search news', 'Hírek keresése') ?></label>
+      <input class="news-search" id="news-search" type="search" data-news-search placeholder="<?= t('Search titles, summaries, or locations', 'Keresés címekben, összefoglalókban vagy helyszínekben') ?>">
+      <label class="news-year-label" for="news-year-filter"><?= t('Year', 'Év') ?></label>
+      <select class="news-year-filter" id="news-year-filter" data-news-year-filter>
+        <option value="all"><?= t('All years', 'Minden év') ?></option>
+        <?php foreach ($newsYears as $year): ?><option value="<?= e($year) ?>"><?= e($year) ?></option><?php endforeach; ?>
+      </select>
+      <nav class="news-filters" aria-label="<?= t('Filter news by category', 'Hírek szűrése kategória szerint') ?>" data-news-filters>
       <button class="news-filter is-active" type="button" data-news-filter="all" aria-pressed="true"><?= t('All', 'Összes') ?> <span class="news-filter-count"><?= count($newsItems) ?></span></button>
       <?php foreach ($newsFilters as $key => $label): ?>
         <button class="news-filter" type="button" data-news-filter="<?= e($key) ?>" aria-pressed="false"><?= e(tr($label)) ?> <span class="news-filter-count"><?= (int) $categoryCounts[$key] ?></span></button>
       <?php endforeach; ?>
-    </nav>
+      </nav>
+    </div>
 
     <?php if ($featuredNews !== null): ?>
-      <article class="news-featured" id="news-<?= e((string) $featuredNews['id']) ?>" data-news-entry data-category="<?= e((string) $featuredNews['category']) ?>">
+      <article class="news-featured" id="news-<?= e((string) $featuredNews['id']) ?>" data-news-entry data-category="<?= e((string) $featuredNews['category']) ?>" data-year="<?= e(substr((string) $featuredNews['date'], 0, 4)) ?>" data-search="<?= e(tr($featuredNews['title']) . ' ' . tr($featuredNews['summary'] ?? '') . ' ' . tr($featuredNews['location'] ?? '') . ' ' . news_category_label((string) $featuredNews['category'])) ?>">
         <div class="news-featured-copy">
           <p class="news-meta">
             <span class="news-chip" data-category="<?= e((string) $featuredNews['category']) ?>"><?= e(news_category_label((string) $featuredNews['category'])) ?></span>
@@ -68,7 +78,7 @@ include_once __DIR__ . '/../includes/page-intro.php';
           <?php endif; ?>
           <?php foreach ($yearItems as $item): ?>
             <?php $publication = $publicationLink($item); ?>
-            <article class="news-row" id="news-<?= e((string) $item['id']) ?>" data-news-entry data-category="<?= e((string) $item['category']) ?>">
+            <article class="news-row" id="news-<?= e((string) $item['id']) ?>" data-news-entry data-category="<?= e((string) $item['category']) ?>" data-year="<?= e(substr((string) $item['date'], 0, 4)) ?>" data-search="<?= e(tr($item['title']) . ' ' . tr($item['summary'] ?? '') . ' ' . tr($item['location'] ?? '') . ' ' . news_category_label((string) $item['category'])) ?>">
               <time class="news-row-date" datetime="<?= e((string) $item['date']) ?>">
                 <span class="news-row-month"><?= e(format_month_name((string) $item['date'])) ?></span>
                 <span class="news-row-year"><?= e(substr((string) $item['date'], 0, 4)) ?></span>
@@ -89,7 +99,7 @@ include_once __DIR__ . '/../includes/page-intro.php';
         </<?= $isOpen ? 'section' : 'details' ?>>
       <?php endforeach; ?>
     </div>
-    <p class="news-empty-state" data-news-empty hidden><?= t('No announcements in this category yet.', 'Ebben a kategóriában még nincs hír.') ?></p>
+    <p class="news-empty-state" data-news-empty hidden role="status"><?= t('No news matches your search and filters. Try changing or clearing them.', 'Nincs a keresésnek és a szűrőknek megfelelő hír. Módosítsd vagy töröld a feltételeket.') ?></p>
   </div>
 </main>
 <script src="<?= e(versioned_asset_url('assets/js/news-page.js')) ?>" defer></script>

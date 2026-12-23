@@ -24,12 +24,24 @@ $load = static function (string $name) use ($root, &$errors): array {
 };
 $checkText = static function (string $where, array $row, string $field, bool $required = true) use (&$errors, &$warnings): void {
   $value = $row[$field] ?? null;
-  if (is_string($value)) $value = ['en' => $value];
   if (!is_array($value) || trim((string) ($value['en'] ?? '')) === '') {
-    if ($required) $errors[] = "$where: \"$field\" needs English text";
+    if ($required) $errors[] = "$where: \"$field\" needs non-empty English and Hungarian text";
     return;
   }
-  if (trim((string) ($value['hu'] ?? '')) === '') $warnings[] = "$where: \"$field\" has no Hungarian text (English is shown)";
+  if (trim((string) ($value['hu'] ?? '')) === '') $errors[] = "$where: \"$field\" needs non-empty Hungarian text";
+};
+$checkDate = static function (string $where, mixed $value, bool $allowMonth = true) use (&$errors): void {
+  $date = is_string($value) ? $value : '';
+  $format = $allowMonth && preg_match('/^\d{4}-\d{2}$/', $date) ? '!Y-m' : '!Y-m-d';
+  $parsed = DateTimeImmutable::createFromFormat($format, $date);
+  $valid = $parsed !== false && $parsed->format(substr($format, 1)) === $date;
+  if (!$valid) $errors[] = "$where: date must be a real " . ($allowMonth ? 'YYYY-MM or YYYY-MM-DD' : 'YYYY-MM-DD') . ' date';
+};
+$localImageExists = static function (mixed $path) use ($root): bool {
+  if (!is_string($path) || $path === '' || str_contains($path, "\\") || str_starts_with($path, '/')) return false;
+  $assetRoot = realpath($root . '/assets/images');
+  $file = realpath($root . '/assets/images/' . $path);
+  return $assetRoot !== false && $file !== false && str_starts_with($file, $assetRoot . DIRECTORY_SEPARATOR) && is_file($file);
 };
 $checkIds = static function (string $file, array $rows, string $pattern = '/^[a-z0-9-]+$/') use (&$errors): void {
   $seen = [];
@@ -47,18 +59,24 @@ $checkIds('news.json', $news);
 $categories = array_keys(news_categories());
 foreach ($news as $index => $item) {
   $where = 'news.json "' . ($item['id'] ?? "#$index") . '"';
-  if (!preg_match('/^\d{4}-\d{2}(-\d{2})?$/', (string) ($item['date'] ?? ''))) $errors[] = "$where: \"date\" must be YYYY-MM or YYYY-MM-DD";
+  $checkDate($where, $item['date'] ?? null);
   if (!in_array($item['category'] ?? '', $categories, true)) $errors[] = "$where: unknown category (use " . implode(', ', $categories) . ')';
   if (!in_array($item['status'] ?? 'published', ['published', 'hidden', 'draft'], true)) $errors[] = "$where: \"status\" must be published, hidden, or draft";
   $checkText($where, $item, 'title');
   $checkText($where, $item, 'summary');
+  if (isset($item['location'])) $checkText($where, $item, 'location');
+  if (is_array($item['image'] ?? null)) {
+    foreach (['alt', 'caption'] as $imageField) {
+      if (isset($item['image'][$imageField])) $checkText($where . ' image', $item['image'], $imageField);
+    }
+  }
   if (isset($item['body'])) {
     $bodyEnglish = $item['body']['en'] ?? null;
     $isParagraphList = static fn($list): bool => is_array($list) && $list !== [] && array_filter($list, static fn($paragraph): bool => !is_string($paragraph) || trim($paragraph) === '') === [];
     if (!$isParagraphList($bodyEnglish)) $errors[] = "$where: \"body\" needs \"en\" as a list of non-empty paragraphs";
-    if (!$isParagraphList($item['body']['hu'] ?? null)) $warnings[] = "$where: \"body\" has no Hungarian paragraphs";
+    if (!$isParagraphList($item['body']['hu'] ?? null)) $errors[] = "$where: \"body\" needs Hungarian paragraphs";
   }
-  if (!empty($item['image']['src']) && !is_file($root . '/assets/images/' . $item['image']['src'])) $errors[] = "$where: image file not found";
+  if (isset($item['image']['src']) && !$localImageExists($item['image']['src'])) $errors[] = "$where: image path must point to a local file under assets/images/";
   if (!empty($item['related']['publication']) && publication_find((string) $item['related']['publication']) === null) $errors[] = "$where: related publication not found";
   if (!empty($item['related']['project']) && project_find((string) $item['related']['project']) === null) $errors[] = "$where: related project not found";
   if (preg_match_all('/./u', tr($item['title'] ?? '')) > 90) $warnings[] = "$where: title is long; keep headlines under about 70 characters";
@@ -75,6 +93,7 @@ foreach ($publications as $index => $publication) {
     if (trim((string) ($publication[$field] ?? '')) === '') $errors[] = "$where: \"$field\" is empty";
   }
   if (!str_starts_with((string) ($publication['url'] ?? ''), 'https://')) $errors[] = "$where: \"url\" must start with https://";
+  if (isset($publication['date'])) $checkDate($where, $publication['date'], false);
 }
 
 /* projects.json and research.json */
@@ -84,6 +103,11 @@ foreach (['projects' => ['label', 'title', 'description', 'audience', 'aim'], 'r
   foreach ($rows as $index => $row) {
     $where = "$file.json \"" . ($row['id'] ?? "#$index") . '"';
     foreach ($fields as $field) $checkText($where, $row, $field);
+    if ($file === 'projects') {
+      $directionId = (string) ($row['researchDirection']['id'] ?? '');
+      $researchIds = array_map(static fn(array $area): string => (string) ($area['id'] ?? ''), content_load('research'));
+      if ($directionId === '' || !in_array($directionId, $researchIds, true)) $errors[] = "$where: researchDirection.id must reference research.json";
+    }
     if ($file === 'research' && research_icon((string) ($row['icon'] ?? '')) === '') $errors[] = "$where: unknown icon";
     foreach ($row['directions'] ?? [] as $directionIndex => $direction) $checkText("$where direction " . ($directionIndex + 1), ['text' => $direction], 'text');
   }
@@ -97,7 +121,7 @@ foreach ($team as $index => $member) {
   if (!in_array($member['group'] ?? '', ['researchers', 'developers'], true)) $errors[] = "$where: \"group\" must be researchers or developers";
   foreach (['name', 'role', 'text'] as $field) $checkText($where, $member, $field);
   $photo = (string) ($member['photo'] ?? '');
-  if ($photo !== '' && !is_file($root . '/assets/images/' . $photo)) $errors[] = "$where: photo file not found";
+  if ($photo !== '' && !$localImageExists($photo)) $errors[] = "$where: photo path must point to a local file under assets/images/";
   if ($photo === '' && trim((string) ($member['initials'] ?? '')) === '') $errors[] = "$where: needs a \"photo\" or \"initials\"";
   if (($member['url'] ?? '') !== '' && !str_starts_with((string) $member['url'], 'https://')) $errors[] = "$where: \"url\" must start with https://";
 }
@@ -122,10 +146,10 @@ foreach ($gallery as $index => $photo) {
   foreach (['caption', 'category'] as $field) $checkText($where, $photo, $field);
   if (!in_array($photo['layout'] ?? '', ['standard', 'wide', 'tall'], true)) $errors[] = "$where: \"layout\" must be standard, wide, or tall";
   foreach (['gallery/', 'gallery/thumbs/'] as $folder) {
-    if (!is_file($root . '/assets/images/' . $folder . ($photo['file'] ?? ''))) $errors[] = "$where: missing assets/images/$folder" . ($photo['file'] ?? '');
+    if (!$localImageExists($folder . (string) ($photo['file'] ?? ''))) $errors[] = "$where: missing or invalid local image assets/images/$folder" . ($photo['file'] ?? '');
   }
   $avif = 'gallery/thumbs/' . preg_replace('/\.[^.]+$/', '.avif', (string) ($photo['file'] ?? ''));
-  if (!is_file($root . '/assets/images/' . $avif)) $warnings[] = "$where: no assets/images/$avif, so the gallery loads the larger JPG";
+  if (!$localImageExists($avif)) $warnings[] = "$where: no assets/images/$avif, so the gallery loads the larger JPG";
 }
 
 /* gauntlet.json */
@@ -145,7 +169,7 @@ foreach ($gauntlet as $index => $round) {
 $semester = $load('semester');
 foreach ($semester['dates'] ?? [] as $index => $row) {
   $where = 'semester.json date #' . ($index + 1);
-  if (!preg_match('/^\d{4}-\d{2}-\d{2}$/', (string) ($row['date'] ?? ''))) $errors[] = "$where: \"date\" must be YYYY-MM-DD";
+  $checkDate($where, $row['date'] ?? null, false);
   $checkText($where, $row, 'label');
 }
 

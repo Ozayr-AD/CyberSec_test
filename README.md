@@ -139,6 +139,8 @@ All settings are constants at the top of `includes/bootstrap.php`:
 | `SITE_LOG_RETENTION_DAYS` | Days the log is kept (30). The privacy notice shows this number, so changing it updates the notice.                                                    |
 | `SITE_TRUSTED_PROXIES`    | IP addresses of reverse proxies in front of the site, if ELTE IT uses any.                                                                             |
 
+Current configuration review: `SITE_HUNGARIAN_ENABLED` and `SITE_MINI_APPS_ENABLED` are both `true`, so the Hungarian switch and Mini Apps are currently visible. `SITE_ACCESS_LOG_ENABLED` is `true` with a 30-day retention setting. The privacy notice describes the logged fields and retention, including longer incident-related retention. The constants confirm the current behavior, but the site owner must confirm whether these features should remain enabled.
+
 ---
 
 ## 5. Changing content (JSON files)
@@ -148,7 +150,7 @@ Most changes need no PHP at all. News, publications, projects, research areas, t
 **Rules for every data file:**
 
 - Each record has an `id`: lowercase letters, digits and hyphens, unique within the file. Other records and URLs refer to it, so don't change an existing `id`.
-- Text that appears on the site is written in both languages: `{"en": "...", "hu": "..."}`. If the Hungarian text is missing, the English one is shown.
+- Text that appears on the site is written in both languages: `{"en": "...", "hu": "..."}`. The content check requires both values for published content.
 - Dates are `YYYY-MM` or `YYYY-MM-DD`.
 - Web addresses start with `https://`.
 - **After every change, run `php bin/check-content.php`.** It reports mistakes with the file and the record, such as a missing translation, an unknown category, a photo that doesn't exist or a broken reference. A syntax error in a JSON file empties that section of the site, so this check matters.
@@ -189,9 +191,9 @@ Most changes need no PHP at all. News, publications, projects, research areas, t
 | `category`          | `conference`, `publication`, `people`, `community` or `tool`. The labels are in `news_categories()` in `includes/content-data.php`; add a new category there.                                |
 | `body`              | Optional. Paragraphs shown on the item's own page, below the summary.                                                                                                                        |
 | `location`, `image` | Optional. `image.src` is relative to `assets/images/`.                                                                                                                                       |
-| `related`           | Optional. Ids from `publications.json` and `projects.json`; the news page shows them as "Related paper" and "Related project" cards. A news item about a paper should always link the paper. |
+| `related`           | Optional. Ids from `publications.json` and `projects.json`; news detail pages link the publication source, project, and the project's research area. Add these IDs to research-related news so readers can verify and follow up. |
 
-Each item has its own page at `news-item.php?id=<id>`. The homepage, the floating news button and the News page all pick up new items automatically. The homepage highlight cards show the newest `publication` item, the newest `conference` item and the newest item linked to a project.
+Each item has its own page at `news-item.php?id=<id>`. The homepage, the floating news button and the News page all pick up new items automatically. The News page search, year selector, and category buttons combine; without JavaScript all items remain visible. The homepage highlight cards show the newest `publication` item, the newest `conference` item and the newest item linked to a project. Publication entries also link back to related news and projects where those JSON relationships exist.
 
 ### Publications: `data/publications.json`
 
