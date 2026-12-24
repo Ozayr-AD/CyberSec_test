@@ -2,7 +2,10 @@
   {
     "id": "mohammed-alshawki",
     "group": "researchers",
-    "name": { "en": "Dr. Mohammed Alshawki", "hu": "Dr. Mohammed Alshawki" },
+    "name": {
+      "en": "Dr. Mohammed Alshawki",
+      "hu": "Dr. Mohammed Alshawki"
+    },
     "photo": "team/alshawki.jpg",
     "url": "https://malshawki.github.io/",
     "role": {
@@ -12,32 +15,57 @@
     "text": {
       "en": "Research in applied cryptography, AI-driven security, and 6G network resilience.",
       "hu": "Kutatási területe az alkalmazott kriptográfia, az MI-alapú biztonság és a 6G-hálózatok ellenálló képessége."
-    }
+    },
+    "researchAreas": [
+      "ai-security",
+      "cryptography",
+      "next-generation-networks"
+    ]
   },
   {
     "id": "peter-ligeti",
     "group": "researchers",
-    "name": { "en": "Dr. Péter Ligeti", "hu": "Dr. Ligeti Péter" },
+    "name": {
+      "en": "Dr. Péter Ligeti",
+      "hu": "Dr. Ligeti Péter"
+    },
     "photo": "team/ligeti.jpg",
     "url": "",
-    "role": { "en": "Associate Professor", "hu": "Egyetemi docens" },
+    "role": {
+      "en": "Associate Professor",
+      "hu": "Egyetemi docens"
+    },
     "text": {
       "en": "Head of the Department of Computer Algebra; research in combinatorial optimization, cryptography, and secret sharing.",
       "hu": "A Komputeralgebra Tanszék vezetője. Kutatási területe a kombinatorikus optimalizálás, a kriptográfia és a titokmegosztás."
-    }
+    },
+    "researchAreas": [
+      "cryptography",
+      "number-theory",
+      "next-generation-networks"
+    ]
   },
   {
     "id": "mate-gyarmati",
     "group": "researchers",
-    "name": { "en": "Dr. Máté Gyarmati", "hu": "Dr. Gyarmati Máté" },
+    "name": {
+      "en": "Dr. Máté Gyarmati",
+      "hu": "Dr. Gyarmati Máté"
+    },
     "photo": "",
     "initials": "MG",
     "url": "https://hu.linkedin.com/in/m%C3%A1t%C3%A9-gyarmati-ba89719b",
-    "role": { "en": "Assistant Professor", "hu": "Egyetemi adjunktus" },
+    "role": {
+      "en": "Assistant Professor",
+      "hu": "Egyetemi adjunktus"
+    },
     "text": {
       "en": "Research in combinatorics and secret sharing, including graph-based secret-sharing schemes.",
       "hu": "Kutatási területe a kombinatorika és a titokmegosztás, köztük a gráfalapú titokmegosztási sémák."
-    }
+    },
+    "researchAreas": [
+      "number-theory"
+    ]
   },
   {
     "id": "istvan-andras-seres",
@@ -48,28 +76,47 @@
     },
     "photo": "team/istvan.jpg",
     "url": "https://www.linkedin.com/in/seresistvanandras",
-    "role": { "en": "Associate Professor", "hu": "Egyetemi docens" },
+    "role": {
+      "en": "Associate Professor",
+      "hu": "Egyetemi docens"
+    },
     "text": {
       "en": "Research in cryptography, privacy-preserving systems, and blockchain security.",
       "hu": "Kutatási területe a kriptográfia, az adatvédelmet biztosító rendszerek és a blokkláncbiztonság."
-    }
+    },
+    "researchAreas": [
+      "blockchain",
+      "cryptography"
+    ]
   },
   {
     "id": "reza-fahlavi",
     "group": "researchers",
-    "name": { "en": "Reza Fahlavi", "hu": "Reza Fahlavi" },
+    "name": {
+      "en": "Reza Fahlavi",
+      "hu": "Reza Fahlavi"
+    },
     "photo": "team/reza.jpg",
     "url": "https://www.linkedin.com/in/rezafehlvi",
-    "role": { "en": "Doctoral Researcher", "hu": "Doktorandusz kutató" },
+    "role": {
+      "en": "Doctoral Researcher",
+      "hu": "Doktorandusz kutató"
+    },
     "text": {
       "en": "Research in distributed systems security.",
       "hu": "Kutatási területe az elosztott rendszerek biztonsága."
-    }
+    },
+    "researchAreas": [
+      "next-generation-networks"
+    ]
   },
   {
     "id": "otto-hanyecz",
     "group": "researchers",
-    "name": { "en": "Ottó Hanyecz", "hu": "Hanyecz Ottó" },
+    "name": {
+      "en": "Ottó Hanyecz",
+      "hu": "Hanyecz Ottó"
+    },
     "photo": "",
     "initials": "OH",
     "url": "",
@@ -80,19 +127,31 @@
     "text": {
       "en": "Research in quantum information, including quantum cryptography and side-channel security.",
       "hu": "Kutatási területe a kvantuminformáció, köztük a kvantumkriptográfia és az oldalcsatorna-biztonság."
-    }
+    },
+    "researchAreas": [
+      "cryptography"
+    ]
   },
   {
     "id": "aya-khedda",
     "group": "researchers",
-    "name": { "en": "Aya Khedda", "hu": "Aya Khedda" },
+    "name": {
+      "en": "Aya Khedda",
+      "hu": "Aya Khedda"
+    },
     "photo": "team/aya.jpg",
     "url": "https://www.linkedin.com/in/ayakhedda",
-    "role": { "en": "Doctoral Researcher", "hu": "Doktorandusz kutató" },
+    "role": {
+      "en": "Doctoral Researcher",
+      "hu": "Doktorandusz kutató"
+    },
     "text": {
       "en": "Research in federated learning security and privacy.",
       "hu": "Kutatási területe a föderált tanulás biztonsága és adatvédelme."
-    }
+    },
+    "researchAreas": [
+      "ai-security"
+    ]
   },
   {
     "id": "saeed-fathallah-khanloo-brise",
@@ -115,7 +174,10 @@
   {
     "id": "muhammad-uzair",
     "group": "developers",
-    "name": { "en": "Muhammad Uzair", "hu": "Muhammad Uzair" },
+    "name": {
+      "en": "Muhammad Uzair",
+      "hu": "Muhammad Uzair"
+    },
     "photo": "team/uzair.jpg",
     "url": "https://www.linkedin.com/in/md-uzair-global",
     "role": {

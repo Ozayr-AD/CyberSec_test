@@ -210,6 +210,7 @@ Each item has its own page at `news-item.php?id=<id>`. The homepage, the floatin
 ```
 
 - `type` is `journal` or `conference`, and `year` is a number.
+- Optional `projects` is a list of IDs from `projects.json`; use it only where the project relationship is documented. The publication explorer uses it for topic and project filters.
 - Publications are grouped by year, newest first. Within a year, the order of the file is kept, so put a new paper at the top of its year.
 - Use the DOI address as `url` when there is one, and write the author names as the paper prints them.
 
@@ -228,12 +229,20 @@ Fields:
 
 Fields:
 
-- `id`: used as the anchor `projects.php#<id>`
+- `id`: used by the project showcase at `explore-item.php?type=project&id=<id>` and as an anchor on `projects.php`
 - `researchDirection`: `id` and `title`
 - `label`, `title`, `description`
 - `audience`: who the project is for
 - `aim`
 - `directions`: a list of `{en, hu}` bullet points
+
+Project showcase pages assemble the research problem, approach, aim, linked researchers, publications, codebases, and news from these existing fields and their JSON relationships. Add people or outputs only when the project relationship is established.
+
+### Connected content: team and codebases
+
+- A team record can include `researchAreas`, a list of IDs from `research.json`, to connect a researcher to their stated areas of work.
+- A codebase can include `projects`, a list of IDs from `projects.json`, to connect a repository to the project it supports.
+- The Research Explorer presents these links together. Records without a verified relationship stay in the unconnected list until the relationship is confirmed.
 
 Projects appear in file order.
 
@@ -613,7 +622,9 @@ All scripts are plain JavaScript in `assets/js/`, loaded with `defer`. Each one 
 | `site-nav.js`       | every page | Mobile menu button; closes dropdowns on an outside click or Esc |
 | `news-widget.js`    | every page | Floating "Latest news" panel                                    |
 | `privacy.js`        | every page | Cookie bar and consent, loads the video after consent           |
-| `news-page.js`      | News       | Category filters, opens older years when filtering              |
+| `news-page.js`      | News       | Search and combined category/year filters                        |
+| `research-explorer.js` | Research Explorer | Topic and text filters across connected research records |
+| `publications.js`   | Publications | Year, topic, project, and author filters; BibTeX and RIS downloads |
 | `gallery.js`        | Gallery    | Image viewer (arrow keys, Esc)                                  |
 | `student-slider.js` | Team       | Student alumni carousel                                         |
 | `security-gauntlet.js` | Security Gauntlet | Checks answers, shows the explanation, keeps the score |

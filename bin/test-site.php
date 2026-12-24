@@ -495,7 +495,7 @@ foreach (glob($root . '/*.php') ?: [] as $file) {
   $name = basename($file);
   $status = match ($name) {
     'tools.php', 'cipher.php', 'security-gauntlet.php' => SITE_MINI_APPS_ENABLED ? 200 : 404,
-    'news-item.php' => 404, // only works with ?id=
+    'news-item.php', 'explore-item.php' => 404, // detail pages require a valid query ID
     default => 200,
   };
   $address = $name === 'index.php' ? '' : $name;
@@ -516,6 +516,19 @@ foreach (content_load('news') as $item) {
   $newsCount++;
 }
 $expectedPages['news-item.php?id=no-such-news-item'] = 404;
+$detailTypes = [
+  'research' => research_all(),
+  'project' => projects_all(),
+  'publication' => publications_all(),
+  'person' => array_merge(team_members('researchers'), team_members('developers')),
+  'codebase' => codebases_all(),
+];
+foreach ($detailTypes as $type => $records) foreach ($records as $record) {
+  $address = 'explore-item.php?type=' . rawurlencode($type) . '&id=' . rawurlencode((string) $record['id']);
+  $expectedPages[$address] = 200;
+  if (is_file($root . '/hu/explore-item.php')) $expectedPages['hu/' . $address] = 200;
+}
+$expectedPages['explore-item.php?type=unknown&id=missing'] = 404;
 
 $englishPages = 0;
 $hungarianPages = 0;
@@ -667,7 +680,9 @@ foreach ($documents as $url => $xpath) {
     $pairs++;
     $hungarianXpath = $loadDocument($hungarianUrl);
     $englishHeading = test_text($xpath->query('//h1')->item(0));
-    if ($hungarianXpath !== null && $englishHeading !== '' && $englishHeading === test_text($hungarianXpath->query('//h1')->item(0))) {
+    parse_str((string) parse_url($url, PHP_URL_QUERY), $queryParameters);
+    $hasInvariantName = in_array($queryParameters['type'] ?? '', ['publication', 'person'], true); // official titles and personal names are not translated
+    if (!$hasInvariantName && $hungarianXpath !== null && $englishHeading !== '' && $englishHeading === test_text($hungarianXpath->query('//h1')->item(0))) {
       $report->warn("hu/$pageRelative: the <h1> is still in English (\"$englishHeading\")");
     }
   }

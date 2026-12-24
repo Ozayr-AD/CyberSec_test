@@ -84,6 +84,7 @@ foreach ($news as $index => $item) {
 
 /* publications.json */
 $publications = $load('publications');
+$projectIds = array_map(static fn(array $project): string => (string) ($project['id'] ?? ''), content_load('projects'));
 $checkIds('publications.json', $publications, '/^[a-z0-9-]+$/');
 foreach ($publications as $index => $publication) {
   $where = 'publications.json "' . ($publication['id'] ?? "#$index") . '"';
@@ -94,6 +95,10 @@ foreach ($publications as $index => $publication) {
   }
   if (!str_starts_with((string) ($publication['url'] ?? ''), 'https://')) $errors[] = "$where: \"url\" must start with https://";
   if (isset($publication['date'])) $checkDate($where, $publication['date'], false);
+  if (isset($publication['projects']) && !is_array($publication['projects'])) $errors[] = "$where: \"projects\" must be a list of project IDs";
+  foreach (is_array($publication['projects'] ?? null) ? $publication['projects'] : [] as $projectId) {
+    if (!is_string($projectId) || !in_array($projectId, $projectIds, true)) $errors[] = "$where: unknown related project ID";
+  }
 }
 
 /* projects.json and research.json */
@@ -124,6 +129,11 @@ foreach ($team as $index => $member) {
   if ($photo !== '' && !$localImageExists($photo)) $errors[] = "$where: photo path must point to a local file under assets/images/";
   if ($photo === '' && trim((string) ($member['initials'] ?? '')) === '') $errors[] = "$where: needs a \"photo\" or \"initials\"";
   if (($member['url'] ?? '') !== '' && !str_starts_with((string) $member['url'], 'https://')) $errors[] = "$where: \"url\" must start with https://";
+  $researchIds = array_map(static fn(array $area): string => (string) ($area['id'] ?? ''), content_load('research'));
+  if (isset($member['researchAreas']) && !is_array($member['researchAreas'])) $errors[] = "$where: \"researchAreas\" must be a list of research IDs";
+  foreach (is_array($member['researchAreas'] ?? null) ? $member['researchAreas'] : [] as $researchId) {
+    if (!is_string($researchId) || !in_array($researchId, $researchIds, true)) $errors[] = "$where: unknown research area ID";
+  }
 }
 foreach ($load('students') as $index => $student) {
   if (!is_string($student) || trim($student) === '') $errors[] = "students.json #$index: every entry must be a non-empty name";
@@ -136,6 +146,15 @@ foreach ($codebases as $index => $codebase) {
   $where = 'codebases.json "' . ($codebase['id'] ?? "#$index") . '"';
   foreach (['label', 'title', 'description'] as $field) $checkText($where, $codebase, $field);
   if (!str_starts_with((string) ($codebase['repository'] ?? ''), 'https://')) $errors[] = "$where: \"repository\" must start with https://";
+  if (isset($codebase['projects']) && !is_array($codebase['projects'])) $errors[] = "$where: \"projects\" must be a list of project IDs";
+  foreach (is_array($codebase['projects'] ?? null) ? $codebase['projects'] : [] as $projectId) {
+    if (!is_string($projectId) || !in_array($projectId, $projectIds, true)) $errors[] = "$where: unknown related project ID";
+  }
+  $researchIds = array_map(static fn(array $area): string => (string) ($area['id'] ?? ''), content_load('research'));
+  if (isset($codebase['researchAreas']) && !is_array($codebase['researchAreas'])) $errors[] = "$where: \"researchAreas\" must be a list of research IDs";
+  foreach (is_array($codebase['researchAreas'] ?? null) ? $codebase['researchAreas'] : [] as $researchId) {
+    if (!is_string($researchId) || !in_array($researchId, $researchIds, true)) $errors[] = "$where: unknown research area ID";
+  }
 }
 
 /* gallery.json */

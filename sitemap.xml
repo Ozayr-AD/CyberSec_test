@@ -43,6 +43,20 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://cyberseclab.elte.hu/explore.php</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore.php"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore.php"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore.php</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore.php"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore.php"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
     <loc>https://cyberseclab.elte.hu/projects.php</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/projects.php"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/projects.php"/>
@@ -376,6 +390,692 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/news-item.php?id=itnac-iot-attribute-verification-2022"/>
     <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/news-item.php?id=itnac-iot-attribute-verification-2022"/>
     <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=research&amp;id=ai-security</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=research&amp;id=ai-security"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=research&amp;id=ai-security"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=research&amp;id=ai-security</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=research&amp;id=ai-security"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=research&amp;id=ai-security"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=research&amp;id=cloud-identity</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=research&amp;id=cloud-identity"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=research&amp;id=cloud-identity"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=research&amp;id=cloud-identity</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=research&amp;id=cloud-identity"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=research&amp;id=cloud-identity"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=research&amp;id=blockchain</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=research&amp;id=blockchain"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=research&amp;id=blockchain"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=research&amp;id=blockchain</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=research&amp;id=blockchain"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=research&amp;id=blockchain"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=research&amp;id=cryptography</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=research&amp;id=cryptography"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=research&amp;id=cryptography"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=research&amp;id=cryptography</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=research&amp;id=cryptography"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=research&amp;id=cryptography"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=research&amp;id=number-theory</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=research&amp;id=number-theory"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=research&amp;id=number-theory"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=research&amp;id=number-theory</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=research&amp;id=number-theory"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=research&amp;id=number-theory"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=research&amp;id=next-generation-networks</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=research&amp;id=next-generation-networks"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=research&amp;id=next-generation-networks"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=research&amp;id=next-generation-networks</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=research&amp;id=next-generation-networks"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=research&amp;id=next-generation-networks"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=project&amp;id=b5g-network-security</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=project&amp;id=b5g-network-security"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=project&amp;id=b5g-network-security"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=project&amp;id=b5g-network-security</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=project&amp;id=b5g-network-security"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=project&amp;id=b5g-network-security"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=project&amp;id=distributed-ml-security</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=project&amp;id=distributed-ml-security"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=project&amp;id=distributed-ml-security"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=project&amp;id=distributed-ml-security</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=project&amp;id=distributed-ml-security"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=project&amp;id=distributed-ml-security"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=project&amp;id=compliance-verification</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=project&amp;id=compliance-verification"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=project&amp;id=compliance-verification"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=project&amp;id=compliance-verification</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=project&amp;id=compliance-verification"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=project&amp;id=compliance-verification"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=project&amp;id=cloud-security</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=project&amp;id=cloud-security"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=project&amp;id=cloud-security"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=project&amp;id=cloud-security</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=project&amp;id=cloud-security"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=project&amp;id=cloud-security"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=project&amp;id=post-quantum-cryptography</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=project&amp;id=post-quantum-cryptography"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=project&amp;id=post-quantum-cryptography"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=project&amp;id=post-quantum-cryptography</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=project&amp;id=post-quantum-cryptography"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=project&amp;id=post-quantum-cryptography"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=project&amp;id=blockchain-financial-security</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=project&amp;id=blockchain-financial-security"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=project&amp;id=blockchain-financial-security"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=project&amp;id=blockchain-financial-security</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=project&amp;id=blockchain-financial-security"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=project&amp;id=blockchain-financial-security"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=project&amp;id=formal-protocol-analysis</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=project&amp;id=formal-protocol-analysis"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=project&amp;id=formal-protocol-analysis"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=project&amp;id=formal-protocol-analysis</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=project&amp;id=formal-protocol-analysis"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=project&amp;id=formal-protocol-analysis"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=veripriv-cluster-computing-2026</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=veripriv-cluster-computing-2026"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=veripriv-cluster-computing-2026"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=veripriv-cluster-computing-2026</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=veripriv-cluster-computing-2026"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=veripriv-cluster-computing-2026"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=393a4c2f5162</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=393a4c2f5162"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=393a4c2f5162"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=393a4c2f5162</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=393a4c2f5162"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=393a4c2f5162"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=645436d80817</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=645436d80817"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=645436d80817"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=645436d80817</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=645436d80817"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=645436d80817"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=ca2ba8363ecd</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=ca2ba8363ecd"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=ca2ba8363ecd"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=ca2ba8363ecd</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=ca2ba8363ecd"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=ca2ba8363ecd"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=38c4ee8f6ff3</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=38c4ee8f6ff3"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=38c4ee8f6ff3"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=38c4ee8f6ff3</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=38c4ee8f6ff3"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=38c4ee8f6ff3"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=30f9a52ab0d3</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=30f9a52ab0d3"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=30f9a52ab0d3"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=30f9a52ab0d3</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=30f9a52ab0d3"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=30f9a52ab0d3"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=3385dc2356fe</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=3385dc2356fe"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=3385dc2356fe"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=3385dc2356fe</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=3385dc2356fe"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=3385dc2356fe"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=d75c491f6dbd</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=d75c491f6dbd"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=d75c491f6dbd"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=d75c491f6dbd</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=d75c491f6dbd"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=d75c491f6dbd"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=610aaf6a2d15</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=610aaf6a2d15"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=610aaf6a2d15"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=610aaf6a2d15</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=610aaf6a2d15"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=610aaf6a2d15"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=62558a6a7406</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=62558a6a7406"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=62558a6a7406"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=62558a6a7406</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=62558a6a7406"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=62558a6a7406"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=3ab3fa82f81d</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=3ab3fa82f81d"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=3ab3fa82f81d"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=3ab3fa82f81d</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=3ab3fa82f81d"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=3ab3fa82f81d"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=eb40e893f674</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=eb40e893f674"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=eb40e893f674"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=eb40e893f674</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=eb40e893f674"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=eb40e893f674"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=344aaa98e86b</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=344aaa98e86b"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=344aaa98e86b"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=344aaa98e86b</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=344aaa98e86b"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=344aaa98e86b"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=5778ca14840c</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=5778ca14840c"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=5778ca14840c"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=5778ca14840c</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=5778ca14840c"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=5778ca14840c"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=4fe5e6d3de03</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=4fe5e6d3de03"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=4fe5e6d3de03"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=4fe5e6d3de03</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=4fe5e6d3de03"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=4fe5e6d3de03"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=eccabcb5311a</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=eccabcb5311a"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=eccabcb5311a"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=eccabcb5311a</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=eccabcb5311a"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=eccabcb5311a"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=df9b9b19ca6b</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=df9b9b19ca6b"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=df9b9b19ca6b"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=df9b9b19ca6b</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=df9b9b19ca6b"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=df9b9b19ca6b"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=0b9474ab6a99</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=0b9474ab6a99"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=0b9474ab6a99"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=0b9474ab6a99</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=0b9474ab6a99"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=0b9474ab6a99"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=d7acbb95b612</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=d7acbb95b612"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=d7acbb95b612"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=d7acbb95b612</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=d7acbb95b612"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=d7acbb95b612"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=c010eb51a0aa</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=c010eb51a0aa"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=c010eb51a0aa"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=c010eb51a0aa</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=publication&amp;id=c010eb51a0aa"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=publication&amp;id=c010eb51a0aa"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=person&amp;id=mohammed-alshawki</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=person&amp;id=mohammed-alshawki"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=person&amp;id=mohammed-alshawki"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=person&amp;id=mohammed-alshawki</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=person&amp;id=mohammed-alshawki"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=person&amp;id=mohammed-alshawki"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=person&amp;id=peter-ligeti</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=person&amp;id=peter-ligeti"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=person&amp;id=peter-ligeti"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=person&amp;id=peter-ligeti</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=person&amp;id=peter-ligeti"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=person&amp;id=peter-ligeti"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=person&amp;id=mate-gyarmati</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=person&amp;id=mate-gyarmati"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=person&amp;id=mate-gyarmati"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=person&amp;id=mate-gyarmati</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=person&amp;id=mate-gyarmati"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=person&amp;id=mate-gyarmati"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=person&amp;id=istvan-andras-seres</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=person&amp;id=istvan-andras-seres"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=person&amp;id=istvan-andras-seres"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=person&amp;id=istvan-andras-seres</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=person&amp;id=istvan-andras-seres"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=person&amp;id=istvan-andras-seres"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=person&amp;id=reza-fahlavi</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=person&amp;id=reza-fahlavi"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=person&amp;id=reza-fahlavi"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=person&amp;id=reza-fahlavi</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=person&amp;id=reza-fahlavi"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=person&amp;id=reza-fahlavi"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=person&amp;id=otto-hanyecz</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=person&amp;id=otto-hanyecz"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=person&amp;id=otto-hanyecz"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=person&amp;id=otto-hanyecz</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=person&amp;id=otto-hanyecz"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=person&amp;id=otto-hanyecz"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=person&amp;id=aya-khedda</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=person&amp;id=aya-khedda"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=person&amp;id=aya-khedda"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=person&amp;id=aya-khedda</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=person&amp;id=aya-khedda"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=person&amp;id=aya-khedda"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=person&amp;id=saeed-fathallah-khanloo-brise</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=person&amp;id=saeed-fathallah-khanloo-brise"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=person&amp;id=saeed-fathallah-khanloo-brise"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=person&amp;id=saeed-fathallah-khanloo-brise</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=person&amp;id=saeed-fathallah-khanloo-brise"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=person&amp;id=saeed-fathallah-khanloo-brise"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=person&amp;id=muhammad-uzair</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=person&amp;id=muhammad-uzair"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=person&amp;id=muhammad-uzair"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=person&amp;id=muhammad-uzair</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=person&amp;id=muhammad-uzair"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=person&amp;id=muhammad-uzair"/>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=codebase&amp;id=fl-spdz</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=codebase&amp;id=fl-spdz"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=codebase&amp;id=fl-spdz"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=codebase&amp;id=fl-spdz</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=codebase&amp;id=fl-spdz"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=codebase&amp;id=fl-spdz"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=codebase&amp;id=5g-standard-full-stack</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=codebase&amp;id=5g-standard-full-stack"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=codebase&amp;id=5g-standard-full-stack"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=codebase&amp;id=5g-standard-full-stack</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=codebase&amp;id=5g-standard-full-stack"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=codebase&amp;id=5g-standard-full-stack"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=codebase&amp;id=access-control-vtt-qx</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=codebase&amp;id=access-control-vtt-qx"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=codebase&amp;id=access-control-vtt-qx"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=codebase&amp;id=access-control-vtt-qx</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=codebase&amp;id=access-control-vtt-qx"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=codebase&amp;id=access-control-vtt-qx"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=codebase&amp;id=gdpr-compliant-iiot</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=codebase&amp;id=gdpr-compliant-iiot"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=codebase&amp;id=gdpr-compliant-iiot"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=codebase&amp;id=gdpr-compliant-iiot</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=codebase&amp;id=gdpr-compliant-iiot"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=codebase&amp;id=gdpr-compliant-iiot"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=codebase&amp;id=keystone-auth-mechanisms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=codebase&amp;id=keystone-auth-mechanisms"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=codebase&amp;id=keystone-auth-mechanisms"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=codebase&amp;id=keystone-auth-mechanisms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=codebase&amp;id=keystone-auth-mechanisms"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=codebase&amp;id=keystone-auth-mechanisms"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=codebase&amp;id=secure-federated-averaging</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=codebase&amp;id=secure-federated-averaging"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=codebase&amp;id=secure-federated-averaging"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=codebase&amp;id=secure-federated-averaging</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=codebase&amp;id=secure-federated-averaging"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=codebase&amp;id=secure-federated-averaging"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/explore-item.php?type=codebase&amp;id=he-evaluation</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=codebase&amp;id=he-evaluation"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=codebase&amp;id=he-evaluation"/>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://cyberseclab.elte.hu/hu/explore-item.php?type=codebase&amp;id=he-evaluation</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cyberseclab.elte.hu/explore-item.php?type=codebase&amp;id=he-evaluation"/>
+    <xhtml:link rel="alternate" hreflang="hu" href="https://cyberseclab.elte.hu/hu/explore-item.php?type=codebase&amp;id=he-evaluation"/>
+    <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
 </urlset>

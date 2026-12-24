@@ -46,7 +46,7 @@ $defaultDescription = ['The ELTE Cybersecurity Lab at Eötvös Loránd Universit
 $metaDescription = $metaDescription ?? site_text(...($pageDescriptions[$activePage] ?? $defaultDescription));
 
 $pageRoutes = [
-  'home' => '', 'news' => 'news.php', 'research' => 'research.php', 'projects' => 'projects.php',
+  'home' => '', 'news' => 'news.php', 'explore' => 'explore.php', 'research' => 'research.php', 'projects' => 'projects.php',
   'publications' => 'publications.php', 'team' => 'team.php', 'partners' => 'partners.php',
   'contact' => 'contact.php', 'gallery' => 'gallery.php', 'codebases' => 'codebases.php',
   'operations' => 'operations.php', 'registration' => 'registration.php', 'privacy' => 'privacy.php',
@@ -70,6 +70,7 @@ $switchUrl = locale_url($switchLocale, ($scriptFile === 'index.php' ? '' : $scri
 
 $navPrimary = ['home' => ['Home', 'Kezdőlap', 'index.php'], 'news' => ['News', 'Hírek', 'news.php']];
 $navResearch = [
+  'explore' => ['Research Explorer', 'Kutatási felfedező', 'explore.php'],
   'research' => ['Research Areas', 'Kutatási területek', 'research.php'],
   'operations' => ['Operations', 'Működés', 'operations.php'],
   'codebases' => ['Codebases', 'Kódtárak', 'codebases.php'],

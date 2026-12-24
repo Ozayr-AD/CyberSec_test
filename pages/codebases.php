@@ -20,6 +20,7 @@ include_once __DIR__ . '/../includes/page-intro.php';
           <span class="card-label"><?= e(tr($codebase['label'])) ?></span>
           <h2><?= e(tr($codebase['title'])) ?></h2>
           <p><?= e(tr($codebase['description'])) ?></p>
+          <p><a class="text-link" href="<?= e(page_url('explore-item.php?type=codebase&id=' . rawurlencode((string) $codebase['id']))) ?>"><?= t('Explore connected research', 'Kapcsolódó kutatás megtekintése') ?> <span aria-hidden="true">→</span></a></p>
           <a href="<?= e((string) $codebase['repository']) ?>" target="_blank" rel="noopener noreferrer"><?= t('View repository', 'Kódtár megnyitása') ?> <span aria-hidden="true">↗</span></a>
         </article>
       <?php endforeach; ?>

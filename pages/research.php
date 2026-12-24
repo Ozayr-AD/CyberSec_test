@@ -19,6 +19,7 @@ include_once __DIR__ . '/../includes/page-intro.php';
         <article class="content-card" id="<?= e((string) $area['id']) ?>">
           <span class="card-label"><?= sprintf('%02d', $index + 1) ?> · <?= e(tr($area['label'])) ?></span>
           <h2><?= e(tr($area['title'])) ?></h2>
+          <p><a class="text-link" href="<?= e(page_url('explore-item.php?type=research&id=' . rawurlencode((string) $area['id']))) ?>"><?= t('Explore connected work', 'Kapcsolódó kutatás megtekintése') ?> <span aria-hidden="true">→</span></a></p>
           <p><?= e(tr($area['description'])) ?></p>
           <?php $direction = is_array($area['direction'] ?? null) ? $area['direction'] : null; ?>
           <?php if ($direction !== null): ?>

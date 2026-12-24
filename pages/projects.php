@@ -31,12 +31,13 @@ include_once __DIR__ . '/../includes/page-intro.php';
           <?php if (isset($project['researchDirection'])): ?>
             <p class="project-research-direction"><strong><?= t('Research area:', 'Kutatási terület:') ?></strong> <?= e(tr($project['researchDirection']['title'])) ?></p>
           <?php endif; ?>
-          <h2><?= e(tr($project['title'])) ?></h2>
+          <h2><a href="<?= e(page_url('explore-item.php?type=project&id=' . rawurlencode((string) $project['id']))) ?>"><?= e(tr($project['title'])) ?></a></h2>
           <p><?= e(tr($project['description'])) ?></p>
           <div class="project-outcomes">
             <p><strong><?= t('For:', 'Kinek:') ?></strong> <?= e(tr($project['audience'])) ?></p>
             <p><strong><?= t('Aims to:', 'Célja:') ?></strong> <?= e(tr($project['aim'])) ?></p>
           </div>
+          <p><a class="text-link" href="<?= e(page_url('explore-item.php?type=project&id=' . rawurlencode((string) $project['id']))) ?>"><?= t('View project showcase', 'Projektbemutató megtekintése') ?> <span aria-hidden="true">→</span></a></p>
           <?php if (!empty($project['directions'])): ?>
             <details>
               <summary><?= t('Project directions', 'Projektirányok') ?></summary>

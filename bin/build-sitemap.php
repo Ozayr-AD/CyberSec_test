@@ -12,6 +12,7 @@ $root = dirname(__DIR__);
 // [file, change frequency, priority]
 $pages = [
   ['', 'weekly', '1.0'], ['news.php', 'weekly', '0.9'], ['research.php', 'monthly', '0.8'],
+  ['explore.php', 'monthly', '0.9'],
   ['projects.php', 'monthly', '0.8'], ['publications.php', 'monthly', '0.8'], ['team.php', 'monthly', '0.7'],
   ['registration.php', 'monthly', '0.7'], ['partners.php', 'monthly', '0.6'], ['gallery.php', 'monthly', '0.6'],
   ['operations.php', 'monthly', '0.6'], ['codebases.php', 'monthly', '0.6'], ['contact.php', 'yearly', '0.5'],
@@ -21,6 +22,11 @@ if (SITE_MINI_APPS_ENABLED) array_push($pages, ['tools.php', 'monthly', '0.5'], 
 foreach (news_all() as $item) {
   $pages[] = ['news-item.php?id=' . rawurlencode((string) $item['id']), 'yearly', '0.5'];
 }
+foreach (research_all() as $item) $pages[] = ['explore-item.php?type=research&id=' . rawurlencode((string) $item['id']), 'monthly', '0.6'];
+foreach (projects_all() as $item) $pages[] = ['explore-item.php?type=project&id=' . rawurlencode((string) $item['id']), 'monthly', '0.6'];
+foreach (publications_all() as $item) $pages[] = ['explore-item.php?type=publication&id=' . rawurlencode((string) $item['id']), 'yearly', '0.5'];
+foreach (array_merge(team_members('researchers'), team_members('developers')) as $item) $pages[] = ['explore-item.php?type=person&id=' . rawurlencode((string) $item['id']), 'yearly', '0.4'];
+foreach (codebases_all() as $item) $pages[] = ['explore-item.php?type=codebase&id=' . rawurlencode((string) $item['id']), 'monthly', '0.5'];
 
 $url = static fn(string $locale, string $page): string => SITE_ORIGIN . '/' . ($locale === 'hu' ? 'hu/' : '') . $page;
 $xml = static fn(string $value): string => htmlspecialchars($value, ENT_XML1 | ENT_QUOTES, 'UTF-8');
