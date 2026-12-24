@@ -5,6 +5,8 @@ $pageTitle = site_text('Cybersecurity Lab', 'Kiberbiztonsági Laboratórium');
 $activePage = 'home';
 $newsItems = news_all();
 $researchAreas = research_all();
+$publicationCount = count(publications_all());
+$projectCount = count(projects_all());
 
 // Three highlight cards, each from a different news item.
 $latestPublication = null;
@@ -136,18 +138,10 @@ include_once __DIR__ . '/../includes/header.php';
           </article>
         <?php endforeach; ?>
       </div>
-      <section class="research-directions" id="research-details" aria-labelledby="research-directions-title">
-        <div class="research-directions-heading">
-          <h3 id="research-directions-title" class="research-subheading"><?= t('Focused research directions', 'Kiemelt kutatási irányok') ?></h3>
-          <p class="research-directions-lede"><?= t('Specific questions connect these themes to protocols, systems, and people.', 'Konkrét kérdések kötik össze ezeket a témákat protokollokkal, rendszerekkel és emberekkel.') ?></p>
-        </div>
-        <div class="research-direction-list">
-          <?php foreach ($researchAreas as $area): ?>
-            <?php $direction = is_array($area['direction'] ?? null) ? $area['direction'] : []; ?>
-            <article class="research-direction"><h4><?= e(tr($direction['title'] ?? '')) ?></h4><p><?= e(tr($direction['summary'] ?? '')) ?></p></article>
-          <?php endforeach; ?>
-        </div>
-        <p class="research-more-link"><a class="text-link" href="<?= e(page_url('research.php')) ?>"><?= t('Explore all research areas', 'Összes kutatási terület') ?> <span aria-hidden="true">→</span></a></p>
+      <section class="research-counts research-counts-large" id="research-details" aria-label="<?= t('Research at a glance', 'Kutatás számokban') ?>">
+        <a class="research-count" href="<?= e(page_url('publications.php')) ?>"><strong data-count-up data-count-target="<?= $publicationCount ?>"><?= $publicationCount ?></strong><span><?= t('Publications', 'Publikáció') ?></span></a>
+        <a class="research-count" href="<?= e(page_url('projects.php')) ?>"><strong data-count-up data-count-target="<?= $projectCount ?>"><?= $projectCount ?></strong><span><?= t('Projects', 'Projekt') ?></span></a>
+        <a class="research-count" href="<?= e(page_url('research.php')) ?>"><strong data-count-up data-count-target="<?= count($researchAreas) ?>"><?= count($researchAreas) ?></strong><span><?= t('Research areas', 'Kutatási terület') ?></span></a>
       </section>
     </div>
   </section>
@@ -199,4 +193,5 @@ include_once __DIR__ . '/../includes/header.php';
     </div>
   </section>
 </main>
+<script src="<?= e(versioned_asset_url('assets/js/research-counts.js')) ?>" defer></script>
 <?php include __DIR__ . '/../includes/footer.php'; ?>

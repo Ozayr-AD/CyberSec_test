@@ -507,6 +507,77 @@
   font-size: 14px;
 }
 
+.research-counts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  max-width: none;
+  margin: 40px 0 0;
+  padding-top: 30px;
+  border-top: 1px solid var(--line);
+}
+
+.research-count {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  min-height: 190px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 28px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  background: linear-gradient(145deg, #fff 0%, #f0f8f7 100%);
+  color: var(--gray);
+  text-decoration: none;
+  box-shadow: 0 10px 28px rgba(0, 72, 77, 0.06);
+  transition: border-color 0.16s ease, transform 0.16s ease, box-shadow 0.16s ease;
+}
+
+.research-count::after {
+  position: absolute;
+  top: -36px;
+  right: -34px;
+  width: 110px;
+  height: 110px;
+  border: 1px solid rgba(0, 159, 163, 0.1);
+  border-radius: 50%;
+  box-shadow: 0 0 0 14px rgba(0, 159, 163, 0.025), 0 0 0 29px rgba(0, 159, 163, 0.02);
+  content: "";
+  pointer-events: none;
+}
+
+.research-count > * {
+  position: relative;
+  z-index: 1;
+}
+
+.research-count:hover {
+  border-color: var(--brand);
+  transform: translateY(-4px);
+  box-shadow: 0 16px 32px rgba(0, 72, 77, 0.12);
+}
+
+.research-count:focus-visible {
+  outline: 3px solid rgba(0, 159, 163, 0.42);
+  outline-offset: 3px;
+}
+
+.research-count strong {
+  color: var(--brand-dark);
+  font-size: clamp(48px, 6vw, 72px);
+  line-height: 1;
+  letter-spacing: -0.05em;
+}
+
+.research-count span {
+  color: var(--ink);
+  font-size: 17px;
+  font-weight: 650;
+}
+
 .research-direction-list {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -529,6 +600,12 @@
   color: var(--gray);
   font-size: 13px;
   line-height: 1.55;
+}
+
+@media (max-width: 520px) {
+  .research-counts { grid-template-columns: 1fr; gap: 12px; margin-top: 28px; padding-top: 22px; }
+  .research-count { min-height: 112px; flex-direction: row; justify-content: flex-start; gap: 20px; padding: 20px 24px; }
+  .research-count strong { min-width: 74px; font-size: 48px; }
 }
 
 .research-more-link {
